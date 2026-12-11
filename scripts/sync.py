@@ -1,4 +1,4 @@
-import json,re,urllib.request,urllib.parse,pathlib,datetime
+import json,re,urllib.request,urllib.parse,pathlib,datetime,concurrent.futures
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 OUT=ROOT/'site'/'catalog.json'
 SOURCES=[('AltStore','https://cdn.altstore.io/file/altstore/apps.json',{'cdn.altstore.io'}),('UTM','https://alt.getutm.app/',{'github.com'})]
@@ -33,6 +33,52 @@ def parse(data,source,url,hosts):
         icon=a.get('iconURL','')
         apps.append(dict(id=bid,name=name,developer=str(a.get('developerName','')),description=str(a.get('subtitle') or a.get('localizedDescription') or '')[:200],category='实用工具' if source=='UTM' else CATEGORIES.get(a.get('category'),'其他应用'),icon=icon if https(icon) else '',source=source,sourceURL=url,versions=versions[:20]))
     return apps
+PROJECTS=json.loads("[{\"name\":\"SideStore\",\"repo\":\"SideStore/SideStore\",\"category\":\"签名与安装\",\"description\":\"应用侧载管理\",\"id\":\"com.SideStore.SideStore\",\"pattern\":\"^SideStore(?:[-_.][^/]*)?\\\\.ipa$\"},{\"name\":\"LiveContainer\",\"repo\":\"LiveContainer/LiveContainer\",\"category\":\"签名与安装\",\"description\":\"iOS 应用容器\",\"id\":\"com.kdt.livecontainer\",\"pattern\":\"^LiveContainer(?:[-_.][^/]*)?\\\\.ipa$\"},{\"name\":\"Feather\",\"repo\":\"CLARATION/Feather\",\"category\":\"签名与安装\",\"description\":\"设备端应用签名管理\",\"id\":\"thewonderofyou.Feather\",\"pattern\":\"^Feather(?:[-_.][^/]*)?\\\\.ipa$\"},{\"name\":\"Provenance\",\"repo\":\"Provenance-Emu/Provenance\",\"category\":\"游戏模拟器\",\"description\":\"多平台游戏模拟器\",\"id\":\"org.provenance-emu.provenance\",\"pattern\":\"^Provenance(?:-iOS)?(?:-NoExtensions)?(?:[-_.][0-9][^/]*)?\\\\.ipa$\"},{\"name\":\"PPSSPP\",\"repo\":\"hrydgard/ppsspp\",\"category\":\"游戏模拟器\",\"description\":\"PSP 模拟器\",\"id\":\"org.ppsspp.ppsspp-free\",\"pattern\":\"^.*ppsspp.*\\\\.ipa$\"},{\"name\":\"iTorrent\",\"repo\":\"XITRIX/iTorrent\",\"category\":\"文件管理\",\"description\":\"文件传输客户端\",\"id\":\"com.xitrix.iTorrent2\",\"pattern\":\"^iTorrent(?:[-_.][^/]*)?\\\\.ipa$\"},{\"name\":\"iSH\",\"repo\":\"ish-app/ish\",\"category\":\"开发工具\",\"description\":\"Linux Shell 环境\",\"id\":\"app.ish.iSH\",\"pattern\":\"^iSH(?:[-_.][^/]*)?\\\\.ipa$\"},{\"name\":\"LBox\",\"repo\":\"Lolendor/LBox\",\"category\":\"实用工具\",\"description\":\"应用资源管理\",\"id\":\"Lolendor.LBox\",\"pattern\":\"^LBox(?:[-_.][^/]*)?\\\\.ipa$\"},{\"name\":\"Flycast\",\"repo\":\"flyinghead/flycast\",\"category\":\"游戏模拟器\",\"description\":\"Dreamcast 模拟器\",\"id\":\"com.flyinghead.Flycast\",\"pattern\":\"^Flycast(?:[-_.][^/]*)?\\\\.ipa$\"},{\"name\":\"DolphiniOS\",\"repo\":\"OatmealDome/dolphin-ios\",\"category\":\"游戏模拟器\",\"description\":\"GameCube 与 Wii 模拟器\",\"id\":\"github:oatmealdome/dolphin-ios\",\"pattern\":\"^DolphiniOS(?:[-_.][^/]*)?\\\\.ipa$\"},{\"name\":\"Pocket8\",\"repo\":\"jevonlipsey/pico-ios\",\"category\":\"游戏模拟器\",\"description\":\"PICO-8 游戏播放器\",\"id\":\"com.jevon.pocket8\",\"pattern\":\"^.*(?:Pocket8|pico).*\\\\.ipa$\"},{\"name\":\"Code App\",\"repo\":\"thebaselab/codeapp\",\"category\":\"开发工具\",\"description\":\"代码编辑器\",\"id\":\"thebaselab.VS-Code\",\"pattern\":\"^.*(?:codeapp|code[-_ ]app).*\\\\.ipa$\"},{\"name\":\"Yattee\",\"repo\":\"yattee/yattee\",\"category\":\"影音播放\",\"description\":\"视频播放器\",\"id\":\"stream.yattee.app\",\"pattern\":\"^.*yattee.*\\\\.ipa$\"},{\"name\":\"Oriel\",\"repo\":\"Ventspew/openoriel\",\"category\":\"浏览器\",\"description\":\"原生 WebKit 浏览器\",\"id\":\"net.inveil.oriel\",\"pattern\":\"^Oriel.*\\\\.ipa$\"},{\"name\":\"Ketch\",\"repo\":\"linroid/Ketch\",\"category\":\"文件管理\",\"description\":\"下载管理工具\",\"id\":\"github:linroid/ketch\",\"pattern\":\"^.*ketch.*\\\\.ipa$\"},{\"name\":\"NineFin\",\"repo\":\"LukeLeFox/NineFin\",\"category\":\"影音播放\",\"description\":\"旧版 iOS Jellyfin 客户端\",\"id\":\"github:lukelefox/ninefin\",\"pattern\":\"^.*ninefin.*\\\\.ipa$\"},{\"name\":\"PojavLauncher\",\"repo\":\"PojavLauncherTeam/PojavLauncher_iOS\",\"category\":\"游戏娱乐\",\"description\":\"Java 游戏启动器\",\"id\":\"net.kdt.pojavlauncher\",\"pattern\":\"^.*pojav.*\\\\.ipa$\"},{\"name\":\"Swiftfin\",\"repo\":\"jellyfin/Swiftfin\",\"category\":\"影音播放\",\"description\":\"Jellyfin 客户端\",\"id\":\"github:jellyfin/swiftfin\",\"pattern\":\"^.*swiftfin.*\\\\.ipa$\"},{\"name\":\"Moonlight\",\"repo\":\"moonlight-stream/moonlight-ios\",\"category\":\"游戏娱乐\",\"description\":\"游戏串流客户端\",\"id\":\"github:moonlight-stream/moonlight-ios\",\"pattern\":\"^.*moonlight.*\\\\.ipa$\"}]")
+FEEDS={
+    'Feather':('https://raw.githubusercontent.com/khcrysalis/Feather/refs/heads/main/app-repo.json','claration/feather'),
+    'Flycast':('https://flyinghead.github.io/flycast-builds/altstore.json','flyinghead/flycast'),
+    'iTorrent':('https://xitrix.github.io/iTorrent/AltStore.json','xitrix/itorrent'),
+}
+def get_json(url):
+    req=urllib.request.Request(url,headers={'User-Agent':'IPA-Hub/1.1','Accept':'application/json'})
+    with urllib.request.urlopen(req,timeout=15) as r:
+        if not https(r.geturl()) or urllib.parse.urlsplit(r.geturl()).hostname!=urllib.parse.urlsplit(url).hostname:raise ValueError('unexpected redirect')
+        raw=r.read(8000001)
+        if len(raw)>8000000:raise ValueError('response too large')
+        return json.loads(raw)
+def upstream_ok(url,repo):
+    if not https(url):return False
+    u=urllib.parse.urlsplit(url)
+    return u.hostname=='github.com' and u.path.lower().startswith('/'+repo.lower()+'/releases/download/') and u.path.lower().endswith('.ipa')
+def release_project(p):
+    repo=p['repo'];name=p['name'];url='https://github.com/'+repo+'/releases'
+    releases=get_json('https://api.github.com/repos/'+repo+'/releases?per_page=20')
+    versions=[]
+    for r in releases:
+        tag=str(r.get('tag_name',''))
+        if r.get('draft') or r.get('prerelease') or not tag or re.search(r'(beta|alpha|nightly|preview|(?:^|[-_.])rc[0-9]*)',tag,re.I):continue
+        assets=[a for a in r.get('assets',[]) if a.get('state')=='uploaded' and upstream_ok(a.get('browser_download_url'),repo) and re.fullmatch(p['pattern'],a.get('name',''),re.I) and not re.search(r'(tvos|watchos|macos|visionos|debug|nightly|beta|alpha|simulator|trollstore|\\+sidestore)',a.get('name',''),re.I)]
+        if not assets:continue
+        assets.sort(key=lambda a:(a['name'].count('-'),len(a['name'])))
+        a=assets[0];digest=a.get('digest') or ''
+        versions.append(dict(version=tag.lstrip('vV'),date=r.get('published_at') or '',size=a.get('size',0),minOS='',url=a['browser_download_url'],sha256=digest[7:] if re.fullmatch(r'sha256:[a-fA-F0-9]{64}',digest) else '',versionKind='release'))
+    if not versions:return None
+    versions.sort(key=lambda v:v['date'],reverse=True)
+    icon='https://github.com/'+repo.split('/')[0]+'.png?size=128';iconKind='developer'
+    if name in FEEDS:
+        try:
+            feed,expected=FEEDS[name]
+            for a in get_json(feed).get('apps',[]):
+                if a.get('name')!=name:continue
+                if https(a.get('iconURL')):icon=a['iconURL'];iconKind='app'
+                for v in a.get('versions') or [a]:
+                    if not restricted(a) and not restricted(v) and upstream_ok(v.get('downloadURL'),expected):
+                        for x in versions:
+                            if x['url']==v['downloadURL']:
+                                x['minOS']=str(v.get('minOSVersion',''));x['version']=str(v.get('version',x['version']));x['versionKind']='app'
+                break
+        except Exception as ex:print(name,'icon metadata',str(ex))
+    return dict(id=p['id'],name=name,developer=repo.split('/')[0],description=p['description'],category=p['category'],icon=icon,iconKind=iconKind,source='GitHub: '+repo,sourceURL=url,versions=versions[:10])
 def sync():
     old=json.loads(OUT.read_text()) if OUT.exists() else {'apps':[]};results=[];status=[]
     for name,url,hosts in SOURCES:
@@ -47,8 +93,23 @@ def sync():
             results.extend(parsed);status.append({'name':name,'state':'ok'})
         except Exception as ex:
             print(name,str(ex));cached=[a for a in old['apps'] if a['source']==name];results.extend(cached);status.append({'name':name,'state':'cached' if cached else 'failed'})
+    def refresh(p):
+        source='GitHub: '+p['repo']
+        try:
+            item=release_project(p)
+            return ([item] if item else []),{'name':p['name'],'state':'ok' if item else 'empty'}
+        except Exception as ex:
+            print(p['name'],str(ex))
+            cached=[a for a in old['apps'] if a['source']==source]
+            return cached,{'name':p['name'],'state':'cached' if cached else 'failed'}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        for items,st in pool.map(refresh,PROJECTS):
+            results.extend(items);status.append(st)
+    for a in results:
+        if a['name'] in ('Delta','Provenance','PPSSPP','Flycast','DolphiniOS','Pocket8'):a['category']='游戏模拟器'
+        if a['name'] in ('AltStore','SideStore','Feather','LiveContainer'):a['category']='签名与安装'
     seen={}
-    for a in results:seen.setdefault(a['id'],a)
+    for a in results:seen.setdefault(a['id'].lower(),a)
     updated=datetime.datetime.now(datetime.timezone.utc).isoformat() if any(s['state']=='ok' for s in status) else old.get('updated')
     OUT.write_text(json.dumps({'updated':updated,'status':status,'apps':list(seen.values())},ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':sync()
