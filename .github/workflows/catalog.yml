@@ -25,6 +25,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/sync.py
+      - name: Test and scan public Telegram previews
+        run: |
+          python3 scripts/telegram_scan.py --self-test
+          python3 scripts/telegram_scan.py
       - name: Determine translation needs
         id: translate
         run: echo "needed=$(python3 scripts/translate.py --needs-model)" >> "$GITHUB_OUTPUT"
