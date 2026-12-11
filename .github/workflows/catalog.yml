@@ -8,17 +8,15 @@ on:
     paths: ['site/**', 'scripts/**', '.github/workflows/catalog.yml']
 permissions:
   contents: write
+  actions: read
   pages: write
   id-token: write
 concurrency:
   group: ipa-pages
   cancel-in-progress: false
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - name: Refresh approved feeds
@@ -61,5 +59,25 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Wait for uploaded Pages artifact to become visible
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for attempt in $(seq 1 12); do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '.artifacts[] | select(.name == "github-pages" and .expired == false) | .id' | grep -q '[0-9]'; then
+              echo "Pages artifact available"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Pages artifact not visible" >&2
+          exit 1
       - uses: actions/deploy-pages@v4
         id: deploy
