@@ -1,14 +1,331 @@
 {
-  "updated": null,
+  "updated": "2026-12-11T19:18:17.701054+00:00",
   "status": [
     {
       "name": "AltStore",
-      "state": "seed"
+      "state": "ok"
     },
     {
       "name": "UTM",
-      "state": "seed"
+      "state": "ok"
     }
   ],
-  "apps": []
+  "apps": [
+    {
+      "id": "com.rileytestut.AltStore",
+      "name": "AltStore",
+      "developer": "Riley Testut",
+      "description": "AltStore is an alternative app store for non-jailbroken devices. \n\nThis version of AltStore allows you to install Delta, an all-in-one emulator for iOS, as well as sideload other .ipa files from the F",
+      "category": "实用工具",
+      "icon": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
+      "source": "AltStore",
+      "sourceURL": "https://cdn.altstore.io/file/altstore/apps.json",
+      "versions": [
+        {
+          "version": "2.3.4",
+          "date": "2026-12-10T13:00:00-04:00",
+          "size": 40617151,
+          "minOS": "17.4",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4.ipa",
+          "sha256": "7ca9d0a62155dea2d5c34a6713483a70c50438a6406a05cff1981146c11151ac"
+        },
+        {
+          "version": "2.3.3",
+          "date": "2026-11-09T13:00:00-04:00",
+          "size": 40615381,
+          "minOS": "17.4",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_3.ipa",
+          "sha256": "3bcfc4ef816abf1551ab31304040d8d556382657663e1f0b720d1a505ca8aca9"
+        },
+        {
+          "version": "2.3.2",
+          "date": "2026-10-28T13:00:00-04:00",
+          "size": 40614848,
+          "minOS": "17.4",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_2.ipa",
+          "sha256": "579e7343c911af87c31c31ede646af30f257edc34914ea49e3cd381116ef2189"
+        },
+        {
+          "version": "2.3.1",
+          "date": "2026-10-21T11:00:00-04:00",
+          "size": 40614481,
+          "minOS": "17.4",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_1.ipa",
+          "sha256": "30c33e049e35ae164b8f58bca9f73f03b90baa5c091ad35b2b01ecf70b6ddf72"
+        },
+        {
+          "version": "2.3",
+          "date": "2026-09-14T12:00:00-04:00",
+          "size": 40649417,
+          "minOS": "17.4",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3.ipa",
+          "sha256": "e39b8728299d4fe50818fac36dba9cd025065818e91755eade486f7f9a897742"
+        },
+        {
+          "version": "2.2.2",
+          "date": "2026-09-08T15:00:00-05:00",
+          "size": 32770196,
+          "minOS": "14.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/2_2_2.ipa",
+          "sha256": "afa85752546e3f775aacb7dc747bb1d45764634cbb607f44e50570ee536ab6e7"
+        },
+        {
+          "version": "2.2.1",
+          "date": "2025-05-12T12:00:00-05:00",
+          "size": 32862407,
+          "minOS": "14.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/2_2_1.ipa",
+          "sha256": "045c2b812361feb147ae85105c83d9964a852b9ed4542ad4b2f399f757b51af7"
+        },
+        {
+          "version": "2.2",
+          "date": "2025-04-16T15:00:00-07:00",
+          "size": 32809274,
+          "minOS": "14.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/2_2.ipa",
+          "sha256": "b04a7f35be7d0da789b2c2d269a833943b32ee3237a4c511680c0f324515f332"
+        },
+        {
+          "version": "2.0.2",
+          "date": "2024-11-21T12:00:00-06:00",
+          "size": 33093570,
+          "minOS": "14.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/2_0_2.ipa",
+          "sha256": "e229ef4e29f0a673adc63d070111a4e034363b0fb05778a1484ed0079b4bfc33"
+        },
+        {
+          "version": "2.0",
+          "date": "2024-09-28T12:00:00-05:00",
+          "size": 20833347,
+          "minOS": "15.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/2_0.ipa",
+          "sha256": "6d37efb08b2970a6a9d5da602fc459dfeef209d7b58e0dc85dcfc94905c8b327"
+        },
+        {
+          "version": "1.7",
+          "date": "2023-09-18T12:00:00-05:00",
+          "size": 5809750,
+          "minOS": "15.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/1_7.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.6.3",
+          "date": "2023-04-12T12:00:00-05:00",
+          "size": 5625134,
+          "minOS": "",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/1_6_3.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.6.2",
+          "date": "2023-03-22T12:00:00-05:00",
+          "size": 5624498,
+          "minOS": "",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/1_6_2.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.6.1",
+          "date": "2023-02-20T12:00:00-06:00",
+          "size": 5626583,
+          "minOS": "",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/1_6_1.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.6",
+          "date": "2023-01-30T10:00:00-06:00",
+          "size": 5614798,
+          "minOS": "",
+          "url": "https://cdn.altstore.io/file/altstore/apps/altstore/1_6.ipa",
+          "sha256": ""
+        }
+      ]
+    },
+    {
+      "id": "com.rileytestut.Delta",
+      "name": "Delta",
+      "developer": "Riley Testut",
+      "description": "Classic games in your pocket.",
+      "category": "游戏娱乐",
+      "icon": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
+      "source": "AltStore",
+      "sourceURL": "https://cdn.altstore.io/file/altstore/apps.json",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-10-22T09:00:00-04:00",
+          "size": 207457043,
+          "minOS": "17.4",
+          "url": "https://cdn.altstore.io/file/altstore/apps/delta/2_0_1.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.7.1",
+          "date": "2025-04-08T14:00:00-05:00",
+          "size": 196023694,
+          "minOS": "14.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/delta/1_7_1.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.7",
+          "date": "2025-03-31T12:00:00-05:00",
+          "size": 196022883,
+          "minOS": "14.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/delta/1_7.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.6.3",
+          "date": "2024-09-16T12:00:00-05:00",
+          "size": 87748210,
+          "minOS": "14.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/delta/1_6_3.ipa",
+          "sha256": "230b5038bb10570da3f3a93acc22e20a16d2ff45874f1e7d80eab348b82a909b"
+        },
+        {
+          "version": "1.6.2",
+          "date": "2024-07-31T12:00:00-05:00",
+          "size": 87753113,
+          "minOS": "14.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/delta/1_6_2.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.6.1",
+          "date": "2024-07-23T12:00:00-05:00",
+          "size": 87753061,
+          "minOS": "14.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/delta/1_6_1.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.6",
+          "date": "2024-07-10T12:00:00-05:00",
+          "size": 87734964,
+          "minOS": "14.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/delta/1_6.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.5.4",
+          "date": "2024-05-17T12:00:00-05:00",
+          "size": 45858115,
+          "minOS": "14.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/delta/1_5_4.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.5.2",
+          "date": "2024-04-25T12:00:00-05:00",
+          "size": 47130192,
+          "minOS": "14.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/delta/1_5_2.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.5",
+          "date": "2024-02-20T11:28:09-06:00",
+          "size": 47114236,
+          "minOS": "14.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/delta/1_5.ipa",
+          "sha256": "5768b4e1991de9ad102d417111af4a3484f6572c5e0a6bce44ce94537dd7fe63"
+        },
+        {
+          "version": "1.4.2",
+          "date": "2023-09-19T12:30:00-05:00",
+          "size": 46319655,
+          "minOS": "",
+          "url": "https://cdn.altstore.io/file/altstore/apps/delta/1_4_2.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.4.1",
+          "date": "2023-05-10T12:00:00-05:00",
+          "size": 46315257,
+          "minOS": "",
+          "url": "https://cdn.altstore.io/file/altstore/apps/delta/1_4_1.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.4",
+          "date": "2023-02-28T09:00:00-06:00",
+          "size": 46299474,
+          "minOS": "",
+          "url": "https://cdn.altstore.io/file/altstore/apps/delta/1_4.ipa",
+          "sha256": ""
+        }
+      ]
+    },
+    {
+      "id": "com.rileytestut.Clip",
+      "name": "Clip",
+      "developer": "Riley Testut",
+      "description": "Manage your clipboard history with ease.",
+      "category": "实用工具",
+      "icon": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
+      "source": "AltStore",
+      "sourceURL": "https://cdn.altstore.io/file/altstore/apps.json",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2025-06-19T13:00:00-05:00",
+          "size": 765019,
+          "minOS": "16.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/clip/1_2.ipa",
+          "sha256": ""
+        },
+        {
+          "version": "1.1",
+          "date": "2024-06-05T12:00:00-05:00",
+          "size": 601183,
+          "minOS": "15.0",
+          "url": "https://cdn.altstore.io/file/altstore/apps/clip/1_1.ipa",
+          "sha256": ""
+        }
+      ]
+    },
+    {
+      "id": "com.utmapp.UTM",
+      "name": "UTM",
+      "developer": "osy",
+      "description": "Virtual machines for iOS (with JIT support)",
+      "category": "实用工具",
+      "icon": "https://alt.getutm.app/icon.png",
+      "source": "UTM",
+      "sourceURL": "https://alt.getutm.app/",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18T09:03:04Z",
+          "size": 150730029,
+          "minOS": "14.0",
+          "url": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+          "sha256": ""
+        }
+      ]
+    },
+    {
+      "id": "com.utmapp.UTM-SE",
+      "name": "UTM SE",
+      "developer": "osy",
+      "description": "Virtual machines for iOS (without JIT support)",
+      "category": "实用工具",
+      "icon": "https://alt.getutm.app/icon.png",
+      "source": "UTM",
+      "sourceURL": "https://alt.getutm.app/",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18T09:03:04Z",
+          "size": 237418770,
+          "minOS": "14.0",
+          "url": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+          "sha256": ""
+        }
+      ]
+    }
+  ]
 }
