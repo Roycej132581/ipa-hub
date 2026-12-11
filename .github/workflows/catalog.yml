@@ -1,0 +1,40 @@
+name: Sync IPA catalog and deploy
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    branches: [main]
+    paths: ['site/**', 'scripts/**', '.github/workflows/catalog.yml']
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: ipa-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh approved feeds
+        run: python3 scripts/sync.py
+      - name: Preserve catalog for future syncs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/catalog.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh approved IPA catalog"
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deploy
