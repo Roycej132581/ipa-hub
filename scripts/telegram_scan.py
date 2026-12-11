@@ -6,7 +6,13 @@ from html.parser import HTMLParser
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 OUT=ROOT/'site'/'catalog.json'
 CHANNELS=['ae86_ok','ae86_ios','iosrxwy','iOS_TrollStore']
-BLOCK=re.compile(r'破解|去广告|解锁会员|解锁付费|内购破解|盗版|激活码|付费解锁|体育博彩|赌场|博彩|cracked|pirated|premium unlocked|modded|hack(ed)?\s+ipa',re.I)
+ADS=re.compile(r'广告合作|广告投放|广告位招租|商务合作|商务推广|有偿推广|付费推广|赞助广告|代理招商|招代理|推广返佣|开户链接|注册返利|充值返利|博彩|赌场|体育投注|接广告|广告联系|推广链接|赞助商[:：]|(?:^|\s)[#＃]广告(?:\s|$)|\b(?:paid promotion|sponsored post|advertise with us|affiliate link|casino|sports betting)\b',re.I)
+UNAUTHORIZED=re.compile(r'内购破解|破解付费|付费破解|解锁会员|解锁付费|付费解锁|盗版|盗版激活码|premium unlocked|pirated|cracked paid',re.I)
+def rejection(post):
+    text=' '.join(post['text'])
+    if ADS.search(text):return 'ad'
+    if UNAUTHORIZED.search(text):return 'rights'
+    return ''
 class Preview(HTMLParser):
     def __init__(self,channel):
         super().__init__(convert_charrefs=True)
@@ -56,7 +62,7 @@ def official_match(app,href):
 def match(posts,apps):
     matched={}
     for p in posts:
-        if BLOCK.search(' '.join(p['text'])):continue
+        if rejection(p):continue
         for a in apps:
             if any(official_match(a,h) for h in p['links']):
                 matched[a['id']]=p['id'].split('/')[0]
@@ -76,12 +82,12 @@ def scan():
     for a in apps:a.pop('telegramSources',None)
     statuses=[]
     for channel in CHANNELS:
-        st={'channel':channel,'state':'unavailable','messages':0,'matches':0}
+        st={'channel':channel,'state':'unavailable','messages':0,'matches':0,'adsFiltered':0,'rightsFiltered':0}
         try:
             posts=fetch(channel);found=match(posts,apps)
             for a in apps:
                 if a['id'] in found:a.setdefault('telegramSources',[]).append(channel)
-            st.update(state='ok',messages=len(posts),matches=len(found))
+            st.update(state='ok',messages=len(posts),matches=len(found),adsFiltered=sum(rejection(p)=='ad' for p in posts),rightsFiltered=sum(rejection(p)=='rights' for p in posts))
         except Exception as ex:
             print(channel,'public preview unavailable:',type(ex).__name__)
         statuses.append(st)
@@ -89,13 +95,19 @@ def scan():
     OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 def test():
     p=Preview('ae86_ios')
-    p.feed('<div class="tgme_widget_message" data-post="ae86_ios/1"><div class="tgme_widget_message_text">Official <a href="https://github.com/SideStore/SideStore/releases">release</a></div><div>ignore <a href="https://bad.test/x.ipa">other</a></div></div><div class="tgme_widget_message" data-post="ae86_ios/2"><div class="tgme_widget_message_text">破解 <a href="https://github.com/Other/App/releases">release</a></div></div>')
+    p.feed('<div class="tgme_widget_message" data-post="ae86_ios/1"><div class="tgme_widget_message_text">Official <a href="https://github.com/SideStore/SideStore/releases">release</a></div><div>ignore <a href="https://bad.test/x.ipa">other</a></div></div><div class="tgme_widget_message" data-post="ae86_ios/2"><div class="tgme_widget_message_text">付费破解 <a href="https://github.com/Other/App/releases">release</a></div></div>')
     apps=[{'id':'side','source':'GitHub: SideStore/SideStore','versions':[]},{'id':'other','source':'GitHub: Other/App','versions':[]}]
     assert len(p.posts)==2 and len(p.posts[0]['links'])==1
     assert match(p.posts,apps)=={'side':'ae86_ios'}
     assert not official_match(apps[0],'https://github.com/SideStore/SideStore-fake/releases')
     assert not official_match(apps[0],'https://evil.test/SideStore/SideStore/releases')
     assert not official_match(apps[0],'https://github.com/SideStore/SideStore/issues/1')
-    print('Telegram preview parser and filtering tests passed')
+    assert rejection({'text':['去广告、开源修改版']})==''
+    assert rejection({'text':['广告合作 联系客服']})=='ad'
+    assert rejection({'text':['#广告 推广']})=='ad'
+    assert rejection({'text':['内购破解 解锁会员']})=='rights'
+    assert match([{'id':'ae86_ios/3','text':['开源修改版，去广告'],'links':['https://github.com/SideStore/SideStore/releases']}],apps)=={'side':'ae86_ios'}
+    assert match([{'id':'ae86_ios/4','text':['开源修改版'],'links':['https://unknown.test/mod.ipa']}],apps)=={}
+    print('Telegram preview parser, ad separation and official-source tests passed')
 if __name__=='__main__':
     test() if '--self-test' in sys.argv else scan()
