@@ -1,0 +1,14 @@
+{
+  "updated": null,
+  "status": [
+    {
+      "name": "AltStore",
+      "state": "seed"
+    },
+    {
+      "name": "UTM",
+      "state": "seed"
+    }
+  ],
+  "apps": []
+}
