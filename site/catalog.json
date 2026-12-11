@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:23:11.306368+00:00",
+  "updated": "2026-12-11T19:27:01.893738+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -11,79 +11,79 @@
     },
     {
       "name": "SideStore",
-      "state": "failed"
+      "state": "ok"
     },
     {
       "name": "LiveContainer",
-      "state": "failed"
+      "state": "ok"
     },
     {
       "name": "Feather",
-      "state": "failed"
+      "state": "ok"
     },
     {
       "name": "Provenance",
-      "state": "failed"
+      "state": "ok"
     },
     {
       "name": "PPSSPP",
-      "state": "failed"
+      "state": "ok"
     },
     {
       "name": "iTorrent",
-      "state": "failed"
+      "state": "ok"
     },
     {
       "name": "iSH",
-      "state": "failed"
+      "state": "empty"
     },
     {
       "name": "LBox",
-      "state": "failed"
+      "state": "ok"
     },
     {
       "name": "Flycast",
-      "state": "failed"
+      "state": "empty"
     },
     {
       "name": "DolphiniOS",
-      "state": "failed"
+      "state": "empty"
     },
     {
       "name": "Pocket8",
-      "state": "failed"
+      "state": "ok"
     },
     {
       "name": "Code App",
-      "state": "failed"
+      "state": "empty"
     },
     {
       "name": "Yattee",
-      "state": "failed"
+      "state": "empty"
     },
     {
       "name": "Oriel",
-      "state": "failed"
+      "state": "ok"
     },
     {
       "name": "Ketch",
-      "state": "failed"
+      "state": "ok"
     },
     {
       "name": "NineFin",
-      "state": "failed"
+      "state": "ok"
     },
     {
       "name": "PojavLauncher",
-      "state": "failed"
+      "state": "ok"
     },
     {
       "name": "Swiftfin",
-      "state": "failed"
+      "state": "ok"
     },
     {
       "name": "Moonlight",
-      "state": "failed"
+      "state": "empty"
     }
   ],
   "apps": [
@@ -92,6 +92,7 @@
       "name": "AltStore",
       "developer": "Riley Testut",
       "description": "AltStore is an alternative app store for non-jailbroken devices. \n\nThis version of AltStore allows you to install Delta, an all-in-one emulator for iOS, as well as sideload other .ipa files from the F",
+      "descriptionOriginal": "AltStore is an alternative app store for non-jailbroken devices. \n\nThis version of AltStore allows you to install Delta, an all-in-one emulator for iOS, as well as sideload other .ipa files from the Files app.",
       "category": "签名与安装",
       "icon": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
       "source": "AltStore",
@@ -217,13 +218,16 @@
           "url": "https://cdn.altstore.io/file/altstore/apps/altstore/1_6.ipa",
           "sha256": ""
         }
-      ]
+      ],
+      "descriptionZh": "Alt Store 是非监禁性设备的一个替代应用程序仓库。 Alt Store 允许您安装 Delta, 一个用于iOS 的全在模拟器, 以及从文件应用程序中侧载其它 .ipa 文件 。",
+      "translationState": "machine"
     },
     {
       "id": "com.rileytestut.Delta",
       "name": "Delta",
       "developer": "Riley Testut",
       "description": "Classic games in your pocket.",
+      "descriptionOriginal": "Delta is an all-in-one emulator for iOS and iPadOS. Delta builds upon the strengths of its predecessor, GBA4iOS, while expanding to include support for more game systems such as NES, SNES, N64, Nintendo DS, and Sega Genesis.\n\nFEATURES\n\nSupported Game Systems\n• Nintendo Entertainment System\n• Super Nintendo Entertainment System\n• Nintendo 64\n• Game Boy (Color)\n• Game Boy Advance\n• Nintendo DS\n• Sega Genesis\n\nOnline Multiplayer\n• Play online-compatible Nintendo DS games with friends around the world!\n• Connect via community Nintendo WFC servers.\n• Choose one of the default servers, or provide a custom DNS.\n\nController Support\n• Nintendo Switch Pro controllers, Joy-Cons\n• Nintendo Switch Online controllers (NES, SNES, N64)\n• PS4, PS5\n• Xbox One S, Xbox Series X\n• MFi game controllers\n• Bluetooth & wired keyboards\n\nRetroAchievements\n• Sign in with your RetroAchievements account to earn achievements in any supported game.\n• Supports Hardcore mode, which disables loading save states and using cheats.\n• Shows your achievement progress when launching a game.\n\nSave States\n• Save and load save states for any game from the pause menu.\n• Lock save states to prevent them from being accidentally",
       "category": "游戏模拟器",
       "icon": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
       "source": "AltStore",
@@ -333,13 +337,16 @@
           "url": "https://cdn.altstore.io/file/altstore/apps/delta/1_4.ipa",
           "sha256": ""
         }
-      ]
+      ],
+      "descriptionZh": "Delta是iOS和iPadOS的全在模拟器。Delta利用其前身GBA4iOS的长处,同时扩大范围,包括支持更多的游戏系统,如NES、SNES、N64、NINENDO DS和Sega创世纪。 任天堂娱乐系统 任天堂 64 游戏男孩 (彩色) • 游戏男孩前进 任天堂 DS • 电子创世多玩家 与世界各地的朋友玩在线兼容的任天堂 DS游戏! • 通过社区 Nintendo WFC 服务器连接 。 - PS4, PS5 · Xbox One S, Xbox S, Xbox Series X · MFi游戏控制器 · Blue牙和有线键盘 RetroAchievements · 与您的RetroAchiement 账户签名以赚取收入 在任何支持的游戏中取得成就 。 支持核心模式, 该模式会禁用装入保存状态和使用欺骗 。 启动游戏时显示您的成就进度 。 保存国家 。 保存国家 保存和装入任何游戏的保存状态 。 锁定保存状态以防止它们成为游戏对象 。 锁定保存状态以防止它们成为游戏对象 。 不意外",
+      "translationState": "machine"
     },
     {
       "id": "com.rileytestut.Clip",
       "name": "Clip",
       "developer": "Riley Testut",
       "description": "Manage your clipboard history with ease.",
+      "descriptionOriginal": "Clip is a simple clipboard manager for iOS. \n\nUnlike other clipboard managers, Clip can continue monitoring your clipboard while in the background. No longer do you need to remember to manually open or share to an app to save your clipboard; just copy and paste as you would normally do, and Clip will have your back.\n\nIn addition to background monitoring, Clip also has these features:\n\n• Save text, URLs, and images copied to the clipboard.\n• Copy, delete, or share any clippings saved to Clip.\n• Customizable history limit.\n\nDownload Clip today, and never worry about losing your clipboard again!",
       "category": "实用工具",
       "icon": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
       "source": "AltStore",
@@ -361,13 +368,16 @@
           "url": "https://cdn.altstore.io/file/altstore/apps/clip/1_1.ipa",
           "sha256": ""
         }
-      ]
+      ],
+      "descriptionZh": "Clip 是iOS 的简单剪贴板管理器。 与其他剪贴板管理器不同, Clip 可以在背景中继续监视您的剪贴板。 您不再需要记住手动打开或共享一个应用程序以保存剪贴板; 照您通常的做法复制和粘贴, 剪贴会 除了背景监测之外,剪贴页还具有以下特征: 保存文本、 URL 和复制到剪贴板的图像 。 复制、 删除或分享保存到剪贴板的任何剪贴页 。 定制历史限制 。 今天下载剪贴板 , 并且不再担心失去剪贴板 !",
+      "translationState": "machine"
     },
     {
       "id": "com.utmapp.UTM",
       "name": "UTM",
       "developer": "osy",
       "description": "Virtual machines for iOS (with JIT support)",
+      "descriptionOriginal": "UTM is a full featured virtual machine host for iOS. In short, it allows you to run Windows, Android, and more on your iPhone and iPad.\nThis version requires using AltJIT. Install UTM SE for slower emulation without JIT.\n\n\nMore information at https://getutm.app/\n\nFeatures:\n\n• Emulate any Processor\n30+ processors supported by qemu including x86_64, ARM64, and RISC-V\n• Run any Operating System\nWindows, Linux, and more natively and securely on iOS within an App\n• Fast Emulation\nPara-virtualization with SPICE and JIT compilation with TCG\n• High Compatibility\niOS 14+ supported. Works on iPhone and iPad. No jailbreak needed\n• Free and Open Source\nUTM and its dependencies are all free and open source\n• Easy to Use\nConfigure and customize your VM in a native UI",
       "category": "实用工具",
       "icon": "https://alt.getutm.app/icon.png",
       "source": "UTM",
@@ -381,13 +391,16 @@
           "url": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
           "sha256": ""
         }
-      ]
+      ],
+      "descriptionZh": "UTM 是 iOS 的全功能虚拟机主机主机。 简而言之, 它允许您运行 Windows、 Android , 以及您的 iPhone 和 iPad 。 此版本需要使用 AltJIT 。 安装 UTM SE 进行较慢的模拟, 无需 JIT 。 更多信息, 参见 https:// getutm. app/ terasics: • 模拟任何处理器 30+ 。 由qemu 支持的处理器,包括x86_64、ARM64和RISC-V 支持的qemu 处理器,包括x86_64、ARM64和RISC-V 运行任何操作系统视窗、Linux,并在应用软件中更本地和安全地运行iOS 。 iPad. 无需越狱 免费开放源UTM及其附属物都是自由和开放源码 容易使用配置和定制本地用户界面中的 VM",
+      "translationState": "machine"
     },
     {
       "id": "com.utmapp.UTM-SE",
       "name": "UTM SE",
       "developer": "osy",
       "description": "Virtual machines for iOS (without JIT support)",
+      "descriptionOriginal": "UTM is a full featured virtual machine host for iOS. In short, it allows you to run Windows, Android, and more on your iPhone and iPad.\nThis version runs on all iOS 14+ devices but lacks JIT support and is slower than regular UTM.\n\n\nMore information at https://getutm.app/\n\nFeatures:\n\n• Emulate any Processor\n30+ processors supported by qemu including x86_64, ARM64, and RISC-V\n• Run any Operating System\nWindows, Linux, and more natively and securely on iOS within an App\n• Fast Emulation\nPara-virtualization with SPICE and JIT compilation with TCG\n• High Compatibility\niOS 14+ supported. Works on iPhone and iPad. No jailbreak needed\n• Free and Open Source\nUTM and its dependencies are all free and open source\n• Easy to Use\nConfigure and customize your VM in a native UI",
       "category": "实用工具",
       "icon": "https://alt.getutm.app/icon.png",
       "source": "UTM",
@@ -401,7 +414,1064 @@
           "url": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
           "sha256": ""
         }
-      ]
+      ],
+      "descriptionZh": "UTM 是 iOS 的全功能虚拟机主机主机。 简而言之, 它允许您运行 Windows, Android , 以及您的 iPhone 和 iPad 。 此版本运行于所有 iOS 14+ 设备上, 但缺少 JIT 支持, 且比常规 UTM 慢。 更多信息见 https:// getutm. ap/ terasics: • 模拟任何 由qemu 支持的处理器30+处理器,包括x86_64、ARM64和RISC-V 支持的处理器,包括x86_64、ARM64和RISC-V ——运行任何操作系统视窗、Linux,并在应用软件中更本地和安全地运行iOS系统;与SPICE和与TCG 高度兼容性iOS 14+的JIT汇编一起,快速模拟半虚拟化;支持高兼容性iOS 14+。 iPhone 和 iPad. 不需要越狱 免费开放源UTM及其附属关系都是自由和开放的来源 容易使用配置和定制本地用户界面的 VM",
+      "translationState": "machine"
+    },
+    {
+      "id": "com.SideStore.SideStore",
+      "name": "SideStore",
+      "developer": "SideStore",
+      "description": "应用侧载管理",
+      "descriptionOriginal": "SideStore is a fork of AltStore that doesn't require an AltServer.",
+      "category": "签名与安装",
+      "icon": "https://github.com/SideStore.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: SideStore/SideStore",
+      "sourceURL": "https://github.com/SideStore/SideStore/releases",
+      "versions": [
+        {
+          "version": "0.6.4",
+          "date": "2026-09-09T17:59:48Z",
+          "size": 27609918,
+          "minOS": "",
+          "url": "https://github.com/SideStore/SideStore/releases/download/0.6.4/SideStore.ipa",
+          "sha256": "316d0dbe75ac6a5f05dc2946754cf7d5b634eeec5370f02cf1a91f9a0ed913b9",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.6.3",
+          "date": "2026-05-05T03:59:02Z",
+          "size": 28632252,
+          "minOS": "",
+          "url": "https://github.com/SideStore/SideStore/releases/download/0.6.3/SideStore.ipa",
+          "sha256": "d7f8fa2bfafcb7f976071410c695ccac7df613a220cd27a870b29ac010a0b0f4",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.6.2",
+          "date": "2025-07-01T01:25:22Z",
+          "size": 28873303,
+          "minOS": "",
+          "url": "https://github.com/SideStore/SideStore/releases/download/0.6.2/SideStore.ipa",
+          "sha256": "34d230f77367693bd2c1ff397a451304bfb512cd86c41bc6959703d31d5cc1d9",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.6.1",
+          "date": "2025-04-09T05:13:15Z",
+          "size": 26436952,
+          "minOS": "",
+          "url": "https://github.com/SideStore/SideStore/releases/download/0.6.1/SideStore.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.6.0",
+          "date": "2025-03-08T20:08:22Z",
+          "size": 26349555,
+          "minOS": "",
+          "url": "https://github.com/SideStore/SideStore/releases/download/0.6.0/SideStore.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.5.10",
+          "date": "2024-12-27T08:53:47Z",
+          "size": 9267842,
+          "minOS": "",
+          "url": "https://github.com/SideStore/SideStore/releases/download/0.5.10/SideStore.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.5.9",
+          "date": "2024-12-24T13:56:03Z",
+          "size": 9266547,
+          "minOS": "",
+          "url": "https://github.com/SideStore/SideStore/releases/download/0.5.9/SideStore.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.5.8",
+          "date": "2024-09-07T18:42:54Z",
+          "size": 9351984,
+          "minOS": "",
+          "url": "https://github.com/SideStore/SideStore/releases/download/0.5.8/SideStore.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.5.7",
+          "date": "2024-08-06T02:04:09Z",
+          "size": 9341239,
+          "minOS": "",
+          "url": "https://github.com/SideStore/SideStore/releases/download/0.5.7/SideStore.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.5.6",
+          "date": "2024-04-23T07:35:44Z",
+          "size": 9203929,
+          "minOS": "",
+          "url": "https://github.com/SideStore/SideStore/releases/download/0.5.6/SideStore.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "Side Store是Alt Store的叉子 不需要高级服务员",
+      "translationState": "machine"
+    },
+    {
+      "id": "com.kdt.livecontainer",
+      "name": "LiveContainer",
+      "developer": "LiveContainer",
+      "description": "iOS 应用容器",
+      "descriptionOriginal": "Run iOS apps without actually installing them!",
+      "category": "签名与安装",
+      "icon": "https://github.com/LiveContainer.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: LiveContainer/LiveContainer",
+      "sourceURL": "https://github.com/LiveContainer/LiveContainer/releases",
+      "versions": [
+        {
+          "version": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "size": 4707271,
+          "minOS": "",
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "sha256": "b6fea95e30083382e29ffef88fa1aaa40b5069e1112e5307d490dab04648bba6",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.7.2",
+          "date": "2026-02-27T04:18:41Z",
+          "size": 4523860,
+          "minOS": "",
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
+          "sha256": "7349ccf8aadf61425d20309209a3c7179977cdce3b48cdb8661580086bdadb15",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.7.0",
+          "date": "2026-02-19T03:17:54Z",
+          "size": 4521039,
+          "minOS": "",
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer.ipa",
+          "sha256": "6cc44e52ccc855d6818a758dc6d0e6ca6d40763b33422dd13df9c87f9b4b46b4",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.6.1",
+          "date": "2025-08-19T04:15:32Z",
+          "size": 4232092,
+          "minOS": "",
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.1/LiveContainer.ipa",
+          "sha256": "bec87a5d5c4e46f2f0adbf2a2ac5ec8fb9ccea6dd370409091f687815a89c69e",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.6.0",
+          "date": "2025-08-01T07:55:01Z",
+          "size": 4223004,
+          "minOS": "",
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.0/LiveContainer.ipa",
+          "sha256": "f8c170c0cb541372ed450e1e041e2014c7586e675b90eedccfcf207899ac4eb8",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.5.1",
+          "date": "2025-06-16T06:26:06Z",
+          "size": 2928772,
+          "minOS": "",
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.5.1/LiveContainer.ipa",
+          "sha256": "32f5e1556cb299d3006e77034440182d3bc8a488c829eb740894b8567f14a4d6",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.5.0",
+          "date": "2025-06-15T14:26:24Z",
+          "size": 2928946,
+          "minOS": "",
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.5.0/LiveContainer.ipa",
+          "sha256": "3b031e480d47a46c89e8b33fa125f5640ec7406f9f17ce42a259669db3993a21",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.4.0",
+          "date": "2025-04-20T10:41:31Z",
+          "size": 2764540,
+          "minOS": "",
+          "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.4.0/LiveContainer.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "运行 iOS 应用程序而不安装 !",
+      "translationState": "machine"
+    },
+    {
+      "id": "thewonderofyou.Feather",
+      "name": "Feather",
+      "developer": "CLARATION",
+      "description": "设备端应用签名管理",
+      "descriptionOriginal": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
+      "category": "签名与安装",
+      "icon": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
+      "iconKind": "app",
+      "source": "GitHub: CLARATION/Feather",
+      "sourceURL": "https://github.com/CLARATION/Feather/releases",
+      "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-09T05:49:34Z",
+          "size": 14207944,
+          "minOS": "",
+          "url": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "sha256": "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d",
+          "versionKind": "app"
+        },
+        {
+          "version": "2.9.0",
+          "date": "2026-07-05T02:11:53Z",
+          "size": 14241853,
+          "minOS": "",
+          "url": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+          "sha256": "833c57d3c4bf4b4a9fe408be72e1c720cbb949f736a00286750f50e7915730ea",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.8.2",
+          "date": "2026-04-22T09:18:46Z",
+          "size": 14242031,
+          "minOS": "",
+          "url": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
+          "sha256": "4b93e029f0e779757b51938ac7ec1a3613c3744cc6a66b6bf2142d5ad39025ae",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.7.0",
+          "date": "2026-04-05T16:01:10Z",
+          "size": 14154834,
+          "minOS": "",
+          "url": "https://github.com/claration/feather/releases/download/v2.7.0/Feather.ipa",
+          "sha256": "ae4ec9bf6def2632834df5ba6c76adc8659d07dec749d993e36254a209d7e036",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-02-04T08:07:54Z",
+          "size": 14118478,
+          "minOS": "",
+          "url": "https://github.com/claration/feather/releases/download/v2.6.0/Feather.ipa",
+          "sha256": "01f4d8dc7c8ae97ed82943d668d1937b8ec8009dbfa0b6f45375b815c842a191",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2025-12-23T01:13:23Z",
+          "size": 12720470,
+          "minOS": "",
+          "url": "https://github.com/claration/feather/releases/download/v2.5.0/Feather.ipa",
+          "sha256": "a458af86ed44814324acbc375c5dba98a6689b5e7dadb98eb8aa0da13e205a0a",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.4.0",
+          "date": "2025-09-26T22:49:23Z",
+          "size": 12711617,
+          "minOS": "",
+          "url": "https://github.com/claration/feather/releases/download/v2.4.0/Feather.ipa",
+          "sha256": "14c117b26d7658b1777fa43b6a28bea4f4f94a71c4cfd19ad3c1ddbd90032d1b",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.3.1",
+          "date": "2025-08-08T08:16:25Z",
+          "size": 12633984,
+          "minOS": "",
+          "url": "https://github.com/claration/feather/releases/download/v2.3.1/Feather.ipa",
+          "sha256": "6927656ae08a47c2beab7568d35c9eb2ce29f9d7710e8c42794add2a4eff2227",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.3.0",
+          "date": "2025-08-04T03:04:43Z",
+          "size": 12695588,
+          "minOS": "",
+          "url": "https://github.com/claration/feather/releases/download/v2.3.0/Feather.ipa",
+          "sha256": "a2cdbb8d2163904c4967b31da6d327816ad00ec45643a36c680d3f68fb9fa93d",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.2.2",
+          "date": "2025-06-29T13:25:07Z",
+          "size": 12474512,
+          "minOS": "",
+          "url": "https://github.com/claration/feather/releases/download/v2.2.2/Feather.ipa",
+          "sha256": "58697b32378369b7fb64edcc6946870567a6b4bf9afcaed18554c04ddd8c47c4",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "使用苹果开发者程序的证书部分,在网上免费安装 iOS/iPadOS 应用程序管理器/安装器。",
+      "translationState": "machine"
+    },
+    {
+      "id": "org.provenance-emu.provenance",
+      "name": "Provenance",
+      "developer": "Provenance-Emu",
+      "description": "多平台游戏模拟器",
+      "descriptionOriginal": "iOS & tvOS multi-emulator frontend, supporting various Atari, Bandai, NEC, Nintendo, Sega, SNK and Sony console systems… Get Started:  https://wiki.provenance-emu.com  |",
+      "category": "游戏模拟器",
+      "icon": "https://github.com/Provenance-Emu.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: Provenance-Emu/Provenance",
+      "sourceURL": "https://github.com/Provenance-Emu/Provenance/releases",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-03-14T02:17:44Z",
+          "size": 1076407494,
+          "minOS": "",
+          "url": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
+          "sha256": "2aaf7fe05cbe86a5d8c5c012c4b87a688d68fd160f53cca1f486d2e7d0f70f8c",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2025-11-23T18:54:37Z",
+          "size": 1068698720,
+          "minOS": "",
+          "url": "https://github.com/Provenance-Emu/Provenance/releases/download/3.2.1/Provenance-3.2.1-iOS.ipa",
+          "sha256": "73ee5be54434170081075d6a8402e2bdd570a43847aeb682e5431e884c687853",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2025-11-20T20:56:43Z",
+          "size": 1067861327,
+          "minOS": "",
+          "url": "https://github.com/Provenance-Emu/Provenance/releases/download/3.2.0/Provenance-3.2.0-iOS.ipa",
+          "sha256": "bd21e96a5ff5aff80597f72bb5a5faef148683c1e999479fa04a65e589828562",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.1.1",
+          "date": "2025-11-08T20:03:01Z",
+          "size": 1069600540,
+          "minOS": "",
+          "url": "https://github.com/Provenance-Emu/Provenance/releases/download/3.1.1/Provenance-iOS-3.1.1.ipa",
+          "sha256": "96fd4b2abf6662aca13d7defaec3bd7f3f88be2a6c5ab969bf34ca4ec1ecf6df",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.1.0",
+          "date": "2025-08-18T17:07:19Z",
+          "size": 1069142524,
+          "minOS": "",
+          "url": "https://github.com/Provenance-Emu/Provenance/releases/download/3.1.0/Provenance.ipa",
+          "sha256": "f712b65e46dbeff56459f8a50e885d2c28a9f928234a2a2482374ef52872b311",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.0.6a",
+          "date": "2025-04-01T04:35:18Z",
+          "size": 700853173,
+          "minOS": "",
+          "url": "https://github.com/Provenance-Emu/Provenance/releases/download/3.0.6a/Provenance.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.0.5",
+          "date": "2025-03-13T02:45:06Z",
+          "size": 1052233932,
+          "minOS": "",
+          "url": "https://github.com/Provenance-Emu/Provenance/releases/download/3.0.5/Provenance-3.0.5-iOS.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.0.4",
+          "date": "2025-02-08T22:56:21Z",
+          "size": 893313752,
+          "minOS": "",
+          "url": "https://github.com/Provenance-Emu/Provenance/releases/download/3.0.4/Provenance.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "3.0.2",
+          "date": "2025-01-16T05:20:04Z",
+          "size": 599594548,
+          "minOS": "",
+          "url": "https://github.com/Provenance-Emu/Provenance/releases/download/3.0.2/Provenance.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "iOS & tvOS 多模拟器前端, 支持各种Atari、 Bandai、 NEC、Nintendo、 Sega、 SNK 和 Sony 控制台系统. 启动点 : https://wiki. provenance- emu. com",
+      "translationState": "machine"
+    },
+    {
+      "id": "org.ppsspp.ppsspp-free",
+      "name": "PPSSPP",
+      "developer": "hrydgard",
+      "description": "PSP 模拟器",
+      "descriptionOriginal": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
+      "category": "游戏模拟器",
+      "icon": "https://github.com/hrydgard.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: hrydgard/ppsspp",
+      "sourceURL": "https://github.com/hrydgard/ppsspp/releases",
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-09T13:58:58Z",
+          "size": 20422762,
+          "minOS": "",
+          "url": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+          "sha256": "0fe8c024709b0db75f3f0947467abd884a2552a8a4d1f522ed021a0f6c41a29f",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.20.4",
+          "date": "2026-05-16T12:35:08Z",
+          "size": 31124277,
+          "minOS": "",
+          "url": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
+          "sha256": "822c7042311ff47710c9148c8edb5aab649cf85ce6ba96b9e8190feb91f45a51",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.20.3",
+          "date": "2026-03-15T17:52:47Z",
+          "size": 30981742,
+          "minOS": "",
+          "url": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.3/PPSSPP-iOS-v1.20.3.ipa",
+          "sha256": "463b9e004ab939f5a70b565344553aeb0beff665c48e85603083ec247c972d70",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.20.2",
+          "date": "2026-03-10T13:35:52Z",
+          "size": 30962097,
+          "minOS": "",
+          "url": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.2/PPSSPP-iOS-v1.20.2.ipa",
+          "sha256": "b350842b49e8ed094f9da66bf12422e93521434488151308ffcc659473af62f5",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.20.1",
+          "date": "2026-03-03T14:57:23Z",
+          "size": 30928281,
+          "minOS": "",
+          "url": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.1/PPSSPP-iOS-v1.20.1.ipa",
+          "sha256": "69d63c7063f44ee7f33e17825b50cca7294945ac32a1ee1fee2b92f6fd5f788d",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.20",
+          "date": "2026-03-03T14:30:33Z",
+          "size": 30929357,
+          "minOS": "",
+          "url": "https://github.com/hrydgard/ppsspp/releases/download/v1.20/PPSSPP-iOS-v1.20.ipa",
+          "sha256": "f70980c08b0f0ea31861870f9d5634cf29be63ffedf0745cf4e04d5356e72aab",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.19.3",
+          "date": "2025-07-15T10:11:50Z",
+          "size": 29930616,
+          "minOS": "",
+          "url": "https://github.com/hrydgard/ppsspp/releases/download/v1.19.3/PPSSPP-iOS-v1.19.3.ipa",
+          "sha256": "e604412d637a9e3d52b0cbde4e39213f7d85a609256b400d77491b10566a18bc",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "Android、 Windows、Mac、Linux 和 iOS 的 PSP 模拟器, 以 C++ 撰写。 要贡献吗 ? 加入我们加入 Discord 网站 https:// discord.gg/5NJB6dD , 或者直接发送拉动请求/ 问题 。",
+      "translationState": "machine"
+    },
+    {
+      "id": "com.xitrix.iTorrent2",
+      "name": "iTorrent",
+      "developer": "XITRIX",
+      "description": "文件传输客户端",
+      "descriptionOriginal": "Torrent client for iOS 16+",
+      "category": "文件管理",
+      "icon": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
+      "iconKind": "app",
+      "source": "GitHub: XITRIX/iTorrent",
+      "sourceURL": "https://github.com/XITRIX/iTorrent/releases",
+      "versions": [
+        {
+          "version": "2.3.0-1",
+          "date": "2026-12-01T13:25:01Z",
+          "size": 25073464,
+          "minOS": "",
+          "url": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "sha256": "28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.2.0-1",
+          "date": "2026-07-19T09:59:41Z",
+          "size": 24288935,
+          "minOS": "",
+          "url": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
+          "sha256": "50457a89299bd62836ca1eb1ae0a5adbe097454c58ce67605bbe6710c37193d7",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1.1-1",
+          "date": "2025-12-18T09:43:35Z",
+          "size": 8362011,
+          "minOS": "",
+          "url": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.1-1/iTorrent.ipa",
+          "sha256": "8194f03444534d41eeac799f09bb7b7a73877606ba1573999f0c28987a379c1a",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1.0-1",
+          "date": "2025-10-25T08:40:14Z",
+          "size": 7092275,
+          "minOS": "",
+          "url": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.0-1/iTorrent.ipa",
+          "sha256": "801195733584a7a468c5e2f08d28f6f267b3db956f6430e6420f4c21364dd6a7",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.0.15-1",
+          "date": "2025-09-21T23:04:40Z",
+          "size": 7090878,
+          "minOS": "",
+          "url": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.15-1/iTorrent.ipa",
+          "sha256": "2977378c3ce7f9585fd4bccb637e514baa1bca87c1c4fb233213b109fb45c770",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.0.14-1",
+          "date": "2024-11-29T17:59:41Z",
+          "size": 7027297,
+          "minOS": "",
+          "url": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.14-1/iTorrent.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.0.13-2",
+          "date": "2024-11-23T16:53:53Z",
+          "size": 7025619,
+          "minOS": "",
+          "url": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.13-2/iTorrent.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.0.12-1",
+          "date": "2024-11-11T22:11:49Z",
+          "size": 7002771,
+          "minOS": "",
+          "url": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.12-1/iTorrent.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.0.11-3",
+          "date": "2024-10-05T23:16:54Z",
+          "size": 7002901,
+          "minOS": "",
+          "url": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.11-3/iTorrent.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.0.10-1",
+          "date": "2024-07-29T22:10:24Z",
+          "size": 6581661,
+          "minOS": "",
+          "url": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.10-1/iTorrent.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "iOS 16+ iOS 16 的种子客户端",
+      "translationState": "machine"
+    },
+    {
+      "id": "Lolendor.LBox",
+      "name": "LBox",
+      "developer": "Lolendor",
+      "description": "应用资源管理",
+      "descriptionOriginal": "A native iOS repository manager and downloader offering seamless integration with LiveContainer. Browse public sources, download IPAs, and install/launch apps directly on your device.",
+      "category": "实用工具",
+      "icon": "https://github.com/Lolendor.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: Lolendor/LBox",
+      "sourceURL": "https://github.com/Lolendor/LBox/releases",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2025-12-08T02:13:43Z",
+          "size": 614768,
+          "minOS": "",
+          "url": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
+          "sha256": "e1e8e280ee6c0e510ccdbb6d75ce13fe841396b1a832ede50e73da5a343031d2",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.1",
+          "date": "2025-12-06T07:07:39Z",
+          "size": 603138,
+          "minOS": "",
+          "url": "https://github.com/Lolendor/LBox/releases/download/v1.1/LBox.ipa",
+          "sha256": "9cca8d86310ddf4198f34673ae06d448b22bcb8bd91b252bf9662be1f6468aa1",
+          "versionKind": "release"
+        },
+        {
+          "version": "build-2",
+          "date": "2025-12-05T16:58:10Z",
+          "size": 542635,
+          "minOS": "",
+          "url": "https://github.com/Lolendor/LBox/releases/download/build-2/LBox.ipa",
+          "sha256": "62503f7588822ce0899068ed0cc6c9c1651af20c1472183e7bca70f17238ca37",
+          "versionKind": "release"
+        },
+        {
+          "version": "build-1",
+          "date": "2025-12-05T08:00:24Z",
+          "size": 4057039,
+          "minOS": "",
+          "url": "https://github.com/Lolendor/LBox/releases/download/build-1/LBox.ipa",
+          "sha256": "a0989bf93f91d143a3413eedb994a0b243f13b724c64205d5bfb8ac79d61a25a",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "本地的 iOS 仓库管理器和下载器, 提供与 LiveContainer 的无缝整合。 浏览公共来源, 下载 IPA , 直接在您的设备上安装/ 启动应用程序 。",
+      "translationState": "machine"
+    },
+    {
+      "id": "com.jevon.pocket8",
+      "name": "Pocket8",
+      "developer": "jevonlipsey",
+      "description": "PICO-8 游戏播放器",
+      "descriptionOriginal": "An iOS Native Emulator for the PICO-8 fantasy console. Free and Open Source. Experimental Alpha available for Android!",
+      "category": "游戏模拟器",
+      "icon": "https://github.com/jevonlipsey.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: jevonlipsey/pico-ios",
+      "sourceURL": "https://github.com/jevonlipsey/pico-ios/releases",
+      "versions": [
+        {
+          "version": "1.6.2",
+          "date": "2026-01-22T23:33:34Z",
+          "size": 19479747,
+          "minOS": "",
+          "url": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+          "sha256": "b6c1003801ac5368a45dc3e10a7a752e08fc24da13b57bbe7a275ae5432a0504",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.6.1",
+          "date": "2026-01-22T02:52:25Z",
+          "size": 19479442,
+          "minOS": "",
+          "url": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.1/pocket8.ipa",
+          "sha256": "80a3b19848a1522e60e7a853fb02266f6ae91187bb555597dc66331afe04298c",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.5",
+          "date": "2025-12-30T07:37:04Z",
+          "size": 5281979,
+          "minOS": "",
+          "url": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.5/pocket8.ipa",
+          "sha256": "8306d833db0115ac5fc6f6a8481fb58d5f96e0a20110dad8201bc697a4ba1bc1",
+          "versionKind": "release"
+        },
+        {
+          "version": ".1.4.2",
+          "date": "2025-12-27T11:30:02Z",
+          "size": 14236112,
+          "minOS": "",
+          "url": "https://github.com/jevonlipsey/pico-ios/releases/download/v.1.4.2/pocket8.ipa",
+          "sha256": "1f29bdb125e92ee2e305cffd2236458f8d169dd75999d2efc44087f7844fa580",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2025-12-27T09:06:44Z",
+          "size": 14234978,
+          "minOS": "",
+          "url": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.4.1/pocket8.ipa",
+          "sha256": "9d6b095b91f618ca0906680ccc630054eef4fe00c0a5898d9a541f35c94feea1",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.4",
+          "date": "2025-12-26T09:50:34Z",
+          "size": 14233466,
+          "minOS": "",
+          "url": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.4/pocket8.ipa",
+          "sha256": "bc29c915afd2dd0cb3003503c575c5bd271c5192a588c31e4e27bf8d6ffa5489",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.3",
+          "date": "2025-12-25T20:15:35Z",
+          "size": 14226069,
+          "minOS": "",
+          "url": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.3/pocket8.ipa",
+          "sha256": "c9c23cde313aadeca0555f64e7b4f5d5ea938bb8f10800e1303cab596e9cfbd7",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.2",
+          "date": "2025-12-25T14:13:14Z",
+          "size": 14225560,
+          "minOS": "",
+          "url": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.2/pocket8.ipa",
+          "sha256": "7760e0b0cb50951b78e2f11cc23fa45a98680753992dbbb8f3080e7b635660d3",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.1",
+          "date": "2025-12-25T13:34:37Z",
+          "size": 14224917,
+          "minOS": "",
+          "url": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.1/pocket8.ipa",
+          "sha256": "d75b5df49a2cf8c2acbdff97572585de6571f0e33967e152fcd6be446ea32169",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0",
+          "date": "2025-12-25T13:05:41Z",
+          "size": 14225314,
+          "minOS": "",
+          "url": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.0/pocket8.ipa",
+          "sha256": "ddefdace1e7e9c84bdbbc3abe51b55675ca7f5cb6fe39e49d254596675ea4b1c",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "iOS PICO-8 幻想控制台的本地模拟器。 自由开放源码。 Android 可用实验阿尔法!",
+      "translationState": "machine"
+    },
+    {
+      "id": "net.inveil.oriel",
+      "name": "Oriel",
+      "developer": "Ventspew",
+      "description": "原生 WebKit 浏览器",
+      "descriptionOriginal": "Oriel — native WebKit browser for iOS, iPadOS, and macOS",
+      "category": "浏览器",
+      "icon": "https://github.com/Ventspew.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: Ventspew/openoriel",
+      "sourceURL": "https://github.com/Ventspew/openoriel/releases",
+      "versions": [
+        {
+          "version": "1.0.0-71",
+          "date": "2026-07-19T20:36:47Z",
+          "size": 7640116,
+          "minOS": "",
+          "url": "https://github.com/Ventspew/openoriel/releases/download/v1.0.0-71/Oriel-1.0.0-71-unsigned.ipa",
+          "sha256": "c05c05e68305a5040226b4c854ce4c8d8e70862dbf7cc2fd1f0cace1195058be",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.0-70",
+          "date": "2026-07-19T20:25:34Z",
+          "size": 7640114,
+          "minOS": "",
+          "url": "https://github.com/Ventspew/openoriel/releases/download/v1.0.0-70/Oriel-1.0.0-70-unsigned.ipa",
+          "sha256": "7c81bb0c8be2db2e8a67b0a474a8e04616d7478fa8cd51a86b44db78efe48765",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.0-69",
+          "date": "2026-07-19T20:16:19Z",
+          "size": 7640116,
+          "minOS": "",
+          "url": "https://github.com/Ventspew/openoriel/releases/download/v1.0.0-69/Oriel-1.0.0-69-unsigned.ipa",
+          "sha256": "3d5113a7f4ebfc3424000d0edb05f34aef5ab8a137625c88346cf7a0e4edb90b",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.0-68",
+          "date": "2026-07-19T20:08:06Z",
+          "size": 7640115,
+          "minOS": "",
+          "url": "https://github.com/Ventspew/openoriel/releases/download/v1.0.0-68/Oriel-1.0.0-68-unsigned.ipa",
+          "sha256": "12c0e88834bcb083abbe3fcbc23b940d6d2e05b90a75062aeff738ce676f9051",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.0-67",
+          "date": "2026-07-19T19:31:32Z",
+          "size": 7640172,
+          "minOS": "",
+          "url": "https://github.com/Ventspew/openoriel/releases/download/v1.0.0-67/Oriel-1.0.0-67-unsigned.ipa",
+          "sha256": "bc6a29be1839842db2f2d8d3a076122a29b1b1e420a1974f7cad2c60d4a89e3c",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.0-66",
+          "date": "2026-07-19T19:25:39Z",
+          "size": 7640173,
+          "minOS": "",
+          "url": "https://github.com/Ventspew/openoriel/releases/download/v1.0.0-66/Oriel-1.0.0-66-unsigned.ipa",
+          "sha256": "82a1085619ce94ba85b58842268f39829dcfe4ef8424103d27ceac5c88fae30c",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.0-63",
+          "date": "2026-07-19T17:47:44Z",
+          "size": 7637984,
+          "minOS": "",
+          "url": "https://github.com/Ventspew/openoriel/releases/download/v1.0.0-63/Oriel-1.0.0-63-unsigned.ipa",
+          "sha256": "c9d726f7af2bbba7b1fa12ce454900768ef190b4b76a11119b062e72637417ae",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.0-62",
+          "date": "2026-07-19T17:17:32Z",
+          "size": 7558380,
+          "minOS": "",
+          "url": "https://github.com/Ventspew/openoriel/releases/download/v1.0.0-62/Oriel-1.0.0-62-unsigned.ipa",
+          "sha256": "88211f96d42e0444e3fd042aa54902dbc03f6e32a95eebedcfb149b3f684b700",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.0-61",
+          "date": "2026-07-19T15:52:37Z",
+          "size": 7513812,
+          "minOS": "",
+          "url": "https://github.com/Ventspew/openoriel/releases/download/v1.0.0-61/Oriel-1.0.0-61-unsigned.ipa",
+          "sha256": "b9f325b17301c05e07afcf8525b0dc259d80acdbed741dec8d1d67e8a6564077",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.0-60",
+          "date": "2026-07-19T15:36:15Z",
+          "size": 7519118,
+          "minOS": "",
+          "url": "https://github.com/Ventspew/openoriel/releases/download/v1.0.0-60/Oriel-1.0.0-60-unsigned.ipa",
+          "sha256": "3485625f1dcc32d031ecc886c545f7b198b8b8d8cef1499fd582a761defa2e31",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "Oriel——iOS、iPadOS和macOS的本地 WebKit浏览器",
+      "translationState": "machine"
+    },
+    {
+      "id": "github:linroid/ketch",
+      "name": "Ketch",
+      "developer": "linroid",
+      "description": "下载管理工具",
+      "descriptionOriginal": "A fast, open-source download manager for every device you own.",
+      "category": "文件管理",
+      "icon": "https://github.com/linroid.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: linroid/Ketch",
+      "sourceURL": "https://github.com/linroid/Ketch/releases",
+      "versions": [
+        {
+          "version": "0.10.5",
+          "date": "2026-11-14T10:56:14Z",
+          "size": 29921372,
+          "minOS": "",
+          "url": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
+          "sha256": "3d4f43452004b1bb04e54ee18b467330bed340e819dd20708c454c1324ea01f0",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.10.2",
+          "date": "2026-10-29T11:59:41Z",
+          "size": 29659453,
+          "minOS": "",
+          "url": "https://github.com/linroid/Ketch/releases/download/v0.10.2/ketch-ios-0.10.2.ipa",
+          "sha256": "8186ea8245c5b4074e1c8dedc2ba9a4c0b94320543cc6c3506764ebdea3683ae",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.10.1",
+          "date": "2026-10-20T10:26:25Z",
+          "size": 29472210,
+          "minOS": "",
+          "url": "https://github.com/linroid/Ketch/releases/download/v0.10.1/ketch-ios-0.10.1.ipa",
+          "sha256": "29c8ed162accc652e975b2786fe58525491d2351a3b824523cad9e29921c1fb9",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.10.0",
+          "date": "2026-10-18T10:07:40Z",
+          "size": 29466091,
+          "minOS": "",
+          "url": "https://github.com/linroid/Ketch/releases/download/v0.10.0/ketch-ios-0.10.0.ipa",
+          "sha256": "889e8619feac1a5c54198e2b71ce1275fddbb07c83ccf77e9ddf0ed79bbcfc4a",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.9.1",
+          "date": "2026-10-16T08:51:27Z",
+          "size": 28776831,
+          "minOS": "",
+          "url": "https://github.com/linroid/Ketch/releases/download/v0.9.1/ketch-ios-0.9.1.ipa",
+          "sha256": "ab50d93e00950271556a29bbda660f9c1564975da4f2c5a7c1a73aa9d4965e0d",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "一个快速的,开放源码下载管理器 为你拥有的每一个设备。",
+      "translationState": "machine"
+    },
+    {
+      "id": "github:lukelefox/ninefin",
+      "name": "NineFin",
+      "developer": "LukeLeFox",
+      "description": "旧版 iOS Jellyfin 客户端",
+      "descriptionOriginal": "Native Jellyfin client for legacy iOS 9 devices — iPhone, iPad, ARMv7, Objective-C/Theos",
+      "category": "影音播放",
+      "icon": "https://github.com/LukeLeFox.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: LukeLeFox/NineFin",
+      "sourceURL": "https://github.com/LukeLeFox/NineFin/releases",
+      "versions": [
+        {
+          "version": "0.8.0",
+          "date": "2026-12-04T09:17:55Z",
+          "size": 428610,
+          "minOS": "",
+          "url": "https://github.com/LukeLeFox/NineFin/releases/download/v0.8.0/dev.luke.ninefin_0.8.0.ipa",
+          "sha256": "ddb1b85cf93bbed30d955559238c26286e4457f9f9466c7b4b9a9f2a2e089186",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.7.5",
+          "date": "2026-10-11T21:19:20Z",
+          "size": 413136,
+          "minOS": "",
+          "url": "https://github.com/LukeLeFox/NineFin/releases/download/v0.7.5/dev.luke.ninefin_0.7.5.ipa",
+          "sha256": "415efe91130ae948bb9f2fe410c49e8742b0820f45b7879ca3aacfaf7f4a649d",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.7.4",
+          "date": "2026-10-09T22:00:25Z",
+          "size": 399927,
+          "minOS": "",
+          "url": "https://github.com/LukeLeFox/NineFin/releases/download/v0.7.4/dev.luke.ninefin_0.7.4.ipa",
+          "sha256": "6ca6f98ab7217485a989689025405176e01fa754ba1ffae76b8357e7aac8fe69",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.7.3",
+          "date": "2026-10-06T22:42:31Z",
+          "size": 365772,
+          "minOS": "",
+          "url": "https://github.com/LukeLeFox/NineFin/releases/download/v0.7.3/dev.luke.ninefin_0.7.3.ipa",
+          "sha256": "adb67147852117b3ab1555b7ecc89f2acfe99159b88e5c71826fd3a680ef5f05",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.7.2",
+          "date": "2026-10-05T22:31:27Z",
+          "size": 327726,
+          "minOS": "",
+          "url": "https://github.com/LukeLeFox/NineFin/releases/download/v0.7.2/dev.luke.ninefin_0.7.2.ipa",
+          "sha256": "a89dd45431354489c0cda44eef6f138011fbd75e0ddbe8555fa4ffa6a7398591",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "传统的iOS 9设备-iPhone、iPad、ARMv7、目标C/Theos的本地 Jellyfin客户端",
+      "translationState": "machine"
+    },
+    {
+      "id": "net.kdt.pojavlauncher",
+      "name": "PojavLauncher",
+      "developer": "PojavLauncherTeam",
+      "description": "Java 游戏启动器",
+      "descriptionOriginal": "A Minecraft: Java Edition Launcher for Android and iOS based on Boardwalk. Succeeded by https://github.com/AngelAuraMC/Amethyst-iOS",
+      "category": "游戏娱乐",
+      "icon": "https://github.com/PojavLauncherTeam.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: PojavLauncherTeam/PojavLauncher_iOS",
+      "sourceURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2023-05-06T20:56:25Z",
+          "size": 108175347,
+          "minOS": "",
+          "url": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1.3",
+          "date": "2023-01-17T15:55:35Z",
+          "size": 109654128,
+          "minOS": "",
+          "url": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.1.3/net.kdt.pojavlauncher-2.1.3.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1.2",
+          "date": "2023-01-02T09:42:57Z",
+          "size": 109652551,
+          "minOS": "",
+          "url": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.1.2/net.kdt.pojavlauncher-2.1.2.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2022-12-18T23:29:11Z",
+          "size": 109652595,
+          "minOS": "",
+          "url": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.1.1/net.kdt.pojavlauncher-2.1.1.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1",
+          "date": "2022-12-10T18:04:31Z",
+          "size": 109651956,
+          "minOS": "",
+          "url": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.1/net.kdt.pojavlauncher-2.1.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "由https://github.com/AngelAuraMC/Amethyst-iOS取代",
+      "translationState": "machine"
+    },
+    {
+      "id": "github:jellyfin/swiftfin",
+      "name": "Swiftfin",
+      "developer": "jellyfin",
+      "description": "Jellyfin 客户端",
+      "descriptionOriginal": "Native Jellyfin Client for iOS and tvOS",
+      "category": "影音播放",
+      "icon": "https://github.com/jellyfin.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: jellyfin/Swiftfin",
+      "sourceURL": "https://github.com/jellyfin/Swiftfin/releases",
+      "versions": [
+        {
+          "version": "70",
+          "date": "2022-01-20T19:40:53Z",
+          "size": 24133537,
+          "minOS": "",
+          "url": "https://github.com/jellyfin/Swiftfin/releases/download/v70/Swiftfin.iOS.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "iOS 和 tvOS 的本地 Jellyfin 客户端",
+      "translationState": "machine"
     }
-  ]
+  ],
+  "translationModel": "Helsinki-NLP/opus-mt-en-zh"
 }

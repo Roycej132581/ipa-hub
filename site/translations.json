@@ -1,0 +1,20 @@
+{
+  "882cbbcd66233867fb9d1748e4461c2539b3d50392e7aaf30241f5de0f0ceb5b": "Alt Store 是非监禁性设备的一个替代应用程序仓库。 Alt Store 允许您安装 Delta, 一个用于iOS 的全在模拟器, 以及从文件应用程序中侧载其它 .ipa 文件 。",
+  "24083b05e94570bb6c85e8935cfb0b9459bed31865496168a6c776498f5944b9": "Delta是iOS和iPadOS的全在模拟器。Delta利用其前身GBA4iOS的长处,同时扩大范围,包括支持更多的游戏系统,如NES、SNES、N64、NINENDO DS和Sega创世纪。 任天堂娱乐系统 任天堂 64 游戏男孩 (彩色) • 游戏男孩前进 任天堂 DS • 电子创世多玩家 与世界各地的朋友玩在线兼容的任天堂 DS游戏! • 通过社区 Nintendo WFC 服务器连接 。 - PS4, PS5 · Xbox One S, Xbox S, Xbox Series X · MFi游戏控制器 · Blue牙和有线键盘 RetroAchievements · 与您的RetroAchiement 账户签名以赚取收入 在任何支持的游戏中取得成就 。 支持核心模式, 该模式会禁用装入保存状态和使用欺骗 。 启动游戏时显示您的成就进度 。 保存国家 。 保存国家 保存和装入任何游戏的保存状态 。 锁定保存状态以防止它们成为游戏对象 。 锁定保存状态以防止它们成为游戏对象 。 不意外",
+  "59b4527510561fa5cebcd9f08b325e33a1cb7d0e642e88a7d3eec6190386c935": "Clip 是iOS 的简单剪贴板管理器。 与其他剪贴板管理器不同, Clip 可以在背景中继续监视您的剪贴板。 您不再需要记住手动打开或共享一个应用程序以保存剪贴板; 照您通常的做法复制和粘贴, 剪贴会 除了背景监测之外,剪贴页还具有以下特征: 保存文本、 URL 和复制到剪贴板的图像 。 复制、 删除或分享保存到剪贴板的任何剪贴页 。 定制历史限制 。 今天下载剪贴板 , 并且不再担心失去剪贴板 !",
+  "9998a6328b85177f39566ffab1a3f218c7f500ca63a15066f00400e71d1848e5": "UTM 是 iOS 的全功能虚拟机主机主机。 简而言之, 它允许您运行 Windows、 Android , 以及您的 iPhone 和 iPad 。 此版本需要使用 AltJIT 。 安装 UTM SE 进行较慢的模拟, 无需 JIT 。 更多信息, 参见 https:// getutm. app/ terasics: • 模拟任何处理器 30+ 。 由qemu 支持的处理器,包括x86_64、ARM64和RISC-V 支持的qemu 处理器,包括x86_64、ARM64和RISC-V 运行任何操作系统视窗、Linux,并在应用软件中更本地和安全地运行iOS 。 iPad. 无需越狱 免费开放源UTM及其附属物都是自由和开放源码 容易使用配置和定制本地用户界面中的 VM",
+  "9cf49dad04ad1947532d7c99aa89677e77cd534e12f581a5b8783639c2d77763": "UTM 是 iOS 的全功能虚拟机主机主机。 简而言之, 它允许您运行 Windows, Android , 以及您的 iPhone 和 iPad 。 此版本运行于所有 iOS 14+ 设备上, 但缺少 JIT 支持, 且比常规 UTM 慢。 更多信息见 https:// getutm. ap/ terasics: • 模拟任何 由qemu 支持的处理器30+处理器,包括x86_64、ARM64和RISC-V 支持的处理器,包括x86_64、ARM64和RISC-V ——运行任何操作系统视窗、Linux,并在应用软件中更本地和安全地运行iOS系统;与SPICE和与TCG 高度兼容性iOS 14+的JIT汇编一起,快速模拟半虚拟化;支持高兼容性iOS 14+。 iPhone 和 iPad. 不需要越狱 免费开放源UTM及其附属关系都是自由和开放的来源 容易使用配置和定制本地用户界面的 VM",
+  "1a7f9b32f70aafb16b179fb0b831d9ba85dd167e80edc89aeb22ada8086a93ec": "Side Store是Alt Store的叉子 不需要高级服务员",
+  "4c056144610f565102e8d2bb1e7976dd1eff73a0a629ebbb79402703c9e8fa6d": "运行 iOS 应用程序而不安装 !",
+  "a77392ca4f547eb45261ff8a8ed222f37e6ffb50a81fbc32fc66a93c85c03e06": "使用苹果开发者程序的证书部分,在网上免费安装 iOS/iPadOS 应用程序管理器/安装器。",
+  "2ce08332d48575a1d7eb34daa7bf3dedb14395ad1b265ddd9cdf7cee8b3395c6": "iOS & tvOS 多模拟器前端, 支持各种Atari、 Bandai、 NEC、Nintendo、 Sega、 SNK 和 Sony 控制台系统. 启动点 : https://wiki. provenance- emu. com",
+  "a40864678b77065802c5fc8a7845ead73f8ba996ad3c84f8d1048b653162d73e": "Android、 Windows、Mac、Linux 和 iOS 的 PSP 模拟器, 以 C++ 撰写。 要贡献吗 ? 加入我们加入 Discord 网站 https:// discord.gg/5NJB6dD , 或者直接发送拉动请求/ 问题 。",
+  "4b7d6e2669a60c4a3910b68864d397e3f12486e8ab4a8d1a2b7184db7bc62949": "iOS 16+ iOS 16 的种子客户端",
+  "93192c9a49c34f609478a869428f04902a29d66f161af51375dcc204e6d88c5b": "本地的 iOS 仓库管理器和下载器, 提供与 LiveContainer 的无缝整合。 浏览公共来源, 下载 IPA , 直接在您的设备上安装/ 启动应用程序 。",
+  "4ed8c301b7aa10461acd198b2b2292ff57f325893e540af495e0fd7c8fa124f2": "iOS PICO-8 幻想控制台的本地模拟器。 自由开放源码。 Android 可用实验阿尔法!",
+  "30add4bd07c0a33fe50d443f2ada0e0161009b295dd4ba76322a72964ed723a2": "Oriel——iOS、iPadOS和macOS的本地 WebKit浏览器",
+  "b42be8ae6ad889bd080398ed75b35f5a66ac39954cc1e1d3bcd4fcee5c1536b8": "一个快速的,开放源码下载管理器 为你拥有的每一个设备。",
+  "65ca214f4d8e4004dd419576d023466c98f768915c703609e67b5e2029d94de2": "传统的iOS 9设备-iPhone、iPad、ARMv7、目标C/Theos的本地 Jellyfin客户端",
+  "4a1ab3b963d9c57dcdf6ca5c39cc3c15f115b0575916bd51d506358593e6dd91": "由https://github.com/AngelAuraMC/Amethyst-iOS取代",
+  "a0af20798bea61add54af2294ec31585f59aefe2f72b0d0707482980043a9e46": "iOS 和 tvOS 的本地 Jellyfin 客户端"
+}
