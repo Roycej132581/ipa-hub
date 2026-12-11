@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:18:17.701054+00:00",
+  "updated": "2026-12-11T19:23:11.306368+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -8,6 +8,82 @@
     {
       "name": "UTM",
       "state": "ok"
+    },
+    {
+      "name": "SideStore",
+      "state": "failed"
+    },
+    {
+      "name": "LiveContainer",
+      "state": "failed"
+    },
+    {
+      "name": "Feather",
+      "state": "failed"
+    },
+    {
+      "name": "Provenance",
+      "state": "failed"
+    },
+    {
+      "name": "PPSSPP",
+      "state": "failed"
+    },
+    {
+      "name": "iTorrent",
+      "state": "failed"
+    },
+    {
+      "name": "iSH",
+      "state": "failed"
+    },
+    {
+      "name": "LBox",
+      "state": "failed"
+    },
+    {
+      "name": "Flycast",
+      "state": "failed"
+    },
+    {
+      "name": "DolphiniOS",
+      "state": "failed"
+    },
+    {
+      "name": "Pocket8",
+      "state": "failed"
+    },
+    {
+      "name": "Code App",
+      "state": "failed"
+    },
+    {
+      "name": "Yattee",
+      "state": "failed"
+    },
+    {
+      "name": "Oriel",
+      "state": "failed"
+    },
+    {
+      "name": "Ketch",
+      "state": "failed"
+    },
+    {
+      "name": "NineFin",
+      "state": "failed"
+    },
+    {
+      "name": "PojavLauncher",
+      "state": "failed"
+    },
+    {
+      "name": "Swiftfin",
+      "state": "failed"
+    },
+    {
+      "name": "Moonlight",
+      "state": "failed"
     }
   ],
   "apps": [
@@ -16,7 +92,7 @@
       "name": "AltStore",
       "developer": "Riley Testut",
       "description": "AltStore is an alternative app store for non-jailbroken devices. \n\nThis version of AltStore allows you to install Delta, an all-in-one emulator for iOS, as well as sideload other .ipa files from the F",
-      "category": "实用工具",
+      "category": "签名与安装",
       "icon": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
       "source": "AltStore",
       "sourceURL": "https://cdn.altstore.io/file/altstore/apps.json",
@@ -148,7 +224,7 @@
       "name": "Delta",
       "developer": "Riley Testut",
       "description": "Classic games in your pocket.",
-      "category": "游戏娱乐",
+      "category": "游戏模拟器",
       "icon": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
       "source": "AltStore",
       "sourceURL": "https://cdn.altstore.io/file/altstore/apps.json",
