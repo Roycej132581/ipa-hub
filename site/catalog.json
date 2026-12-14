@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:34:43.025459+00:00",
+  "updated": "2026-12-14T03:47:48.075118+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -1474,7 +1474,7 @@
     }
   ],
   "telegram": {
-    "checked": "2026-12-13T07:34:47.148495+00:00",
+    "checked": "2026-12-14T03:47:51.295846+00:00",
     "mode": "official-link-match",
     "channels": [
       {
@@ -1496,7 +1496,7 @@
       {
         "channel": "iosrxwy",
         "state": "ok",
-        "messages": 13,
+        "messages": 14,
         "matches": 0,
         "adsFiltered": 0,
         "rightsFiltered": 0
