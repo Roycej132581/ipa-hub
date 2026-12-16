@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:20:40.047313+00:00",
+  "updated": "2026-12-16T17:15:15.116594+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -1474,16 +1474,16 @@
     }
   ],
   "telegram": {
-    "checked": "2026-12-16T02:20:43.812736+00:00",
+    "checked": "2026-12-16T17:15:28.127654+00:00",
     "mode": "official-link-match",
     "channels": [
       {
         "channel": "ae86_ok",
-        "state": "unavailable",
-        "messages": 0,
+        "state": "ok",
+        "messages": 13,
         "matches": 0,
         "adsFiltered": 0,
-        "rightsFiltered": 0
+        "rightsFiltered": 1
       },
       {
         "channel": "ae86_ios",
@@ -1496,7 +1496,7 @@
       {
         "channel": "iosrxwy",
         "state": "ok",
-        "messages": 14,
+        "messages": 16,
         "matches": 0,
         "adsFiltered": 0,
         "rightsFiltered": 0
