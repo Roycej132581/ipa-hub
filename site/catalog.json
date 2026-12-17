@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:08:30.635955+00:00",
+  "updated": "2026-12-17T15:47:50.605786+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -3575,14 +3575,32 @@
       "sourceURL": "https://github.com/CKopoer/BiliSail/releases",
       "versions": [
         {
+          "version": "1.3.3+7",
+          "date": "2026-12-17T14:51:11Z",
+          "size": 48892563,
+          "minOS": "",
+          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B7/BiliSail-1.3.3%2B7-ios-arm64-unsigned.ipa",
+          "sha256": "82f02163aee99a6f6d0063f0110e0d84d0520358203c3f5e12a33b3864abe6f5",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "1.3.3+4",
+          "date": "2026-12-16T05:04:39Z",
+          "size": 48832211,
+          "minOS": "",
+          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B4/BiliSail-1.3.3%2B4-ios-arm64-unsigned.ipa",
+          "sha256": "1983d723942f1077487bb5d0f1f717de1f06ecc31f5732415fae56659155b14b",
+          "versionKind": "release"
+        },
+        {
           "version": "1.3.3+3",
           "date": "2026-12-13T17:02:43Z",
           "size": 48758536,
           "minOS": "",
           "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B3/BiliSail-1.3.3%2B3-ios-arm64-unsigned.ipa",
           "sha256": "62f74aea3d53a917be5b296f446510b0b3afe1756446aac08c7e8297bc7579ae",
-          "versionKind": "release",
-          "linkState": "redirect"
+          "versionKind": "release"
         },
         {
           "version": "1.3.3+2",
@@ -3645,24 +3663,6 @@
           "minOS": "",
           "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B2/BiliSail-1.3.2%2B2-ios-arm64-unsigned.ipa",
           "sha256": "f562daf1e4eab391618aed180b026d7340a3921963ca0abc20cc65fbbc306007",
-          "versionKind": "release"
-        },
-        {
-          "version": "1.3.2+1",
-          "date": "2026-11-29T14:57:39Z",
-          "size": 48563689,
-          "minOS": "",
-          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B1/BiliSail-1.3.2%2B1-ios-arm64-unsigned.ipa",
-          "sha256": "1409f02f12caf287abaa0af514bff7074b2de877a7a04ce5eab593b279f18b56",
-          "versionKind": "release"
-        },
-        {
-          "version": "1.3.2+0",
-          "date": "2026-11-29T10:22:37Z",
-          "size": 48546912,
-          "minOS": "",
-          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B0/BiliSail-1.3.2%2B0-ios-arm64-unsigned.ipa",
-          "sha256": "0c97d00eb02afce4c39898b5a3087b115692f92130ff406abf7eec9aec4fe77e",
           "versionKind": "release"
         }
       ],
@@ -3797,14 +3797,23 @@
       "sourceURL": "https://github.com/kolbicz/WQFiles/releases",
       "versions": [
         {
+          "version": "0.9.74",
+          "date": "2026-12-17T12:20:40Z",
+          "size": 4032978,
+          "minOS": "",
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+          "sha256": "91cbc99f016d9cf517da5e872663a5d5619553c913e24e63da6f463cd9bc6ccf",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
           "version": "0.9.73",
           "date": "2026-12-16T11:50:24Z",
           "size": 4009125,
           "minOS": "",
           "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
           "sha256": "55198380b09c66ada987b054de7225d95ee52db52e5ddc5810ceeda6695bce06",
-          "versionKind": "release",
-          "linkState": "redirect"
+          "versionKind": "release"
         },
         {
           "version": "0.9.72",
@@ -3877,15 +3886,6 @@
           "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
           "sha256": "59de5f197f64d1722a728ae3a9de118f4d3f5822a3d872f33889e28f5e2b9d59",
           "versionKind": "release"
-        },
-        {
-          "version": "0.9.50",
-          "date": "2026-12-07T19:05:23Z",
-          "size": 3618141,
-          "minOS": "",
-          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
-          "sha256": "76ac1bd659c9f110207a5be352b7e670d579fd4b721c80a40dc9d182782e7b69",
-          "versionKind": "release"
         }
       ],
       "telegramSources": [
@@ -3948,17 +3948,123 @@
   },
   "format": 2,
   "discovery": [
-    "faroukbmiled/RyukSign",
-    "mengangs/ipadn",
-    "Visxoz/Lily-ios",
     "noneedtobesad7-sketch/Livebox",
+    "mengangs/ipadn",
+    "faroukbmiled/RyukSign",
+    "Visxoz/Lily-ios",
     "mirazbakis/AltLoad"
   ],
   "discoveryCached": false,
   "telegram": {
-    "checked": "2026-12-17T09:09:47.905321+00:00",
+    "checked": "2026-12-17T15:50:07.785086+00:00",
     "mode": "preview-metadata",
     "records": [
+      {
+        "file": "LiquidGlassHelper-1.0.3.ipa",
+        "name": "LiquidGlassHelper",
+        "kind": "attachment",
+        "version": "1.0.3",
+        "size": "1.8 MB",
+        "category": "影音播放",
+        "summary": "😀 支持 iOS26-27.4开启 微信、QQ、淘宝、小红书、微博、哔哩哔哩、TikTok、X 的液态玻璃。",
+        "photo": "",
+        "date": "2026-12-17T13:23:19+00:00",
+        "post": "ae86_ok/6710",
+        "posts": [
+          "ae86_ok/6710"
+        ]
+      },
+      {
+        "file": "MiniWatts-1.7.1_VH.ipa",
+        "name": "MiniWatts",
+        "kind": "attachment",
+        "version": "1.7.1",
+        "size": "3.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-17T12:12:09+00:00",
+        "post": "trollersteamvn/5433",
+        "posts": [
+          "trollersteamvn/5433"
+        ]
+      },
+      {
+        "file": "MiniWatts-v1.7.1.ipa",
+        "name": "MiniWatts",
+        "kind": "attachment",
+        "version": "1.7.1",
+        "size": "3.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-17T11:46:25+00:00",
+        "post": "trollersteamvn/5432",
+        "posts": [
+          "trollersteamvn/5432"
+        ]
+      },
+      {
+        "file": "MiniWatts-v1.7.1_秋名山.ipa",
+        "name": "MiniWatts",
+        "kind": "attachment",
+        "version": "1.7.1",
+        "size": "3.2 MB",
+        "category": "签名与安装",
+        "summary": "🔋 MiniWatts 充电信息",
+        "photo": "",
+        "date": "2026-12-17T11:44:01+00:00",
+        "post": "ae86_ok/6708",
+        "posts": [
+          "ae86_ok/6708"
+        ]
+      },
+      {
+        "file": "小红书_9.59.1_红薯液态1.9_秋名山.ipa",
+        "name": "小红书",
+        "kind": "attachment",
+        "version": "9.59.1",
+        "size": "209.7 MB",
+        "category": "其他应用",
+        "summary": "⏺ 图层小红薯 —> 烤着吃更香；入口：红薯设置—>右上角“小红薯”",
+        "photo": "",
+        "date": "2026-12-17T11:38:01+00:00",
+        "post": "ae86_ok/6707",
+        "posts": [
+          "ae86_ok/6707"
+        ]
+      },
+      {
+        "file": "placard-v2.1.0-unsigned.ipa",
+        "name": "placard",
+        "kind": "attachment",
+        "version": "2.1.0",
+        "size": "4 MB",
+        "category": "其他应用",
+        "summary": "📱 Placard 视频壁纸",
+        "photo": "",
+        "date": "2026-12-17T11:32:35+00:00",
+        "post": "trollersteamvn/5430",
+        "posts": [
+          "trollersteamvn/5430",
+          "ae86_ok/6706"
+        ]
+      },
+      {
+        "file": "ReadLoop - Focused Reading v1.3 (@appbankRU).ipa",
+        "name": "ReadLoop - Focused Reading",
+        "kind": "attachment",
+        "version": "1.3",
+        "size": "78.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-17T09:22:54+00:00",
+        "post": "appbankRU/3365",
+        "posts": [
+          "appbankRU/3365"
+        ]
+      },
       {
         "file": "Reynard-0.25.1 beta越狱版_秋名山.ipa",
         "name": "Reynard",
@@ -4988,21 +5094,6 @@
         ]
       },
       {
-        "file": "ForceDuo-2.1-unsigned.ipa",
-        "name": "ForceDuo",
-        "kind": "attachment",
-        "version": "2.1",
-        "size": "522.2 KB",
-        "category": "其他应用",
-        "summary": "⏺强制 iPhone Duo 应用使用最新 SDK 以进行自适应并支持 iPhone Duo，否则它通常会回退到 iPad UI。",
-        "photo": "",
-        "date": "2026-12-14T04:12:01+00:00",
-        "post": "ae86_ok/6605",
-        "posts": [
-          "ae86_ok/6605"
-        ]
-      },
-      {
         "file": "Minecraft__Play_with_Friends_1.26.70_1796750315.ipa",
         "name": "Minecraft__Play_with_Friends",
         "kind": "attachment",
@@ -5024,28 +5115,12 @@
         "version": "2.0",
         "size": "519.9 KB",
         "category": "其他应用",
-        "summary": "⏺强制 iPhone Duo 应用使用最新 SDK 以进行自适应并支持 iPhone Duo，否则它通常会回退到 iPad UI。",
+        "summary": "",
         "photo": "",
-        "date": "2026-12-13T16:48:18+00:00",
-        "post": "ae86_ok/6600",
+        "date": "2026-12-13T16:44:13+00:00",
+        "post": "trollersteamvn/5343",
         "posts": [
-          "ae86_ok/6600",
           "trollersteamvn/5343"
-        ]
-      },
-      {
-        "file": "WQFiles_0.9.71_秋名山.ipa",
-        "name": "WQFiles",
-        "kind": "attachment",
-        "version": "0.9.71",
-        "size": "3.7 MB",
-        "category": "文件管理",
-        "summary": "📱 _kolbicz 大佬基于 worse_query/hotd0g 技术开发的 iOS 无越狱文件管理与系统数据维护工具，访问沙盒目录及共",
-        "photo": "",
-        "date": "2026-12-13T16:47:48+00:00",
-        "post": "ae86_ok/6598",
-        "posts": [
-          "ae86_ok/6598"
         ]
       },
       {
@@ -5212,81 +5287,6 @@
         "post": "trollersteamvn/5331",
         "posts": [
           "trollersteamvn/5331"
-        ]
-      },
-      {
-        "file": "WQFiles_0.9.63_秋名山.ipa",
-        "name": "WQFiles",
-        "kind": "attachment",
-        "version": "0.9.63",
-        "size": "3.6 MB",
-        "category": "其他应用",
-        "summary": "",
-        "photo": "",
-        "date": "2026-12-13T09:52:48+00:00",
-        "post": "trollersteamvn/5330",
-        "posts": [
-          "trollersteamvn/5330"
-        ]
-      },
-      {
-        "file": "CarCanvas-v3.0.1-unsigned.ipa",
-        "name": "CarCanvas",
-        "kind": "attachment",
-        "version": "3.0.1",
-        "size": "833.1 KB",
-        "category": "其他应用",
-        "summary": "",
-        "photo": "",
-        "date": "2026-12-13T09:34:30+00:00",
-        "post": "trollersteamvn/5329",
-        "posts": [
-          "trollersteamvn/5329"
-        ]
-      },
-      {
-        "file": "Dazz Cam - Vintage Camera v2.18.2 Dazz Pro blatant Patched.ipa",
-        "name": "Dazz Cam - Vintage Camera",
-        "kind": "attachment",
-        "version": "2.18.2",
-        "size": "117.8 MB",
-        "category": "其他应用",
-        "summary": "",
-        "photo": "",
-        "date": "2026-12-13T09:29:55+00:00",
-        "post": "trollersteamvn/5328",
-        "posts": [
-          "trollersteamvn/5328"
-        ]
-      },
-      {
-        "file": "HDmanager-0.7.1_VH.ipa",
-        "name": "HDmanager",
-        "kind": "attachment",
-        "version": "0.7.1",
-        "size": "2.2 MB",
-        "category": "其他应用",
-        "summary": "",
-        "photo": "",
-        "date": "2026-12-13T08:55:30+00:00",
-        "post": "trollersteamvn/5326",
-        "posts": [
-          "trollersteamvn/5326"
-        ]
-      },
-      {
-        "file": "LCSign-1.5-3.ipa",
-        "name": "LCSign",
-        "kind": "attachment",
-        "version": "1.5",
-        "size": "20.6 MB",
-        "category": "其他应用",
-        "summary": "",
-        "photo": "",
-        "date": "2026-12-13T07:46:04+00:00",
-        "post": "trollersteamvn/5325",
-        "posts": [
-          "trollersteamvn/5325"
         ]
       },
       {
@@ -6950,7 +6950,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/PdNFyZyybIgd95wHEr5kYXD0ixu905ESzpD89UaYP96ES7f52pBqbLVp6l_f9CffWom7OIQg7Qj-2Bf9wzf3wekNWK-N7JFFdYs-ZYR5UbCDfAPW20GbRjRH1FDZSKKr3j5tR4uIPA1rpGPzYbZbGiQRA5gSSyvy418IcsdfYrOhblUSl0LTSaM78qmAB4zt0R5iKW__wF8qHzoVAuSgFSnqfPlq2C3pHWI57zcmX9rbAmqwtJidK-vL0L0u7ZwD2cxE7M8VLLZVMedwiPU6FnruZFFZSnbX4alICITY6IVVdBIfwkWLPRpT0qxzK2HcWOxBwvzMdPRD2MGPobdyKQ.jpg",
+        "photo": "https://cdn4.telesco.pe/file/oEYKoMiiKulfelCV_cb8bDGC-irkC24ENwsG6DkHNj-xejsz0BpzzffCUvhFUMHgO7Tg4hXVBk0vuczbwQFG8aBhDNoFAwgwvxq61FVhxMDrqdFtANkh1DvNaV7gMQ_8Tl7GVkNcII0cbIih5rTQOWWKrYXX6SRE4rwGRkJBlE8nhW0FW-Xjtb7X-1tuXesfAlZZXlOtj3byFV3CpLqAOCW5KQMB6Fg1uFlErts551xQ99s7--_iAjNBbXNHYZ-75Cizqvt2IoM0gaat-2-NJF8XUhcwqiPn1iKber-OyE7IDUUdPqCdt8liWrkoTubF_hE-kdiWddfFRJlKMarWLw.jpg",
         "date": "2026-05-26T13:52:08+00:00",
         "post": "ipafire/4358",
         "posts": [
@@ -7145,7 +7145,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/YApXA6J8c48MJM6j9sU3dd6xNbX4GjaIkaGsSxp616j8P95cDhhHl_ByTWvNXf9IqwlU-v7wuhAhbrM5uUptff0f6aRHEdlOsaJKccWko0ob61UWlu3bEiPtI0wFT1DU8BTo7HQ76oCEpVjEMyt8H1RKoozn6vx8RglPnMCS2VZBP2R9YYn1zFyYT1Qvy1qjvzQdag9C6xZLodJx9VK0efavMQcfmnE-wWDQ5bKwhVfr0WdvAVMrNuJn3Ft5pnnjP8LEYw-qZNgDqZpvqxhGkcH8KPJE_0YSPs_MDYj-GN_9agL907txOSGVgaGFRWwAFEYp_ZKLgjD1wf6QjQ-D9Q.jpg",
+        "photo": "https://cdn4.telesco.pe/file/FyHHwnTjlbzdkZ8OCSmP7Qh8T96lq97eWdriM8lgrR4XGN_6-aQwApMwn4N2r17mvy2k4dXd52RaNPlO2CxF3rX8OFilZ82J4a0CpbP5qf8W8R9HsC7kXjpCHSQvH573cz1CMTNygZZbCwkDHNcitVjT_s8SR9nAvUVs4EfFG9BcL6iaCBWHwrxaBGugqQ_0Tj-bj_th1OtR9oKgh8-UCN2jfgDd1bZI3Jc8_2rXUPUVGZZ4zQOevfRkkNhacOrfdVra8bMkm43tME12jUZdGtkOaGl4RR4CxNQqmrsivfrlFN5-bItxuqItpZHkK3U5Wt6W3tHMFT7z7WY0O5FHDw.jpg",
         "date": "2026-03-19T09:19:08+00:00",
         "post": "ipaworldd/5934",
         "posts": [
@@ -7160,7 +7160,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/FyfJTZBz8RiX46y_bYmnw0sEIjdWe-W8UJClhzh_DhcUEUKfwmPzwHrJEXd9soGTmzXS2cUvCrFei2tdqoCHnqu2rZMTzMrJHRAb-bd21QOE2UcN1Rjs8bxp9s5we6lX7y7HTuWuWwcGi1YEiBFsZJQylis0hR4fSUIP5leles-b2IPAV2rt8pK0dI3dGB12Gr2UENHfY8SaWxuBCtuTgehfB0N7G8xPY5tamABhXllSKfnaMQd2dbprrz1LjVbZH6pXIO2ksa3Pl6Etv3zegaEB5NQJ_OozQmDGFsL9tDC3uOE9RlAO3N3WpWpLAqbnRZj2qVBP8qjQ-4oGQy64Iw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/j_b_OQM0P7kyS2wvYqZUbK_-ZjXh1w1pkvHhsULbtq9Nf_fRUhmYSkpI2dHHEHJDdNiGb3zMXTVT7TjOW5hJdbBJk5fSVixDhmaAydkEaQtb91PFMWS3VpPutZw5ebY5WlR2qxLj6isxrJZGZ4fo-AfCMjZ7x2lJhu9SnLVQBYAgTCrCZx_Q6sAPYCcuVe1oRuU-JbLDl2WfluYsJLC-YX5b9POJgXR_qxuzyxzSC0YS5Q3UtUykN0ndZE_49Q_YbQqKrx-jaaLpHCRN5LE0JEO-D4cNjQEAl2oob4v9U9N0HJ8S3hJsE9gqcRh-RTkoPDoZeMcVH_LUOEcUcG_S1g.jpg",
         "date": "2026-03-19T09:18:57+00:00",
         "post": "ipaworldd/5932",
         "posts": [
@@ -7190,7 +7190,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/SyQm9Ty52W5hv7z0W5m_K9Ewy9NYjrTHFAKpwdk34Za1Z3NI-aNCd5OVOrgJvXso188426hO3k9VKuows2VtlCpYNn8eBOy62dNo5Z4JFVUSo713Bv6oS-2bAy3ggjg-VwGKF9sSxgPGlMXjazm5wYrE4aCwbW5X7DQTv6cyxihfflhCxRR9QtO6BbsHYL9lBx1nZrrr7aaH9aOXRlHpFGOng7ebNI8_SoeIpBtTkxsY4bmEkdxJuE_Qa9JuqIMEjpxBgHrK4a7kidXnPY_MSaKl1_jyku1weyv8lwK0jMW_X1g3rIznCCmcX1RPeeeALyrmDPRiOS6AOOZq0WsTwQ.jpg",
+        "photo": "https://cdn4.telesco.pe/file/ZY1MKy6FR28QPog9LF6i9J-w5Xd3omOkeLXSm7KetqiygQN1rbNQQBCijuAfwHwTJjPtHXEW64LO6-geN2eOGQaoaOTPuMYYmJ0wqM6O7ZgT_72b7VT8Ih9e9x3qX5JCv-s5_uOIMp8d2X-7YET6YfUqrE3R5GTMY6S67uOPKj8XIh1Nu9rkpZQQliRJNYk9YPsOyfvoUH7WSRIg3BKRrYdTqGVWaLpMS6jvCiJ2LMpmhF7OSANmXnyHYlzJqpV0hhgkL7AUPWAXFLoL6BEBTRRtrsFqq4msxBzp11dRbxhlhhRRInJtLE5-1tciZf268WOMI1TDbjN988CyXj9ieg.jpg",
         "date": "2026-03-04T10:05:18+00:00",
         "post": "ipaworldd/5926",
         "posts": [
@@ -7206,7 +7206,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/SyQm9Ty52W5hv7z0W5m_K9Ewy9NYjrTHFAKpwdk34Za1Z3NI-aNCd5OVOrgJvXso188426hO3k9VKuows2VtlCpYNn8eBOy62dNo5Z4JFVUSo713Bv6oS-2bAy3ggjg-VwGKF9sSxgPGlMXjazm5wYrE4aCwbW5X7DQTv6cyxihfflhCxRR9QtO6BbsHYL9lBx1nZrrr7aaH9aOXRlHpFGOng7ebNI8_SoeIpBtTkxsY4bmEkdxJuE_Qa9JuqIMEjpxBgHrK4a7kidXnPY_MSaKl1_jyku1weyv8lwK0jMW_X1g3rIznCCmcX1RPeeeALyrmDPRiOS6AOOZq0WsTwQ.jpg",
+        "photo": "https://cdn4.telesco.pe/file/ZY1MKy6FR28QPog9LF6i9J-w5Xd3omOkeLXSm7KetqiygQN1rbNQQBCijuAfwHwTJjPtHXEW64LO6-geN2eOGQaoaOTPuMYYmJ0wqM6O7ZgT_72b7VT8Ih9e9x3qX5JCv-s5_uOIMp8d2X-7YET6YfUqrE3R5GTMY6S67uOPKj8XIh1Nu9rkpZQQliRJNYk9YPsOyfvoUH7WSRIg3BKRrYdTqGVWaLpMS6jvCiJ2LMpmhF7OSANmXnyHYlzJqpV0hhgkL7AUPWAXFLoL6BEBTRRtrsFqq4msxBzp11dRbxhlhhRRInJtLE5-1tciZf268WOMI1TDbjN988CyXj9ieg.jpg",
         "date": "2026-03-04T10:05:18+00:00",
         "post": "ipaworldd/5926",
         "posts": [
@@ -7222,7 +7222,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/SxKe4GxqYfQVDPEwmtcp4fiOf9w4KWB6UhNN_yJh_bTHCjZa77Mrng6cFfVzB48G6-mh21m3WHo-A-Keo6kyWoVmSrme6u4Fxp_whI29gydNqU5Gmb4Nshozr39SB_3j5tq1FPv8ynR0Ak69-oHrVG6zuWEpOOm2nNR15uatefLIjSVxCkrcEtt7RYtPe00q436_K4HpPftwj4uqfhRLtkny3ARNqMpnr8WZRPGOaRGTeU1tbAECw1AD1gHcBy7vJQeQ-YtIbPRkPdE1QwHTbcUzfScHBAkCb7BpWxE-KPn0qQ8iEvrFP5w_uqUlz8qeX1-PauD_tVhE6GKVc0cDwQ.jpg",
+        "photo": "https://cdn4.telesco.pe/file/ud3W38jNpUA3sxfmbb24PcAKrcPCUIRMGyGjw-R1Nq1QrQ8tl_IoPDZXrPc4iC6RlpJ-IzeMOz2W0cUqp90i4lOsphVdr9x6eBvQaaiBO7nicrSBIsoARoWZQXeaPwI0c9JrFIVV57itHeRC4f1k2n51s-MDh4kMnQlopFGmDMIb99i1OLOxiSfR5aTMKS_EqHMmng_58XDnii3a8J9s-sjOT-ckkaag-ZkC71AER6_zIOfl6-H-r-Y_ZV6Z35Vk_vE1RntLXfim5hIqd_u3wdIEN66ib5INUsp4GaqIzFIRkQR-TnU68mYLQOLvGlRv7TUtQ_H049EUPHG_RonwRw.jpg",
         "date": "2026-02-28T15:30:02+00:00",
         "post": "ipaworldd/5922",
         "posts": [
@@ -7237,7 +7237,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/o0BglhAjO31ZkFP9W15aXlRDa0Y2ZX3a6KVfY65o3QSv1VXZFjZyUKJaQ39hDQzQD7TTfSSLtBY5fq2d1GYLomMfsxhaWILeoUCuvDH6JMUzBxeFnrcOo8BAd7P81f3NkmmXZn3Zd_VKluNnwf8lEVe5TeRBSrXIhvwBAe-YvNEq6GHxrRsM1ZUeqaSBUhhcCIX2WjQ_dH5xs1kDzWrl0Q7CtN-IHgaTPVGwNHbhJtyl3K4PS-R7PYfs-XlIBhzEs4T54bXNs9RcdxVcp282TOOe5YxWEorNLZSsmEgJhGj2RQy9MNKE4DkEn_XgtBc2qydp5rGU2UgIz0Lncs29Sw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/iPquIrfOAp2j2q62YS3dSS2pMKsgUoR8rieUbhOcnzwiG7BI9kVZH0HJwJarYTYzMz0y4usvbIO65uF3uHXkc6li2LNuBuAmWPmbvuOwRWYc_1P3SSOIlI6QokaW1fvRKRBkbNgD53wjWsyS-z8xOlPEnJgdHoQOuS57eN89i98sxHEedHRiqO0H7yUSP20NsA4RrLU_V4AZSePeAaOiBMjPxTf8fE-NdDye3Au59VnVAcmrN8Ar4McBGgrmtNbX-2HLyTrEXX8D2vQ1TyLT11NMf4pM_8nq1dBiG92LC6OVgvlgbpVgm39aBvRIdsb7XcQofa5Y1PncCO5-6E2kvA.jpg",
         "date": "2026-02-27T17:02:26+00:00",
         "post": "ipaworldd/5920",
         "posts": [
@@ -7252,26 +7252,11 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/o0BglhAjO31ZkFP9W15aXlRDa0Y2ZX3a6KVfY65o3QSv1VXZFjZyUKJaQ39hDQzQD7TTfSSLtBY5fq2d1GYLomMfsxhaWILeoUCuvDH6JMUzBxeFnrcOo8BAd7P81f3NkmmXZn3Zd_VKluNnwf8lEVe5TeRBSrXIhvwBAe-YvNEq6GHxrRsM1ZUeqaSBUhhcCIX2WjQ_dH5xs1kDzWrl0Q7CtN-IHgaTPVGwNHbhJtyl3K4PS-R7PYfs-XlIBhzEs4T54bXNs9RcdxVcp282TOOe5YxWEorNLZSsmEgJhGj2RQy9MNKE4DkEn_XgtBc2qydp5rGU2UgIz0Lncs29Sw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/iPquIrfOAp2j2q62YS3dSS2pMKsgUoR8rieUbhOcnzwiG7BI9kVZH0HJwJarYTYzMz0y4usvbIO65uF3uHXkc6li2LNuBuAmWPmbvuOwRWYc_1P3SSOIlI6QokaW1fvRKRBkbNgD53wjWsyS-z8xOlPEnJgdHoQOuS57eN89i98sxHEedHRiqO0H7yUSP20NsA4RrLU_V4AZSePeAaOiBMjPxTf8fE-NdDye3Au59VnVAcmrN8Ar4McBGgrmtNbX-2HLyTrEXX8D2vQ1TyLT11NMf4pM_8nq1dBiG92LC6OVgvlgbpVgm39aBvRIdsb7XcQofa5Y1PncCO5-6E2kvA.jpg",
         "date": "2026-02-27T17:02:26+00:00",
         "post": "ipaworldd/5920",
         "posts": [
           "ipaworldd/5920"
-        ]
-      },
-      {
-        "file": "YouTubePlus_21.05.3[tg@iapps_ipa].ipa",
-        "name": "YouTubePlus",
-        "kind": "attachment",
-        "version": "21.05.3",
-        "size": "300.8 MB",
-        "category": "其他应用",
-        "summary": "",
-        "photo": "",
-        "date": "2026-02-19T23:50:25+00:00",
-        "post": "iapps/1797",
-        "posts": [
-          "iapps/1797"
         ]
       },
       {
@@ -7282,7 +7267,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/YN8syCmXVQUgMTMTlOLimWg8oa6eBWhmF2d8PmsTgfu3AGQh_LsR0fO85ke_ygGxtLiKTFOQN8VIQ16xZgqg2y2i2HqZOTxilZ2tlRIHnUVi4ZCPnDDjUfgjgrDQLO0cQo_n8m5-Eiw5IJsTRep-RQuuYtXUqlpFZ2ZjbsIjQURhndvJvlcwJxOc7ahMqwdk4gxg1fehtZKifEKy4_PW_nMZ_USjhpZQqX187bRrVyqJ-DR-T75nxcq6pvj-NI4QoIf63GQjkAFwP0By1S-deVjOs-Ib2R9zuoWv8sPqdTrt_731-VqshFdvTWdTD7F0bf37_E3xobimis63iML_ew.jpg",
+        "photo": "https://cdn4.telesco.pe/file/SSSRyAAlgwraZO8gKenF7xNz3H4INHcbbYfaOFtaH9vrHVPkwLUNgKjm5B5lhErdPOTPJt23gwVGKJbITFlX90869g3tWcEfzqi7hHrbfDok2X5Tmc5q1TjfYNRqSblUEs7rKK8NsbtkQj9Cd4lCBTfUNsCdHVQMAnEWCRz-C7IP3GQdoDEwiuMCos1GgMyXyR1oaNE8mkSflPB5zeptTb2OCM2haDB40h2YCMrkGF2Rsw84e6Vo8MKwAb8Og_3UxXRyI7A9au7JnDT3KrczkFR0DxECZK5CID7bhHXJ9531uwxLc1tKa7yQcVm6v0IOBTt7w14YYRRmz_ApOSYtEw.jpg",
         "date": "2026-02-08T15:43:44+00:00",
         "post": "ipaworldd/5911",
         "posts": [
@@ -8533,8 +8518,8 @@
         "adsFiltered": 0,
         "rightsFiltered": 3,
         "title": "AE86秋名山iOS软件商店",
-        "ipaCount": 43,
-        "documents": 58,
+        "ipaCount": 44,
+        "documents": 60,
         "hidden": 0,
         "captions": 71,
         "pages": 5,
@@ -8553,7 +8538,7 @@
       {
         "channel": "iosrxwy",
         "state": "ok",
-        "messages": 71,
+        "messages": 72,
         "matches": 2,
         "adsFiltered": 0,
         "rightsFiltered": 6,
@@ -8561,7 +8546,7 @@
         "ipaCount": 21,
         "documents": 32,
         "hidden": 0,
-        "captions": 63,
+        "captions": 64,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -8612,15 +8597,15 @@
       {
         "channel": "iparxwy",
         "state": "ok",
-        "messages": 50,
+        "messages": 49,
         "matches": 0,
         "adsFiltered": 0,
         "rightsFiltered": 3,
         "title": "iOS破解|TrollFools插件",
         "ipaCount": 4,
-        "documents": 41,
+        "documents": 39,
         "hidden": 0,
-        "captions": 47,
+        "captions": 46,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -8684,7 +8669,7 @@
         "ipaCount": 1,
         "documents": 1,
         "hidden": 0,
-        "captions": 80,
+        "captions": 79,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -8703,11 +8688,11 @@
         "state": "ok",
         "messages": 100,
         "matches": 1,
-        "adsFiltered": 2,
-        "rightsFiltered": 5,
+        "adsFiltered": 0,
+        "rightsFiltered": 4,
         "title": "秀儿の科技软件|资源分享社🎀",
         "ipaCount": 0,
-        "documents": 2,
+        "documents": 1,
         "hidden": 0,
         "captions": 100,
         "pages": 5,
@@ -8726,8 +8711,8 @@
         "adsFiltered": 0,
         "rightsFiltered": 0,
         "title": "",
-        "ipaCount": 4,
-        "documents": 14,
+        "ipaCount": 3,
+        "documents": 13,
         "hidden": 0,
         "captions": 100,
         "pages": 5,
@@ -8737,7 +8722,7 @@
       {
         "channel": "IPAOMTK",
         "state": "ok",
-        "messages": 99,
+        "messages": 100,
         "matches": 0,
         "adsFiltered": 0,
         "rightsFiltered": 2,
@@ -8745,7 +8730,7 @@
         "ipaCount": 1,
         "documents": 1,
         "hidden": 0,
-        "captions": 99,
+        "captions": 100,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -8828,15 +8813,15 @@
       {
         "channel": "appbankRU",
         "state": "ok",
-        "messages": 88,
+        "messages": 91,
         "matches": 0,
         "adsFiltered": 0,
         "rightsFiltered": 0,
         "title": "",
-        "ipaCount": 17,
-        "documents": 18,
+        "ipaCount": 18,
+        "documents": 19,
         "hidden": 0,
-        "captions": 80,
+        "captions": 82,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -8938,8 +8923,8 @@
         "adsFiltered": 0,
         "rightsFiltered": 1,
         "title": "",
-        "ipaCount": 40,
-        "documents": 37,
+        "ipaCount": 38,
+        "documents": 35,
         "hidden": 0,
         "captions": 64,
         "pages": 5,
@@ -9013,7 +8998,7 @@
       {
         "channel": "appleAppsir",
         "state": "ok",
-        "messages": 76,
+        "messages": 75,
         "matches": 0,
         "adsFiltered": 0,
         "rightsFiltered": 0,
@@ -9021,7 +9006,7 @@
         "ipaCount": 0,
         "documents": 0,
         "hidden": 0,
-        "captions": 76,
+        "captions": 75,
         "pages": 5,
         "partial": false,
         "candidates": []
