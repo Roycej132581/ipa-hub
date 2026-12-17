@@ -87,15 +87,17 @@ def release_project(p):
     except Exception as ex:print(name,'description metadata',str(ex))
     return dict(id=p['id'],name=name,developer=repo.split('/')[0],description=p['description'],descriptionOriginal=original,category=p['category'],icon=icon,iconKind=iconKind,source='GitHub: '+repo,sourceURL=url,versions=versions[:10])
 def sync():
+    import hub
+    rules=hub.configure(PROJECTS,SOURCES)
     old=json.loads(OUT.read_text()) if OUT.exists() else {'apps':[]};results=[];status=[]
     for name,url,hosts in SOURCES:
         try:
-            req=urllib.request.Request(url,headers={'User-Agent':'IPA-Hub/1.0','Accept':'application/json'})
-            with urllib.request.urlopen(req,timeout=25) as r:
-                raw=r.read(8000001)
-                if len(raw)>8000000:raise ValueError('feed too large')
-                if not https(r.geturl()) or urllib.parse.urlsplit(r.geturl()).hostname!=urllib.parse.urlsplit(url).hostname:raise ValueError('unexpected redirect')
-            parsed=parse(json.loads(raw),name,url,hosts)
+            feed=hub.custom_feed(url) if name.startswith('Feed: ') else get_json(url)
+            parsed=parse(feed,name,url,hosts)
+            if name.startswith('Feed: '):
+                parsed=[a for a in parsed if all(urllib.parse.urlsplit(v['url']).netloc in hosts and not any(c in v['url'] for c in ('\\','\n','\r')) for v in a['versions'])]
+                for a in parsed:
+                    if urllib.parse.urlsplit(a['icon']).hostname not in hosts:a['icon']=''
             if not parsed:raise ValueError('empty validated catalog')
             results.extend(parsed);status.append({'name':name,'state':'ok'})
         except Exception as ex:
@@ -118,5 +120,9 @@ def sync():
     seen={}
     for a in results:seen.setdefault(a['id'].lower(),a)
     updated=datetime.datetime.now(datetime.timezone.utc).isoformat() if any(s['state']=='ok' for s in status) else old.get('updated')
-    OUT.write_text(json.dumps({'updated':updated,'status':status,'apps':list(seen.values())},ensure_ascii=False,indent=2)+'\n')
+    data=hub.enrich({'updated':updated,'status':status,'apps':list(seen.values())},rules,get_json,old)
+    temp=OUT.with_suffix('.tmp')
+    temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+    temp.replace(OUT)
 if __name__=='__main__':sync()
+

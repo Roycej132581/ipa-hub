@@ -2,7 +2,7 @@ name: Sync IPA catalog and deploy
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 * * * *'
   push:
     branches: [main]
     paths: ['site/**', 'scripts/**', '.github/workflows/catalog.yml']
@@ -19,6 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: python3 scripts/test_hub.py
       - name: Refresh approved feeds
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -81,3 +82,4 @@ jobs:
           exit 1
       - uses: actions/deploy-pages@v4
         id: deploy
+
