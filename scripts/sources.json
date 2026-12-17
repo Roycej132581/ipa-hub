@@ -118,5 +118,35 @@
     "name": "PiliPlus",
     "category": "影音播放",
     "description": "第三方哔哩哔哩客户端，可浏览视频、动态和收藏。"
+  },
+  {
+    "repo": "minh-ton/reynard-browser",
+    "name": "Reynard",
+    "category": "浏览器",
+    "description": "基于 Gecko 的 iOS 浏览器，测试版与越狱专用包请按设备环境选择。"
+  },
+  {
+    "repo": "Rone89/cilicili",
+    "name": "CiliCili",
+    "category": "影音播放",
+    "description": "采用 SwiftUI 的第三方哔哩哔哩客户端。"
+  },
+  {
+    "repo": "CKopoer/BiliSail",
+    "name": "BiliSail",
+    "category": "影音播放",
+    "description": "第三方哔哩哔哩客户端，安装前请核对构建号。"
+  },
+  {
+    "repo": "zyfzsi/NinebotDash",
+    "name": "NinebotDash",
+    "category": "实用工具",
+    "description": "九号电动车仪表辅助工具，请核对车型及版本。"
+  },
+  {
+    "repo": "kolbicz/WQFiles",
+    "name": "WQFiles",
+    "category": "文件管理",
+    "description": "iOS 文件管理工具，兼容性及使用限制请查看开发者说明。"
   }
 ]

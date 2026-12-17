@@ -72,6 +72,11 @@ def release_project(p):
         assets=[a for a in r.get('assets',[]) if a.get('state')=='uploaded' and upstream_ok(a.get('browser_download_url'),repo) and re.fullmatch(p['pattern'],a.get('name',''),re.I) and not re.search(r'(tvos|watchos|macos|visionos|debug|nightly|beta|alpha|simulator|trollstore|\\+sidestore)',a.get('name',''),re.I)]
         if not assets:continue
         assets.sort(key=lambda a:(a['name'].count('-'),len(a['name'])))
+        if repo.lower()=='minh-ton/reynard-browser':
+            for asset in assets:
+                if asset['name'] not in ('Reynard.ipa','Reynard-Jailbroken.ipa'):continue
+                versions.append(dict(version=tag.lstrip('vV'),date=r.get('published_at') or '',size=asset.get('size',0),minOS='',url=asset['browser_download_url'],versionKind='release',beta='beta' in (r.get('name') or '').lower(),variant='越狱版' if 'Jailbroken' in asset['name'] else '普通版'))
+            continue
         a=assets[0];digest=a.get('digest') or ''
         versions.append(dict(version=tag.lstrip('vV'),date=r.get('published_at') or '',size=a.get('size',0),minOS='',url=a['browser_download_url'],sha256=digest[7:] if re.fullmatch(r'sha256:[a-fA-F0-9]{64}',digest) else '',versionKind='release'))
     if not versions:return None
