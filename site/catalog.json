@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:47:20.472099+00:00",
+  "updated": "2026-12-17T08:50:02.960734+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -3364,7 +3364,7 @@
   ],
   "discoveryCached": false,
   "telegram": {
-    "checked": "2026-12-17T08:48:34.020703+00:00",
+    "checked": "2026-12-17T08:51:03.378822+00:00",
     "mode": "preview-metadata",
     "records": [
       {
@@ -8490,6 +8490,15 @@
       },
       {
         "channel": "tokermodipa",
+        "state": "unavailable",
+        "messages": 0,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "reason": "redirect"
+      },
+      {
+        "channel": "helloworld_1024",
         "state": "unavailable",
         "messages": 0,
         "matches": 0,
