@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:50:02.960734+00:00",
+  "updated": "2026-12-17T08:55:49.695591+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -163,6 +163,26 @@
     },
     {
       "name": "PiliPlus",
+      "state": "ok"
+    },
+    {
+      "name": "Reynard",
+      "state": "ok"
+    },
+    {
+      "name": "CiliCili",
+      "state": "ok"
+    },
+    {
+      "name": "BiliSail",
+      "state": "ok"
+    },
+    {
+      "name": "NinebotDash",
+      "state": "ok"
+    },
+    {
+      "name": "WQFiles",
       "state": "ok"
     }
   ],
@@ -3308,6 +3328,573 @@
       ],
       "descriptionZh": "第三方哔哩哔哩客户端，可浏览视频、动态和收藏。",
       "translationState": "summary"
+    },
+    {
+      "summaryZh": "基于 Gecko 的 iOS 浏览器，测试版与越狱专用包请按设备环境选择。",
+      "id": "github:minh-ton/reynard-browser",
+      "name": "Reynard",
+      "developer": "minh-ton",
+      "description": "基于 Gecko 的 iOS 浏览器，测试版与越狱专用包请按设备环境选择。",
+      "descriptionOriginal": "A Gecko-based web browser for iOS 13+.",
+      "category": "浏览器",
+      "icon": "https://github.com/minh-ton.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: minh-ton/reynard-browser",
+      "sourceURL": "https://github.com/minh-ton/reynard-browser/releases",
+      "versions": [
+        {
+          "version": "0.25.1",
+          "date": "2026-12-15T15:21:21Z",
+          "size": 111138226,
+          "minOS": "",
+          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
+          "versionKind": "release",
+          "beta": true,
+          "variant": "普通版",
+          "linkState": "redirect"
+        },
+        {
+          "version": "0.25.1",
+          "date": "2026-12-15T15:21:21Z",
+          "size": 111193083,
+          "minOS": "",
+          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
+          "versionKind": "release",
+          "beta": true,
+          "variant": "越狱版"
+        },
+        {
+          "version": "0.25.0",
+          "date": "2026-12-13T09:56:25Z",
+          "size": 111142431,
+          "minOS": "",
+          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa",
+          "versionKind": "release",
+          "beta": true,
+          "variant": "普通版"
+        },
+        {
+          "version": "0.25.0",
+          "date": "2026-12-13T09:56:25Z",
+          "size": 111195074,
+          "minOS": "",
+          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-Jailbroken.ipa",
+          "versionKind": "release",
+          "beta": true,
+          "variant": "越狱版"
+        },
+        {
+          "version": "0.24.3",
+          "date": "2026-12-06T23:57:57Z",
+          "size": 115436079,
+          "minOS": "",
+          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
+          "versionKind": "release",
+          "beta": true,
+          "variant": "普通版"
+        },
+        {
+          "version": "0.24.3",
+          "date": "2026-12-06T23:57:57Z",
+          "size": 115490665,
+          "minOS": "",
+          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard-Jailbroken.ipa",
+          "versionKind": "release",
+          "beta": true,
+          "variant": "越狱版"
+        },
+        {
+          "version": "0.24.2",
+          "date": "2026-12-06T10:07:14Z",
+          "size": 115436884,
+          "minOS": "",
+          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard.ipa",
+          "versionKind": "release",
+          "beta": true,
+          "variant": "普通版"
+        },
+        {
+          "version": "0.24.2",
+          "date": "2026-12-06T10:07:14Z",
+          "size": 115489985,
+          "minOS": "",
+          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard-Jailbroken.ipa",
+          "versionKind": "release",
+          "beta": true,
+          "variant": "越狱版"
+        },
+        {
+          "version": "0.23.3",
+          "date": "2026-11-29T13:40:49Z",
+          "size": 115468532,
+          "minOS": "",
+          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
+          "versionKind": "release",
+          "beta": true,
+          "variant": "普通版"
+        },
+        {
+          "version": "0.23.3",
+          "date": "2026-11-29T13:40:49Z",
+          "size": 115523706,
+          "minOS": "",
+          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard-Jailbroken.ipa",
+          "versionKind": "release",
+          "beta": true,
+          "variant": "越狱版"
+        }
+      ],
+      "telegramSources": [
+        "ae86_ok"
+      ],
+      "descriptionZh": "基于 Gecko 的 iOS 浏览器，测试版与越狱专用包请按设备环境选择。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "采用 SwiftUI 的第三方哔哩哔哩客户端。",
+      "id": "github:rone89/cilicili",
+      "name": "CiliCili",
+      "developer": "Rone89",
+      "description": "采用 SwiftUI 的第三方哔哩哔哩客户端。",
+      "descriptionOriginal": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
+      "category": "影音播放",
+      "icon": "https://github.com/Rone89.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: Rone89/cilicili",
+      "sourceURL": "https://github.com/Rone89/cilicili/releases",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2026-12-16T16:51:21Z",
+          "size": 24729521,
+          "minOS": "",
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
+          "sha256": "bd57fff242e6ccbfbdfeaf17c4c42a68b0be59c174cf4068da3db01e7808c825",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "2.2.1",
+          "date": "2026-12-15T14:12:58Z",
+          "size": 23607783,
+          "minOS": "",
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa",
+          "sha256": "7f551c00f3f7fa5ac17bf11d489d9b94780ec35b4c922f37b9990ca7818d1122",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.2",
+          "date": "2026-12-14T22:20:41Z",
+          "size": 23431682,
+          "minOS": "",
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.2/bili-release-unsigned.ipa",
+          "sha256": "57b94a9106525243a0a06396c7f72d0c7aab8d1ac3981a9c35832d4d026fb9be",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2026-12-11T18:24:12Z",
+          "size": 22859361,
+          "minOS": "",
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
+          "sha256": "ffcdabf5d3b1b0b319f343ffffb97dc4761e33d617c6059bf49e883f8aed34ec",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-10T10:05:42Z",
+          "size": 29586153,
+          "minOS": "",
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
+          "sha256": "0975e70e5a57a6d30d0a5896ec4cf99cb02346b0575eebd7fa119dc351f20e18",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.0.3",
+          "date": "2026-12-07T17:12:34Z",
+          "size": 27994435,
+          "minOS": "",
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
+          "sha256": "302ab98b7c2f1582d0778e6517b24b1f2dd2cde39c4ff7585aae189a18e67481",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.0.2",
+          "date": "2026-12-06T13:50:03Z",
+          "size": 27564242,
+          "minOS": "",
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
+          "sha256": "0657534069fe24b7f3f78ce50d033b6c5ca858deed28e9466ae62ffd75c59fbe",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-12-03T09:38:46Z",
+          "size": 27768231,
+          "minOS": "",
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa",
+          "sha256": "583b3275eaf9754ba0421cdef6ebc36eb93608c4d781c340ff1399a1e780d1ae",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-11-30T18:44:55Z",
+          "size": 27322877,
+          "minOS": "",
+          "url": "https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
+          "sha256": "4b79143ab0b0028c5cc51b1c610b7b1d717258cf710d0dfe15b50cb7df266761",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.1.8",
+          "date": "2026-11-23T17:50:55Z",
+          "size": 25470044,
+          "minOS": "",
+          "url": "https://github.com/Rone89/cilicili/releases/download/v1.1.8/bili-release-unsigned.ipa",
+          "sha256": "03109c17f6a16eee9d3ec175059ec917c78c4a14d7290bcd787f52de227f4434",
+          "versionKind": "release"
+        }
+      ],
+      "telegramSources": [
+        "ae86_ok"
+      ],
+      "descriptionZh": "采用 SwiftUI 的第三方哔哩哔哩客户端。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "第三方哔哩哔哩客户端，安装前请核对构建号。",
+      "id": "github:ckopoer/bilisail",
+      "name": "BiliSail",
+      "developer": "CKopoer",
+      "description": "第三方哔哩哔哩客户端，安装前请核对构建号。",
+      "descriptionOriginal": "A cross-platform Bilibili third-party client focused on viewing experience | 跨平台B站第三方客户端 - 专注观看体验",
+      "category": "影音播放",
+      "icon": "https://github.com/CKopoer.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: CKopoer/BiliSail",
+      "sourceURL": "https://github.com/CKopoer/BiliSail/releases",
+      "versions": [
+        {
+          "version": "1.3.3+3",
+          "date": "2026-12-13T17:02:43Z",
+          "size": 48758536,
+          "minOS": "",
+          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B3/BiliSail-1.3.3%2B3-ios-arm64-unsigned.ipa",
+          "sha256": "62f74aea3d53a917be5b296f446510b0b3afe1756446aac08c7e8297bc7579ae",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "1.3.3+2",
+          "date": "2026-12-13T03:33:37Z",
+          "size": 48999189,
+          "minOS": "",
+          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B2/BiliSail-1.3.3%2B2-ios-arm64-unsigned.ipa",
+          "sha256": "a15e4657080ff15cc2b2e006b547a47e52dbcafe0989e245801d6ba2004c5d6a",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.3.3+0",
+          "date": "2026-12-12T08:35:47Z",
+          "size": 48794934,
+          "minOS": "",
+          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B0/BiliSail-1.3.3%2B0-ios-arm64-unsigned.ipa",
+          "sha256": "480bde3c0f9f5ebe053a1c74d6a296ce0fe83642f306d167d4e09c83a10a286a",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.3.2+9",
+          "date": "2026-12-10T17:38:04Z",
+          "size": 48763168,
+          "minOS": "",
+          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B9/BiliSail-1.3.2%2B9-ios-arm64-unsigned.ipa",
+          "sha256": "bae3be8f056e2152e91b87535e52becfe4a4d93d3180b32184f634765aff0ea7",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.3.2+8",
+          "date": "2026-12-08T17:42:34Z",
+          "size": 48747300,
+          "minOS": "",
+          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B8/BiliSail-1.3.2%2B8-ios-arm64-unsigned.ipa",
+          "sha256": "155d9e48ecec4ae9136a1290e41d9daaf9477fa8468545574e0f97783d9a3693",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.3.2+7",
+          "date": "2026-12-06T15:24:30Z",
+          "size": 48670926,
+          "minOS": "",
+          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B7/BiliSail-1.3.2%2B7-ios-arm64-unsigned.ipa",
+          "sha256": "bbfad1385018009c3571c5b6f3feff2dd560a07e1965ef44c781f820bfc3b5a3",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.3.2+5",
+          "date": "2026-12-03T16:36:25Z",
+          "size": 48601115,
+          "minOS": "",
+          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B5/BiliSail-1.3.2%2B5-ios-arm64-unsigned.ipa",
+          "sha256": "97ebbb345c7cbc7175eca01b14477c8b2556a7ca865e6e174ee7999631681ae5",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.3.2+2",
+          "date": "2026-11-30T16:52:47Z",
+          "size": 48573272,
+          "minOS": "",
+          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B2/BiliSail-1.3.2%2B2-ios-arm64-unsigned.ipa",
+          "sha256": "f562daf1e4eab391618aed180b026d7340a3921963ca0abc20cc65fbbc306007",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.3.2+1",
+          "date": "2026-11-29T14:57:39Z",
+          "size": 48563689,
+          "minOS": "",
+          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B1/BiliSail-1.3.2%2B1-ios-arm64-unsigned.ipa",
+          "sha256": "1409f02f12caf287abaa0af514bff7074b2de877a7a04ce5eab593b279f18b56",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.3.2+0",
+          "date": "2026-11-29T10:22:37Z",
+          "size": 48546912,
+          "minOS": "",
+          "url": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B0/BiliSail-1.3.2%2B0-ios-arm64-unsigned.ipa",
+          "sha256": "0c97d00eb02afce4c39898b5a3087b115692f92130ff406abf7eec9aec4fe77e",
+          "versionKind": "release"
+        }
+      ],
+      "telegramSources": [
+        "ae86_ok"
+      ],
+      "descriptionZh": "第三方哔哩哔哩客户端，安装前请核对构建号。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "九号电动车仪表辅助工具，请核对车型及版本。",
+      "id": "github:zyfzsi/ninebotdash",
+      "name": "NinebotDash",
+      "developer": "zyfzsi",
+      "description": "九号电动车仪表辅助工具，请核对车型及版本。",
+      "descriptionOriginal": "九号电动车仪表辅助工具，请核对车型及版本。",
+      "category": "实用工具",
+      "icon": "https://github.com/zyfzsi.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: zyfzsi/NinebotDash",
+      "sourceURL": "https://github.com/zyfzsi/NinebotDash/releases",
+      "versions": [
+        {
+          "version": "1.7.2",
+          "date": "2026-12-17T03:33:50Z",
+          "size": 18479014,
+          "minOS": "",
+          "url": "https://github.com/zyfzsi/NinebotDash/releases/download/v1.7.2/NinebotDash-1.7.2-build35-unsigned.ipa",
+          "sha256": "a26d6aad962efc267cc8220cae28909bbbbb8a6339ba7b0dc804b00c1697a882",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "1.7.1",
+          "date": "2026-12-11T11:30:06Z",
+          "size": 18297289,
+          "minOS": "",
+          "url": "https://github.com/zyfzsi/NinebotDash/releases/download/v1.7.1/NinebotDash-1.7.1-build34-unsigned.ipa",
+          "sha256": "512d67ef470ed0951abeeda6c9bc861efb3ca9a4cd0a2227533a5b2b0db3be1d",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-12-09T15:21:04Z",
+          "size": 18253239,
+          "minOS": "",
+          "url": "https://github.com/zyfzsi/NinebotDash/releases/download/v1.7.0/NinebotDash-1.7.0-build33-unsigned.ipa",
+          "sha256": "67e341cd2c6096de60fa9b00f9171217f9f4dcf0c717e1172db524fd05d2c079",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.6.8",
+          "date": "2026-12-08T11:34:27Z",
+          "size": 14451173,
+          "minOS": "",
+          "url": "https://github.com/zyfzsi/NinebotDash/releases/download/v1.6.8/NinebotDash-1.6.8-build32-unsigned.ipa",
+          "sha256": "599e9c932eec46c05307bc906c9a9827c4e2c405d54fed038dbfed1f69aa358f",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.6.7.1",
+          "date": "2026-12-07T15:13:35Z",
+          "size": 12303366,
+          "minOS": "",
+          "url": "https://github.com/zyfzsi/NinebotDash/releases/download/v1.6.7.1/NinebotDash-1.6.7.1-build31-unsigned.ipa",
+          "sha256": "77c4a7478cb0dd01b0cdb99cccf8eedc1bb158e70dceacf44d6d0b34ed0c7793",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.6.7",
+          "date": "2026-12-06T08:21:03Z",
+          "size": 12265542,
+          "minOS": "",
+          "url": "https://github.com/zyfzsi/NinebotDash/releases/download/v1.6.7/NinebotDash-1.6.7-build30-unsigned.ipa",
+          "sha256": "25a13227f036df95d9c89d60a3d039a775e79ec16201d44bb5e5709c9c18d64d",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.6.6",
+          "date": "2026-12-05T03:17:24Z",
+          "size": 6230459,
+          "minOS": "",
+          "url": "https://github.com/zyfzsi/NinebotDash/releases/download/v1.6.6/NinebotDash-1.6.6-build29-unsigned.ipa",
+          "sha256": "a99f548fd26ce35cbbe4cf0462cf3926105886639b0795616a97480648babcd1",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.6.5",
+          "date": "2026-12-04T06:50:34Z",
+          "size": 6021666,
+          "minOS": "",
+          "url": "https://github.com/zyfzsi/NinebotDash/releases/download/v1.6.5/NinebotDash-1.6.5-build28-unsigned.ipa",
+          "sha256": "0cabefeb1feb5b287c2fbd97854b570ac07c595f245738766eafa90046500851",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.6.4",
+          "date": "2026-12-03T13:07:02Z",
+          "size": 4640134,
+          "minOS": "",
+          "url": "https://github.com/zyfzsi/NinebotDash/releases/download/v1.6.4/NinebotDash-1.6.4-build27-unsigned.ipa",
+          "sha256": "b396366e038e120302b7fb9027a2c758e666557ff2d39b5c05e7002af88217c2",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.6.3",
+          "date": "2026-12-02T20:16:09Z",
+          "size": 4394923,
+          "minOS": "",
+          "url": "https://github.com/zyfzsi/NinebotDash/releases/download/v1.6.3/NinebotDash-1.6.3-build26-unsigned.ipa",
+          "sha256": "a6b21ff2709f7a89a81159bc3346bc4c0b76be226d66eb4558499a54cdecb98d",
+          "versionKind": "release"
+        }
+      ],
+      "telegramSources": [
+        "iosrxwy"
+      ],
+      "descriptionZh": "九号电动车仪表辅助工具，请核对车型及版本。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "iOS 文件管理工具，兼容性及使用限制请查看开发者说明。",
+      "id": "github:kolbicz/wqfiles",
+      "name": "WQFiles",
+      "developer": "kolbicz",
+      "description": "iOS 文件管理工具，兼容性及使用限制请查看开发者说明。",
+      "descriptionOriginal": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
+      "category": "文件管理",
+      "icon": "https://github.com/kolbicz.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: kolbicz/WQFiles",
+      "sourceURL": "https://github.com/kolbicz/WQFiles/releases",
+      "versions": [
+        {
+          "version": "0.9.73",
+          "date": "2026-12-16T11:50:24Z",
+          "size": 4009125,
+          "minOS": "",
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
+          "sha256": "55198380b09c66ada987b054de7225d95ee52db52e5ddc5810ceeda6695bce06",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "0.9.72",
+          "date": "2026-12-14T12:59:46Z",
+          "size": 3983302,
+          "minOS": "",
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "sha256": "e9e85f620526e63c9695cb9455088ba6f76d543173331a3730506187cffc5ef7",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.9.71",
+          "date": "2026-12-13T16:35:50Z",
+          "size": 3893984,
+          "minOS": "",
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+          "sha256": "97642ca2aa75c744eddcb7e7172a172ae2e21909ef504083fe68c9662cae4664",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.9.70",
+          "date": "2026-12-13T15:33:27Z",
+          "size": 3890990,
+          "minOS": "",
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.70/WQFiles.ipa",
+          "sha256": "c69ccd24db362e1bc04bcdbf935b5d9d9a062b85ec826d335d74325ab74b8e32",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.9.63",
+          "date": "2026-12-12T20:11:37Z",
+          "size": 3775340,
+          "minOS": "",
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+          "sha256": "bd2234ae3d9b7874cd0757e204a932d3c74a4ea6876bf72cbc8cd2b094289d63",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.9.62",
+          "date": "2026-12-12T16:02:27Z",
+          "size": 3755035,
+          "minOS": "",
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa",
+          "sha256": "1a04dae509bed4ba566d74e33cf05470f36aaa7e2ba790406c39f67885ebab21",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.9.61",
+          "date": "2026-12-12T14:41:36Z",
+          "size": 3725934,
+          "minOS": "",
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.61/WQFiles.ipa",
+          "sha256": "a6f884c53f1247391bfc45c95dbb731038b2deb795d7fd250b862a656b42da24",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.9.60",
+          "date": "2026-12-12T13:55:46Z",
+          "size": 3719354,
+          "minOS": "",
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.60/WQFiles.ipa",
+          "sha256": "5f0214301c66486b0ded54ae32bdfc5dafe1d6c1e54f4b1a03cb5ba6ef8a79c9",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.9.51",
+          "date": "2026-12-10T17:56:22Z",
+          "size": 3678660,
+          "minOS": "",
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
+          "sha256": "59de5f197f64d1722a728ae3a9de118f4d3f5822a3d872f33889e28f5e2b9d59",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.9.50",
+          "date": "2026-12-07T19:05:23Z",
+          "size": 3618141,
+          "minOS": "",
+          "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+          "sha256": "76ac1bd659c9f110207a5be352b7e670d579fd4b721c80a40dc9d182782e7b69",
+          "versionKind": "release"
+        }
+      ],
+      "telegramSources": [
+        "ae86_ok",
+        "trollersteamvn",
+        "Helper_iOS"
+      ],
+      "descriptionZh": "iOS 文件管理工具，兼容性及使用限制请查看开发者说明。",
+      "translationState": "summary"
     }
   ],
   "rules": {
@@ -3316,6 +3903,7 @@
       "aidoku/aidoku",
       "anxcye/anx-reader",
       "bggrgjqaubcoe/piliplus",
+      "ckopoer/bilisail",
       "claration/feather",
       "emoonadev/spool",
       "flyinghead/flycast",
@@ -3329,6 +3917,7 @@
       "jellyfin/swiftfin",
       "jevonlipsey/pico-ios",
       "kaic5504/bilifast",
+      "kolbicz/wqfiles",
       "linroid/ketch",
       "linwooddev/butterfly",
       "liuliuya2333/lilite",
@@ -3336,6 +3925,7 @@
       "lokal-music/mobile",
       "lolendor/lbox",
       "lukelefox/ninefin",
+      "minh-ton/reynard-browser",
       "moonlight-stream/moonlight-ios",
       "nyora-manga/nyora-ios",
       "oatmealdome/dolphin-ios",
@@ -3345,12 +3935,14 @@
       "predidit/kazumi",
       "predidit/oneanime",
       "provenance-emu/provenance",
+      "rone89/cilicili",
       "sidestore/sidestore",
       "silentprovider423/homeroll",
       "thebaselab/codeapp",
       "ventspew/openoriel",
       "xitrix/itorrent",
-      "yattee/yattee"
+      "yattee/yattee",
+      "zyfzsi/ninebotdash"
     ],
     "feeds": {}
   },
@@ -3364,7 +3956,7 @@
   ],
   "discoveryCached": false,
   "telegram": {
-    "checked": "2026-12-17T08:51:03.378822+00:00",
+    "checked": "2026-12-17T08:57:00.130280+00:00",
     "mode": "preview-metadata",
     "records": [
       {
@@ -7937,7 +8529,7 @@
         "channel": "ae86_ok",
         "state": "ok",
         "messages": 71,
-        "matches": 1,
+        "matches": 5,
         "adsFiltered": 0,
         "rightsFiltered": 3,
         "ipaCount": 43,
@@ -7961,7 +8553,7 @@
         "channel": "iosrxwy",
         "state": "ok",
         "messages": 71,
-        "matches": 1,
+        "matches": 2,
         "adsFiltered": 0,
         "rightsFiltered": 6,
         "ipaCount": 21,
@@ -8321,7 +8913,7 @@
         "channel": "trollersteamvn",
         "state": "ok",
         "messages": 66,
-        "matches": 0,
+        "matches": 1,
         "adsFiltered": 0,
         "rightsFiltered": 1,
         "ipaCount": 40,
@@ -8426,7 +9018,7 @@
         "channel": "Helper_iOS",
         "state": "ok",
         "messages": 94,
-        "matches": 3,
+        "matches": 4,
         "adsFiltered": 0,
         "rightsFiltered": 5,
         "ipaCount": 0,
