@@ -19,10 +19,22 @@ class TestHub(unittest.TestCase):
             with self.assertRaises(ValueError):hub.validate(row)
     def test_github(self):
         projects=[]
-        rules=hub.configure(projects,[])
+        with tempfile.TemporaryDirectory() as root:
+            cfg=pathlib.Path(root)/'test.json'
+            cfg.write_text(json.dumps([dict(name='Aidoku',repo='Aidoku/Aidoku')]))
+            rules=hub.configure(projects,[],cfg)
         self.assertIn('aidoku/aidoku',rules['repos'])
         with patch.object(sync,'get_json',side_effect=lambda url: {} if '/releases?' not in url else [dict(tag_name='1',assets=[dict(name='Aidoku.ipa',state='uploaded',browser_download_url='https://github.com/Aidoku/Aidoku/releases/download/1/Aidoku.ipa')])]):
             self.assertEqual(sync.release_project(projects[0])['name'],'Aidoku')
+    def test_older_stable(self):
+        project=next(x for x in sync.PROJECTS if x['name']=='iSH')
+        def fake(url):
+            if 'per_page' in url:return [dict(tag_name='nightly',prerelease=True)]
+            if url.endswith('/latest'):
+                return dict(tag_name='v1',assets=[dict(state='uploaded',name='iSH.ipa',browser_download_url='https://github.com/ish-app/ish/releases/download/v1/iSH.ipa')])
+            return {}
+        with patch.object(sync,'get_json',side_effect=fake):
+            self.assertEqual(sync.release_project(project)['versions'][0]['version'],'1')
     def test_discovery(self):
         def fake(url):
             return {'items':[{'full_name':'new/test'}]} if '/search/' in url else {'assets':[dict(name='Example.ipa')]}

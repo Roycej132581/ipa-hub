@@ -44,7 +44,7 @@ def model_translate():
     return translate
 def main():
     data=json.loads(OUT.read_text());cache=read_cache()
-    pending=[a for a in data['apps'] if source(a) and not chinese(source(a)) and key(source(a)) not in cache]
+    pending=[a for a in data['apps'] if not a.get("summaryZh") and source(a) and not chinese(source(a)) and key(source(a)) not in cache]
     if '--needs-model' in sys.argv:
         print('yes' if pending else 'no');return
     translate=None
@@ -54,7 +54,9 @@ def main():
     for a in data['apps']:
         original=source(a);a['descriptionOriginal']=original
         fallback=a.get('description','')
-        if original and chinese(original):
+        if a.get('summaryZh') and chinese(a['summaryZh']):
+            a['descriptionZh']=a['summaryZh'];a['translationState']='summary'
+        elif original and chinese(original):
             a['descriptionZh']=original;a['translationState']='original_zh'
         elif original and key(original) in cache and chinese(str(cache[key(original)])):
             a['descriptionZh']=cache[key(original)];a['translationState']='machine'
@@ -74,3 +76,4 @@ def main():
     CACHE.write_text(json.dumps(cache,ensure_ascii=False,indent=2)+'\n')
     print('Chinese descriptions:',sum(bool(a.get('descriptionZh')) for a in data['apps']),'/',len(data['apps']))
 if __name__=='__main__':main()
+

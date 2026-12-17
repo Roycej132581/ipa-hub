@@ -1,4 +1,4 @@
-import json,re,urllib.request,urllib.parse,pathlib,datetime,concurrent.futures,os
+import json,re,urllib.error,urllib.request,urllib.parse,pathlib,datetime,concurrent.futures,os
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 OUT=ROOT/'site'/'catalog.json'
 SOURCES=[('AltStore','https://cdn.altstore.io/file/altstore/apps.json',{'cdn.altstore.io'}),('UTM','https://alt.getutm.app/',{'github.com'})]
@@ -55,6 +55,16 @@ def upstream_ok(url,repo):
 def release_project(p):
     repo=p['repo'];name=p['name'];url='https://github.com/'+repo+'/releases'
     releases=get_json('https://api.github.com/repos/'+repo+'/releases?per_page=20')
+    # Stable releases can be buried beneath many nightly builds.
+    if not any(not r.get('draft') and not r.get('prerelease') and
+               any(upstream_ok(a.get('browser_download_url'),repo) for a in r.get('assets',[]))
+               for r in releases):
+        try:
+            latest=get_json('https://api.github.com/repos/'+repo+'/releases/latest')
+            if latest.get('tag_name') and not any(r.get('tag_name')==latest['tag_name'] for r in releases):
+                releases.append(latest)
+        except urllib.error.HTTPError as ex:
+            if ex.code!=404:raise
     versions=[]
     for r in releases:
         tag=str(r.get('tag_name',''))
@@ -85,7 +95,7 @@ def release_project(p):
         meta=get_json('https://api.github.com/repos/'+repo)
         original=str(meta.get('description') or original)[:1200]
     except Exception as ex:print(name,'description metadata',str(ex))
-    return dict(id=p['id'],name=name,developer=repo.split('/')[0],description=p['description'],descriptionOriginal=original,category=p['category'],icon=icon,iconKind=iconKind,source='GitHub: '+repo,sourceURL=url,versions=versions[:10])
+    return dict(summaryZh=p['description'] if p.get('description') and p['id'].startswith('github:') else '',id=p['id'],name=name,developer=repo.split('/')[0],description=p['description'],descriptionOriginal=original,category=p['category'],icon=icon,iconKind=iconKind,source='GitHub: '+repo,sourceURL=url,versions=versions[:10])
 def sync():
     import hub
     rules=hub.configure(PROJECTS,SOURCES)
