@@ -31,6 +31,17 @@ with contextlib.closing(connect()) as db:
     db.execute('create table if not exists packages(sha text primary key, bid text, version text, metadata text, unique(bid,version))')
     db.commit()
 
+with contextlib.closing(connect()) as db:
+    db.executescript("""
+    create table if not exists tg_cursor(peer integer primary key,last integer);
+    create table if not exists tg_status(id integer primary key,label text,stamp integer,until_ts integer);
+    create table if not exists tg_items(
+        id integer primary key, peer integer, msg integer, channel text, doc text,
+        name text, bytes integer, category text, stamp integer,
+        state text default 'pending',unique(peer,msg));
+    create index if not exists tg_state on tg_items(state,stamp);
+    """)
+
 def guard(authorization:str=Header(default='')):
     if not hmac.compare_digest(authorization.encode(),('Bearer '+TOKEN).encode()):
         raise HTTPException(401,'管理密钥无效')
@@ -103,6 +114,12 @@ def catalog():
             key=item['id'].lower()
             if key in grouped:grouped[key]['versions'].extend(item['versions'])
             else:grouped[key]=item
+    # Keep developer releases available alongside local versions.
+    for original in list(data['apps']):
+        if original['id'].lower() in grouped:
+            copy=dict(original)
+            copy['id']='upstream:'+original['id']
+            data['apps'].append(copy)
     data['apps']=list(grouped.values())+[a for a in data['apps'] if a['id'].lower() not in grouped]
     return data
 
@@ -162,7 +179,7 @@ def inspect_ipa(path):
                 except (ValueError,OSError,Image.DecompressionBombError):pass
         return bid,name[:100],ver,str(info.get('MinimumOSVersion','')),icon
 
-def store(stream,category):
+def store(stream,category,origin=None):
     h=hashlib.sha256()
     with tempfile.NamedTemporaryFile(dir=HOME,delete=False) as temp:
         path=pathlib.Path(temp.name)
@@ -178,7 +195,12 @@ def store(stream,category):
         url='/packages/'+key
         version=dict(version=ver,url=url+'.ipa',sha256=key,size=path.stat().st_size,minOS=ios,date=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),linkState='ok')
         item=dict(name=name,id=bid,category=category[:30] or '其他应用',source='本地存储',sourceURL='',developer=bid,icon=url+'.png' if icon else '',versions=[version],description='站点管理员上传的安装包。')
+        if origin:
+            version['telegram']=origin
+            item['description']='频道原包 · 管理员已确认分发许可。'
+            item['telegramSources']=[origin['post'].split('/')[0]]
         with lock,contextlib.closing(connect()) as db,db:
+            db.execute('begin immediate')
             if db.execute('select 1 from packages where sha=? or (bid=? and version=?)',(key,bid,ver)).fetchone():raise HTTPException(409,'此版本已存在')
             if sum(p.stat().st_size for p in HOME.glob('*.ipa'))+path.stat().st_size>LIMIT:raise HTTPException(413,'本地存储额度不足')
             if icon:(HOME/(key+'.png')).write_bytes(icon)
@@ -196,6 +218,13 @@ def upload(file:UploadFile,authorized:bool=Form(False),category:str=Form('其他
 def remove(key:str):
     if not re.fullmatch('[a-f0-9]{64}',key):raise HTTPException(404)
     with lock,contextlib.closing(connect()) as db,db:
+        db.execute('begin immediate')
+        row=db.execute('select metadata from packages where sha=?',(key,)).fetchone()
+        if row:
+            origin=json.loads(row[0])['versions'][0].get('telegram')
+            if origin:
+                channel,msg=origin['post'].split('/')
+                db.execute("update tg_items set state='removed' where channel=? and msg=? and state='published'",(channel,int(msg)))
         db.execute('delete from packages where sha=?',(key,))
         for ext in ('.ipa','.png'):(HOME/(key+ext)).unlink(missing_ok=True)
     return {'ok':True}
@@ -204,3 +233,25 @@ def remove(key:str):
 def download(name:str):
     if not re.fullmatch(r'[a-f0-9]{64}\.(ipa|png)',name) or not (HOME/name).is_file():raise HTTPException(404)
     return FileResponse(HOME/name,filename=name if name.endswith('.ipa') else None,headers={'X-Content-Type-Options':'nosniff'})
+
+
+@app.get('/api/telegram',dependencies=auth)
+def telegram(q:str='',page:int=0):
+    with contextlib.closing(connect()) as db:
+        db.row_factory=sqlite3.Row
+        state=db.execute('select * from tg_status where id=1').fetchone()
+        term=q[:100].strip().lstrip('@')
+        args=(term,term)
+        where=" where instr(lower(name),lower(?)) or instr(lower(channel),lower(?))"
+        count=db.execute('select count(*) from tg_items'+where,args).fetchone()[0]
+        rows=db.execute('select id,channel,msg,name,bytes,category,state from tg_items'+where+
+            ' order by stamp desc,id desc limit 30 offset ?',(*args,max(0,min(page,100000))*30))
+        return {'status':dict(state) if state else None,'count':count,'rows':[dict(x) for x in rows]}
+
+@app.post('/api/telegram/{key}',dependencies=auth)
+def approve(key:int,authorized:bool=Form(False)):
+    if not authorized:raise HTTPException(400,'未确认分发许可')
+    with contextlib.closing(connect()) as db,db:
+        changed=db.execute("update tg_items set state='queued' where id=? and state in ('pending','space','retry','removed')",(key,))
+        if not changed.rowcount:raise HTTPException(409,'记录已变化，请刷新')
+    return {'queued':True}

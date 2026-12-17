@@ -23,3 +23,23 @@ python scripts/test_hub.py
 python scripts/telegram_scan.py --self-test
 python server/test_app.py
 ```
+
+## Telegram 用户 API
+
+此服务只在独立服务器上运行。GitHub Pages 继续使用公开预览，不会接触登录会话。使用自己的 Telegram 应用参数及有权读取频道的账号。在香港服务器的私有 SSH 终端操作，不把验证码、会话或应用密钥发给他人。用同一个专用 Linux 账户执行以下步骤，仓库目录设为 ~/ipa-hub。
+
+1. 用 `sh server/start.sh login` 进行首次交互登录。输入自己的 API ID、API hash、手机号、Telegram 登录码以及启用两步验证时的密码。登录参数和会话仅存放于 IPA_HOME/telegram，默认位置为 ~/.local/share/ipa-server/telegram。切勿把该目录放进网站目录、仓库、日志或共享备份。需要更换账号时，先停服务，再从 Telegram 设备列表撤销会话并安全迁移原账户数据。
+2. 用 `sh server/start.sh once` 同步一轮。首次每个配置频道最多读取最近 100 条消息，之后按消息编号增量扫描。不会自动加入频道。开启内容保护、限时、自毁、被过滤或超过大小上限的文件会跳过。频道改名、撤回和旧消息编辑不会从本地自动下架。
+3. 复制两个用户服务文件并启动。已运行网站的主机需核对端口、路径和用户服务名，避免覆盖其他业务。
+
+```sh
+mkdir -p ~/.config/systemd/user
+cp server/ipa-hub.service server/ipa-telegram.service ~/.config/systemd/user/
+systemctl --user daemon-reload
+systemctl --user enable --now ipa-hub.service ipa-telegram.service
+```
+
+4. 在独立实例 /admin 进入 Telegram 用户同步。按频道名或文件名筛选，确认有权公开分发后点击授权上架。程序会重新检查来源和文件身份，逐个下载、检查包结构、计算摘要并去重。通常每 20 秒查看一次队列，每轮频道扫描结束 15 分钟后再扫描。遇限流按服务端要求等待。旧消息被替换、重复、存储不足或下载中断时请查看状态。未进行恶意代码检测或签名验证。已上架的文件可从本地安装包列表删除。
+5. 通过独立站点的 HTTPS 域名访问目录，已上架版本在目录显示，频道预览中同时匹配原帖与文件名时显示“下载频道原包”。文件不经 Telegram 跳转。请确保反向代理允许 Range 请求，管理入口仅对管理员开放。公开静态站不会自动切换到此独立实例。
+
+离线测试使用临时数据库和模拟消息，运行 `python server/test_user_api.py`。此测试不建立真实 Telegram 会话。

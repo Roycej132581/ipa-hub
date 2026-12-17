@@ -3,3 +3,4 @@ uvicorn==0.52.1
 Pillow==13.0.0
 python-multipart>=0.0.20,<1
 httpx==0.28.1
+Telethon==1.46.0

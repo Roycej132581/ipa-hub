@@ -1,0 +1,12 @@
+[Unit]
+Description=IPA Hub Telegram user sync
+After=network-online.target
+[Service]
+WorkingDirectory=%h/ipa-hub
+ExecStart=/bin/sh %h/ipa-hub/server/start.sh run
+Restart=on-failure
+RestartSec=45
+UMask=0077
+NoNewPrivileges=yes
+[Install]
+WantedBy=default.target

@@ -25,7 +25,7 @@
 .tgItem small{display:block;margin:6px 0;overflow-wrap:anywhere}
 @media(max-width:600px){#tgTools{grid-template-columns:minmax(0,1fr)}#tgChannel{width:100%}}</style></head><body><header><div><div><h1>IPA 资源站</h1><small>IPA HUB / V2.3</small></div><button id="refresh">刷新资源</button></div></header><main><section class="hero"><small>IPA HUB　/　多源目录</small><h2>探索 iOS 应用</h2><p>按来源浏览，查看版本记录和开发者下载链接。</p><div id="metrics"></div><p id="status" class="muted" role="status">正在读取目录…</p></section><details class="note" id="sources"><summary>查看同步来源与下载检查</summary><div id="report"></div></details><section id="tgBox">
  <div class="row"><h3>频道 IPA 线索</h3><small id="tgTotal">读取中…</small></div>
- <p class="muted">下载使用开发者发布的 IPA，可能与频道附件不同。没有对应版本时可查看站内其他版本。</p>
+ <p class="muted">标注“频道原包”的文件来自已获分发许可的频道附件。开发者版可能与频道附件不同。没有对应版本时可查看站内其他版本。</p>
  <details id="tgBrowse"><summary>浏览频道记录</summary>
  <label class="onlyDirect"><input type="checkbox" id="tgDirect"> 只看可直下的版本</label><div id="tgTools"><input type="search" id="tgSearch" placeholder="搜索文件名、版本或频道" aria-label="搜索频道文件"><select id="tgChannel" aria-label="选择频道"></select><select id="tgCategory" aria-label="频道分类"></select></div>
  <p id="tgResults" role="status" class="muted"></p><div id="tgItems"></div><button id="tgMore">加载更多</button>
@@ -103,6 +103,11 @@ function channelTitle(id){
 }
 function channelLabel(id){const title=channelTitle(id);return title==='@'+id?title:title+' @'+id}
 function channelPackage(r){
+ for(const app of data.apps){
+   if(app.source!=='本地存储')continue;
+   const v=app.versions.find(v=>v.telegram&&v.telegram.filename===r.file&&r.posts.includes(v.telegram.post)&&allowed(app,v));
+   if(v)return {app,v}
+ }
  const byName={'lilite':'liuliuya2333/lilite','reynard':'minh-ton/reynard-browser','cilicili':'rone89/cilicili','wqfiles':'kolbicz/wqfiles','bilisail':'ckopoer/bilisail','ninebotdash':'zyfzsi/ninebotdash'};
  const key=r.name.trim().toLowerCase();
  const apps=data.apps.filter(a=>a.source.startsWith('GitHub: ')&&(byName[key]?a.source.slice(8).toLowerCase()===byName[key]:a.name.toLowerCase()===key));
@@ -154,7 +159,7 @@ function tgRecords(t){
      const {app,v}=packages.get(r);
      card.append(e('small','muted',Array.from(new Set(r.posts.map(id=>channelLabel(id.split('/')[0])))).join(' · ')));
      if(v){
-       const label='下载开发者版 IPA · '+v.version+(v.beta?' beta':'')+(v.variant?' · '+v.variant:'');
+       const label=(v.telegram?'下载频道原包 · ':'下载开发者版 IPA · ')+v.version+(v.beta?' beta':'')+(v.variant?' · '+v.variant:'');
        const download=link(v.url,label,'primary');
        download.removeAttribute('target');
        card.append(download);

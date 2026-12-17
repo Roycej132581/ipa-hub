@@ -2,10 +2,15 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:linear-gradient(130deg,#e5f2ff,#f6f6ff);min-height:100vh;color:#142743;font:15px/1.6 system-ui}main{max-width:820px;margin:auto;padding:30px 14px}section{padding:20px;margin:18px 0;border-radius:22px;background:#ffffffdc;box-shadow:0 8px 34px #34499a0c}h1,h2{margin:0 0 10px}h2{font-size:19px}small,a{color:#315ec6}button,input,select{border:1px solid #d2e0f6;border-radius:12px;font:inherit;padding:10px;max-width:100%;background:white;color:inherit}input:not([type=checkbox]),select{width:100%;margin-bottom:10px}button{color:#fff;background:#265bd4;cursor:pointer}button.alt{color:#254984;background:#edf3ff}p{overflow-wrap:anywhere}.line{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #dce5f5}.line span{min-width:0;overflow-wrap:anywhere}.line button{flex:none}#msg{position:sticky;top:10px;background:#182f56;color:white;padding:10px 16px;border-radius:12px}#msg:empty{display:none}
 </style>
-<main><small>IPA HUB　/　V2.0</small><h1>站点管理</h1><a href="/">浏览应用目录</a>
+<main><small>IPA HUB　/　V3.0</small><h1>站点管理</h1><a href="/">浏览应用目录</a>
 <p id="msg" role="status"></p>
 <section id="login"><h2>管理员登录</h2><form id="sign"><input id="key" type="password" placeholder="服务器管理密钥" required autocomplete="off"><button>登录</button></form></section>
 <div id="panel" hidden>
+<section><h2>Telegram 用户同步</h2>
+<p id="worker"></p><form id="findTG"><input type="search" id="tgq" placeholder="搜索文件名或频道账号"><button>查询 / 刷新</button></form>
+<p id="tgCount"></p><div id="tgList"></div>
+<button id="previous" class="alt">上一页</button> <button id="next" class="alt">下一页</button>
+<p>确认后，后台将下载原包并公开上架。仅处理你有权分发的文件。登录只在服务器终端进行。</p></section>
 <section><h2 id="status"></h2><button id="sync">立即同步</button> <button class="alt" id="reload">刷新状态</button> <button class="alt" id="exit">退出</button></section>
 <section><h2>扩展来源</h2><p>内置来源继续同步。订阅源需提供同域 HTTPS 安装包，保存后点「立即同步」更新目录。</p><div id="rows"></div>
 <h3>添加来源</h3><form id="add"><select id="kind"><option value="repo">GitHub 正式发布</option><option value="url">AltStore 格式订阅</option></select><input id="name" required maxlength="60" placeholder="应用或订阅名称"><input id="address" required placeholder="所有者/仓库名"><input id="cat" maxlength="30" placeholder="GitHub 应用分类（可选）"><button>保存来源</button></form>
@@ -29,7 +34,36 @@ function list(id,items,text,label,action){
  items.forEach((item,i)=>{let row=document.createElement('div'),span=document.createElement('span'),b=document.createElement('button');
  row.className='line';span.textContent=text(item);b.className='alt';b.textContent=label;b.onclick=run(()=>action(item,i));row.append(span,b);box.append(row)})
 }
+let tgPage=0;
+async function telegram(){
+ const d=await request('telegram?page='+tgPage+'&q='+encodeURIComponent($('tgq').value));
+ const state=d.status;
+ $('worker').textContent=state?state.label+' · 最近状态 '+new Date(state.stamp*1000).toLocaleString()+(state.until_ts>Date.now()/1000?' · 等待至 '+new Date(state.until_ts*1000).toLocaleString():''):'尚未连接，等待服务器登录';
+ $('tgCount').textContent=d.count+' 条记录 · 第 '+(tgPage+1)+' 页';
+ $('previous').disabled=tgPage===0;$('next').disabled=(tgPage+1)*30>=d.count;
+ const box=$('tgList');box.replaceChildren();
+ for(const item of d.rows){
+   const line=document.createElement('div'),info=document.createElement('span');
+   line.className='line';
+   const label={pending:'待审核',queued:'已排队',published:'已上架',space:'空间不足',duplicate:'已有相同文件或版本',invalid:'文件校验失败',unavailable:'文件变化或不可读取',retry:'下载中断',removed:'已下架'}[item.state];
+   info.textContent=item.name+' · '+(item.bytes/1048576).toFixed(1)+' MB · @'+item.channel+'/'+item.msg+' · '+label;
+   line.append(info);
+   if(['pending','retry','removed','space'].includes(item.state)){
+     const b=document.createElement('button');b.textContent='授权上架';
+     b.onclick=run(async()=>{
+       if(!confirm('已确认有权公开分发 '+item.name+'，下载并上架此文件？'))return;
+       const body=new FormData();body.set('authorized','true');
+       await request('telegram/'+item.id,'POST',body);await telegram()
+     });line.append(b)
+   }
+   box.append(line)
+ }
+}
+$('findTG').onsubmit=run(async()=>{tgPage=0;await telegram()});
+$('previous').onclick=run(async()=>{tgPage=Math.max(0,tgPage-1);await telegram()});
+$('next').onclick=run(async()=>{tgPage++;await telegram()});
 async function refresh(){
+ await telegram();
  const d=await request('state');rows=d.sources;
  $('status').textContent=d.status.state+(d.status.last?' · '+new Date(d.status.last*1000).toLocaleString():'');
  list('rows',rows,x=>x.name+' · '+(x.repo||x.url),'移除',async(x,i)=>{if(confirm('移除 '+x.name+'？')){await request('sources','PUT',rows.filter((_,n)=>n!==i));await refresh()}});
