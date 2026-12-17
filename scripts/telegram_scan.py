@@ -1,17 +1,23 @@
 """Read public Telegram previews; corroborate only pre-approved official sources.
 Never download Telegram attachments, repost message text, or bypass restrictions.
 """
+import concurrent.futures
 import json,pathlib,datetime,urllib.request,urllib.parse,re,sys
 from html.parser import HTMLParser
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 OUT=ROOT/'site'/'catalog.json'
-CHANNELS=['ae86_ok','ae86_ios','iosrxwy','iOS_TrollStore']
+CHANNELS="""ae86_ok ae86_ios iosrxwy iOS_TrollStore
+abcios iosjumo iparxwy ibilibili tossichannel link_hyrule_channel iokhk wxfx8 jianjiaoPD
+iapps IPAOMTK ipahubdl iOS_Programs ipacentral lPAUniverse HIZ_IPA_IOS theipabox
+appbankRU ipaworldd ipswguru amaryt ipafire appsiphone1 jtisvn trollersteamvn
+ipastore_ir IPA_FILES_IOSs fileipa Planbreak appleAppsir ios778 Helper_iOS
+iosboom3 SultanModsiOS zamanraheem tokermodipa""".split()
 ADS=re.compile(r'广告合作|广告投放|广告位招租|商务合作|商务推广|有偿推广|付费推广|赞助广告|代理招商|招代理|推广返佣|开户链接|注册返利|充值返利|博彩|赌场|体育投注|接广告|广告联系|推广链接|赞助商[:：]|(?:^|\s)[#＃]广告(?:\s|$)|\b(?:paid promotion|sponsored post|advertise with us|affiliate link|casino|sports betting)\b',re.I)
 UNAUTHORIZED=re.compile(r'内购破解|破解付费|付费破解|解锁会员|解锁付费|付费解锁|盗版|盗版激活码|premium unlocked|pirated|cracked paid',re.I)
 def rejection(post):
     text=' '.join(post['text']+post.get('file',[]))
     if ADS.search(text):return 'ad'
-    if UNAUTHORIZED.search(text):return 'rights'
+    if UNAUTHORIZED.search(text) or re.search(r'破解|解锁(?:版|高级|永久|订阅|专业)|会员版|免内购|付费版免费|砸壳|crack(?:ed)?|decrypted|premium[ +_-]*(?:mod|unlock)|pro[ _-]*unlocked|взлом|مهكر',text,re.I):return 'rights'
     return ''
 class Preview(HTMLParser):
     fields={'tgme_widget_message_text':'text','tgme_widget_message_document_title':'file',
@@ -33,6 +39,7 @@ class Preview(HTMLParser):
             self.stack=[]
         if tag=='div':
             field=next((self.fields[c] for c in classes if c in self.fields),None)
+            if field in ('file','size'):self.post[field].append('')
             self.stack.append(field or (self.stack[-1] if self.stack else None))
         if any('unsupported' in c or c=='tgme_widget_message_error' for c in classes):
             self.post['hidden']=True
@@ -52,7 +59,9 @@ class Preview(HTMLParser):
             self.post=None
     def handle_data(self,s):
         if self.post and self.stack and self.stack[-1]:
-            self.post[self.stack[-1]].append(s)
+            field=self.stack[-1]
+            if field in ('file','size'):self.post[field][-1]+=s
+            else:self.post[field].append(s)
 
 def category(text):
     for pattern,label in [('音乐|播放器音频|music|音频','音乐播放'),('漫画|阅读|小说|reader','阅读工具'),
@@ -65,7 +74,11 @@ def category(text):
 def metadata(post):
     if rejection(post):return []
     text=''.join(post['text']).strip()
-    doc=''.join(post.get('file',[])).strip()
+    docs=post.get('file',[])
+    if len(docs)>1:
+        return [item for i,doc in enumerate(docs) if doc.strip().lower().endswith('.ipa')
+                for item in metadata(dict(post,file=[doc],size=post.get('size',[])[i:i+1]))]
+    doc=''.join(docs).strip()
     size=''.join(post.get('size',[]))
     files=[]
     if doc.lower().endswith('.ipa'):
@@ -92,11 +105,18 @@ def metadata(post):
         if m and title.lower().endswith('v'):title=title[:-1].rstrip(' _-([')
         size_match=re.search(r'(?i)\d+(?:[.,]\d+)?\s*[KMG]i?B\b',size or text)
         summary=''
+        if not version:
+            alt=re.search(r'(?i)(?:v|(?<=[^0-9.]))(\d{1,3}\.\d+(?:\.\d+){0,2})',stem)
+            if alt:version=alt[1]
         for line in text.splitlines():
             if re.match(r'^\s*(?:软件|应用|功能)?(?:介绍|简介|描述|说明)\s*[:：]',line):
                 summary=line.split('：',1)[-1] if '：' in line else line.split(':',1)[-1]
                 summary=re.split(r'https?://|@|t\.me/',summary)[0].strip()[:80]
                 break
+        if not summary:
+            summary=next((line.strip()[:70] for line in text.splitlines()
+                    if 10<=len(line.strip())<=160 and re.search('[一-龥]',line)
+                    and not re.search(r'@|#|https?://|t\.me|\.ipa|推广|加入|客服|广告|购买|证书|返利|联系|赞助|商务|频道|群组|关注|订阅|激活码|密码|口令',line,re.I)), '')
         output.append(dict(file=filename,name=title or stem,kind=kind,version=version,
              size=size_match[0] if size_match else '',category=category(stem+' '+text[:240]),
              summary=summary,photo=post.get('photo',''),date=post.get('date',''),post=post['id']))
@@ -197,14 +217,21 @@ def candidates(posts,apps):
                 found.add(m[1].lower())
     return sorted(found)[:50]
 
+def read_channel(channel):
+    try:return history(channel)
+    except Exception as exc:return exc
+
 def scan():
     data=json.loads(OUT.read_text());apps=data.get('apps',[])
     for a in apps:a.pop('telegramSources',None)
     statuses=[];records=[]
-    for channel in CHANNELS:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        results=list(pool.map(read_channel,CHANNELS))
+    for channel,result in zip(CHANNELS,results):
         st={'channel':channel,'state':'unavailable','messages':0,'matches':0,'adsFiltered':0,'rightsFiltered':0}
         try:
-            posts,pages,partial=history(channel)
+            if isinstance(result,Exception):raise result
+            posts,pages,partial=result
             found=match(posts,apps)
             items=[row for post in posts for row in metadata(post)]
             records.extend(items)
@@ -253,6 +280,10 @@ def test():
     assert not metadata(dict(parser.posts[0],text=['广告合作']))
     assert not metadata(dict(parser.posts[0],file=['other.jpg'],text=['just IPA']))
     assert metadata(dict(parser.posts[0],file=[],text=['Demo_1.2.ipa']))[0]['kind']=='caption'
+    multi=Preview('demo')
+    multi.feed('<div class="tgme_widget_message" data-post="demo/11">'+''.join('<div class="tgme_widget_message_document_title">'+f+'</div><div class="tgme_widget_message_document_extra">'+size+'</div>' for f,size in [('X.tipa','5 MB'),('A.ipa','10 MB'),('B.ipa','20 MB')])+'</div>')
+    assert [(x['file'],x['size']) for x in metadata(multi.posts[0])]==[('A.ipa','10 MB'),('B.ipa','20 MB')]
+    assert len(CHANNELS)==len(set(x.lower() for x in CHANNELS))
     print('Telegram preview parser, ad separation and official-source tests passed')
 if __name__=='__main__':
     test() if '--self-test' in sys.argv else scan()
