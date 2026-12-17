@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:36:05.275291+00:00",
+  "updated": "2026-12-17T08:37:54.627991+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -126,14 +126,6 @@
       "state": "ok"
     },
     {
-      "name": "BiliPure",
-      "state": "empty"
-    },
-    {
-      "name": "Jellify",
-      "state": "failed"
-    },
-    {
       "name": "HomeRoll",
       "state": "ok"
     },
@@ -154,52 +146,12 @@
       "state": "ok"
     },
     {
-      "name": "Luma Music",
-      "state": "empty"
-    },
-    {
       "name": "Gopeed",
       "state": "ok"
     },
     {
-      "name": "ServerBox",
-      "state": "empty"
-    },
-    {
       "name": "Butterfly",
       "state": "ok"
-    },
-    {
-      "name": "Mindustry",
-      "state": "empty"
-    },
-    {
-      "name": "Spotube",
-      "state": "empty"
-    },
-    {
-      "name": "Harmony Music",
-      "state": "empty"
-    },
-    {
-      "name": "AppFlowy",
-      "state": "empty"
-    },
-    {
-      "name": "Immich",
-      "state": "empty"
-    },
-    {
-      "name": "Karing",
-      "state": "empty"
-    },
-    {
-      "name": "Simple Live",
-      "state": "empty"
-    },
-    {
-      "name": "Jellyfin Mobile",
-      "state": "empty"
     },
     {
       "name": "oneAnime",
@@ -3350,39 +3302,28 @@
     "repos": [
       "adeeteya/classipod",
       "aidoku/aidoku",
-      "anandnet/harmony-music",
-      "anuken/mindustry",
       "anxcye/anx-reader",
-      "appflowy-io/appflowy",
       "bggrgjqaubcoe/piliplus",
       "claration/feather",
       "emoonadev/spool",
       "flyinghead/flycast",
-      "gimgyumin/luma-music",
       "gopeedlab/gopeed",
       "guozhigq/pilipala",
       "hiddify/hiddify-app",
       "hrydgard/ppsspp",
-      "hunixcode/jellify",
-      "immich-app/immich",
       "inds-team/inds",
       "ish-app/ish",
       "ivorisnoob/ikoda",
-      "jellyfin/jellyfin-expo",
       "jellyfin/swiftfin",
       "jevonlipsey/pico-ios",
       "kaic5504/bilifast",
-      "karingx/karing",
-      "krtirtho/spotube",
       "linroid/ketch",
       "linwooddev/butterfly",
       "liuliuya2333/lilite",
       "livecontainer/livecontainer",
       "lokal-music/mobile",
       "lolendor/lbox",
-      "lollipopkit/flutter_server_box",
       "lukelefox/ninefin",
-      "miyiwi/bilipure",
       "moonlight-stream/moonlight-ios",
       "nyora-manga/nyora-ios",
       "oatmealdome/dolphin-ios",
@@ -3396,7 +3337,6 @@
       "silentprovider423/homeroll",
       "thebaselab/codeapp",
       "ventspew/openoriel",
-      "xiaoyaocz/dart_simple_live",
       "xitrix/itorrent",
       "yattee/yattee"
     ],
@@ -3412,7 +3352,7 @@
   ],
   "discoveryCached": false,
   "telegram": {
-    "checked": "2026-12-17T08:36:24.595182+00:00",
+    "checked": "2026-12-17T08:38:16.419969+00:00",
     "mode": "official-link-match",
     "channels": [
       {
