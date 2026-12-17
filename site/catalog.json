@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:14:35.061650+00:00",
+  "updated": "2026-12-17T08:21:37.366327+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -84,6 +84,14 @@
     {
       "name": "Moonlight",
       "state": "empty"
+    },
+    {
+      "name": "Aidoku",
+      "state": "ok"
+    },
+    {
+      "name": "Paperback",
+      "state": "ok"
     }
   ],
   "apps": [
@@ -104,7 +112,8 @@
           "size": 40617151,
           "minOS": "17.4",
           "url": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4.ipa",
-          "sha256": "7ca9d0a62155dea2d5c34a6713483a70c50438a6406a05cff1981146c11151ac"
+          "sha256": "7ca9d0a62155dea2d5c34a6713483a70c50438a6406a05cff1981146c11151ac",
+          "linkState": "unknown"
         },
         {
           "version": "2.3.3",
@@ -239,7 +248,8 @@
           "size": 207457043,
           "minOS": "17.4",
           "url": "https://cdn.altstore.io/file/altstore/apps/delta/2_0_1.ipa",
-          "sha256": ""
+          "sha256": "",
+          "linkState": "unknown"
         },
         {
           "version": "1.7.1",
@@ -358,7 +368,8 @@
           "size": 765019,
           "minOS": "16.0",
           "url": "https://cdn.altstore.io/file/altstore/apps/clip/1_2.ipa",
-          "sha256": ""
+          "sha256": "",
+          "linkState": "unknown"
         },
         {
           "version": "1.1",
@@ -389,7 +400,8 @@
           "size": 150730029,
           "minOS": "14.0",
           "url": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
-          "sha256": ""
+          "sha256": "",
+          "linkState": "redirect"
         }
       ],
       "descriptionZh": "UTM 是 iOS 的全功能虚拟机主机主机。 简而言之, 它允许您运行 Windows、 Android , 以及您的 iPhone 和 iPad 。 此版本需要使用 AltJIT 。 安装 UTM SE 进行较慢的模拟, 无需 JIT 。 更多信息, 参见 https:// getutm. app/ terasics: • 模拟任何处理器 30+ 。 由qemu 支持的处理器,包括x86_64、ARM64和RISC-V 支持的qemu 处理器,包括x86_64、ARM64和RISC-V 运行任何操作系统视窗、Linux,并在应用软件中更本地和安全地运行iOS 。 iPad. 无需越狱 免费开放源UTM及其附属物都是自由和开放源码 容易使用配置和定制本地用户界面中的 VM",
@@ -412,7 +424,8 @@
           "size": 237418770,
           "minOS": "14.0",
           "url": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
-          "sha256": ""
+          "sha256": "",
+          "linkState": "redirect"
         }
       ],
       "descriptionZh": "UTM 是 iOS 的全功能虚拟机主机主机。 简而言之, 它允许您运行 Windows, Android , 以及您的 iPhone 和 iPad 。 此版本运行于所有 iOS 14+ 设备上, 但缺少 JIT 支持, 且比常规 UTM 慢。 更多信息见 https:// getutm. ap/ terasics: • 模拟任何 由qemu 支持的处理器30+处理器,包括x86_64、ARM64和RISC-V 支持的处理器,包括x86_64、ARM64和RISC-V ——运行任何操作系统视窗、Linux,并在应用软件中更本地和安全地运行iOS系统;与SPICE和与TCG 高度兼容性iOS 14+的JIT汇编一起,快速模拟半虚拟化;支持高兼容性iOS 14+。 iPhone 和 iPad. 不需要越狱 免费开放源UTM及其附属关系都是自由和开放的来源 容易使用配置和定制本地用户界面的 VM",
@@ -437,7 +450,8 @@
           "minOS": "",
           "url": "https://github.com/SideStore/SideStore/releases/download/0.6.4/SideStore.ipa",
           "sha256": "316d0dbe75ac6a5f05dc2946754cf7d5b634eeec5370f02cf1a91f9a0ed913b9",
-          "versionKind": "release"
+          "versionKind": "release",
+          "linkState": "redirect"
         },
         {
           "version": "0.6.3",
@@ -543,7 +557,8 @@
           "minOS": "",
           "url": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
           "sha256": "b6fea95e30083382e29ffef88fa1aaa40b5069e1112e5307d490dab04648bba6",
-          "versionKind": "release"
+          "versionKind": "release",
+          "linkState": "redirect"
         },
         {
           "version": "3.7.2",
@@ -631,7 +646,8 @@
           "minOS": "",
           "url": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
           "sha256": "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d",
-          "versionKind": "app"
+          "versionKind": "app",
+          "linkState": "redirect"
         },
         {
           "version": "2.9.0",
@@ -737,7 +753,8 @@
           "minOS": "",
           "url": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
           "sha256": "2aaf7fe05cbe86a5d8c5c012c4b87a688d68fd160f53cca1f486d2e7d0f70f8c",
-          "versionKind": "release"
+          "versionKind": "release",
+          "linkState": "redirect"
         },
         {
           "version": "3.2.1",
@@ -834,7 +851,8 @@
           "minOS": "",
           "url": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
           "sha256": "3cec72b35df2833e43ec3ca657dad85cccdc17dfe6d0820b2d5bb27270255489",
-          "versionKind": "release"
+          "versionKind": "release",
+          "linkState": "redirect"
         },
         {
           "version": "2.0",
@@ -922,7 +940,8 @@
           "minOS": "",
           "url": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
           "sha256": "28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721",
-          "versionKind": "release"
+          "versionKind": "release",
+          "linkState": "redirect"
         },
         {
           "version": "2.2.0-1",
@@ -1028,7 +1047,8 @@
           "minOS": "",
           "url": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
           "sha256": "e1e8e280ee6c0e510ccdbb6d75ce13fe841396b1a832ede50e73da5a343031d2",
-          "versionKind": "release"
+          "versionKind": "release",
+          "linkState": "redirect"
         },
         {
           "version": "1.1",
@@ -1080,7 +1100,8 @@
           "minOS": "",
           "url": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
           "sha256": "b6c1003801ac5368a45dc3e10a7a752e08fc24da13b57bbe7a275ae5432a0504",
-          "versionKind": "release"
+          "versionKind": "release",
+          "linkState": "redirect"
         },
         {
           "version": "1.6.1",
@@ -1186,7 +1207,8 @@
           "minOS": "",
           "url": "https://github.com/Ventspew/openoriel/releases/download/v1.0.0-71/Oriel-1.0.0-71-unsigned.ipa",
           "sha256": "c05c05e68305a5040226b4c854ce4c8d8e70862dbf7cc2fd1f0cace1195058be",
-          "versionKind": "release"
+          "versionKind": "release",
+          "linkState": "redirect"
         },
         {
           "version": "1.0.0-70",
@@ -1292,7 +1314,8 @@
           "minOS": "",
           "url": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
           "sha256": "3d4f43452004b1bb04e54ee18b467330bed340e819dd20708c454c1324ea01f0",
-          "versionKind": "release"
+          "versionKind": "release",
+          "linkState": "redirect"
         },
         {
           "version": "0.10.2",
@@ -1353,7 +1376,8 @@
           "minOS": "",
           "url": "https://github.com/LukeLeFox/NineFin/releases/download/v0.8.0/dev.luke.ninefin_0.8.0.ipa",
           "sha256": "ddb1b85cf93bbed30d955559238c26286e4457f9f9466c7b4b9a9f2a2e089186",
-          "versionKind": "release"
+          "versionKind": "release",
+          "linkState": "redirect"
         },
         {
           "version": "0.7.5",
@@ -1414,7 +1438,8 @@
           "minOS": "",
           "url": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
           "sha256": "",
-          "versionKind": "release"
+          "versionKind": "release",
+          "linkState": "redirect"
         },
         {
           "version": "2.1.3",
@@ -1475,15 +1500,265 @@
           "minOS": "",
           "url": "https://github.com/jellyfin/Swiftfin/releases/download/v70/Swiftfin.iOS.ipa",
           "sha256": "",
-          "versionKind": "release"
+          "versionKind": "release",
+          "linkState": "redirect"
         }
       ],
       "descriptionZh": "iOS 和 tvOS 的本地 Jellyfin 客户端",
       "translationState": "machine"
+    },
+    {
+      "id": "github:aidoku/aidoku",
+      "name": "Aidoku",
+      "developer": "Aidoku",
+      "description": "在 iPhone 和 iPad 上阅读和管理漫画。",
+      "descriptionOriginal": "Manga reading app for iOS, iPadOS, and macOS",
+      "category": "阅读工具",
+      "icon": "https://github.com/Aidoku.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: Aidoku/Aidoku",
+      "sourceURL": "https://github.com/Aidoku/Aidoku/releases",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-11-30T19:57:32Z",
+          "size": 15039389,
+          "minOS": "",
+          "url": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "sha256": "565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "0.9-4",
+          "date": "2026-10-16T22:25:27Z",
+          "size": 14753154,
+          "minOS": "",
+          "url": "https://github.com/Aidoku/Aidoku/releases/download/v0.9-4/Aidoku.ipa",
+          "sha256": "473e28cda194e57434f2a9e3ad26abbc8f9c18784047eb0e931a51b47df8970c",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.9",
+          "date": "2026-09-03T20:17:08Z",
+          "size": 14731108,
+          "minOS": "",
+          "url": "https://github.com/Aidoku/Aidoku/releases/download/v0.9/Aidoku.ipa",
+          "sha256": "86405861d3a0c90876a90aa1ca668bee54f4555a56249fede4444be5382833e8",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.8.4",
+          "date": "2026-07-03T05:27:41Z",
+          "size": 10136987,
+          "minOS": "",
+          "url": "https://github.com/Aidoku/Aidoku/releases/download/v0.8.4/Aidoku.ipa",
+          "sha256": "4629068fac5fe7155e8d0d6eb4dcb594a63eb5485ec754b4d7ebb11371c54947",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.8.3",
+          "date": "2026-05-18T19:02:38Z",
+          "size": 9287296,
+          "minOS": "",
+          "url": "https://github.com/Aidoku/Aidoku/releases/download/v0.8.3/Aidoku.ipa",
+          "sha256": "261b0d1c3eb6df4bbd5d105cb385cc7b516ac64c455d084eaebe86ee044159a1",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.8.2",
+          "date": "2026-03-18T13:47:13Z",
+          "size": 9119989,
+          "minOS": "",
+          "url": "https://github.com/Aidoku/Aidoku/releases/download/v0.8.2/Aidoku.ipa",
+          "sha256": "a5a131bf876a3f6aa4bd845aff57c816722037d54033137c3a8171a34caf80a0",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.8.1",
+          "date": "2026-02-09T15:18:25Z",
+          "size": 8636349,
+          "minOS": "",
+          "url": "https://github.com/Aidoku/Aidoku/releases/download/v0.8.1/Aidoku.ipa",
+          "sha256": "b9e5ab726b1f2de591473d9e3752eb4e60821884fe48f8386d140679a2a1903e",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.8",
+          "date": "2026-01-03T16:07:38Z",
+          "size": 8599915,
+          "minOS": "",
+          "url": "https://github.com/Aidoku/Aidoku/releases/download/v0.8/Aidoku.ipa",
+          "sha256": "70146d72191e0f20213bb01149d58ca7bc8a87be2fce7233e01d701e282f066e",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.7.3",
+          "date": "2025-11-17T15:00:18Z",
+          "size": 6197921,
+          "minOS": "",
+          "url": "https://github.com/Aidoku/Aidoku/releases/download/v0.7.3/Aidoku.ipa",
+          "sha256": "cae27bcd622331cfa648dd562b648c7ac8a528815f692644e6c22c317aaa5631",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.7.2",
+          "date": "2025-10-15T17:54:22Z",
+          "size": 5818726,
+          "minOS": "",
+          "url": "https://github.com/Aidoku/Aidoku/releases/download/v0.7.2/Aidoku.ipa",
+          "sha256": "0490e3c9750a44a8e2d6126dda772bd3d28a1315400abb25839af3c993bac5fb",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "在 iPhone 和 iPad 上阅读和管理漫画。",
+      "translationState": "summary"
+    },
+    {
+      "id": "github:paperback-ios/app",
+      "name": "Paperback",
+      "developer": "Paperback-iOS",
+      "description": "支持整理书架和记录阅读进度的漫画阅读器。",
+      "descriptionOriginal": "Repository to host app releases, issues, and feature requests for Paperback",
+      "category": "阅读工具",
+      "icon": "https://github.com/Paperback-iOS.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: Paperback-iOS/app",
+      "sourceURL": "https://github.com/Paperback-iOS/app/releases",
+      "versions": [
+        {
+          "version": "0.8.11-r2",
+          "date": "2025-05-20T13:56:35Z",
+          "size": 13597210,
+          "minOS": "",
+          "url": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
+          "sha256": "",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "0.8.6-r2",
+          "date": "2023-11-06T05:51:18Z",
+          "size": 10915503,
+          "minOS": "",
+          "url": "https://github.com/Paperback-iOS/app/releases/download/v0.8.6-r2/Paperback-0.8.6r2.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.7-r51",
+          "date": "2023-11-06T05:50:19Z",
+          "size": 11913739,
+          "minOS": "",
+          "url": "https://github.com/Paperback-iOS/app/releases/download/v0.7-r51/Paperback-0.7r51.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.7-r45",
+          "date": "2022-05-28T06:15:01Z",
+          "size": 21747099,
+          "minOS": "",
+          "url": "https://github.com/Paperback-iOS/app/releases/download/v0.7-r45/Paperback.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.7-r38",
+          "date": "2022-05-11T21:15:12Z",
+          "size": 21719273,
+          "minOS": "",
+          "url": "https://github.com/Paperback-iOS/app/releases/download/v0.7-r38/Paperback.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.6.2-r1.0.0",
+          "date": "2021-11-02T14:43:08Z",
+          "size": 14587578,
+          "minOS": "",
+          "url": "https://github.com/Paperback-iOS/app/releases/download/v0.6.2-r1.0.0/Paperback.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.6.0-r2.0.18",
+          "date": "2021-09-19T16:07:00Z",
+          "size": 14583251,
+          "minOS": "",
+          "url": "https://github.com/Paperback-iOS/app/releases/download/v0.6.0-r2.0.18/Paperback.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.6.0-r2.0.15",
+          "date": "2021-09-15T22:12:43Z",
+          "size": 14583546,
+          "minOS": "",
+          "url": "https://github.com/Paperback-iOS/app/releases/download/v0.6.0-r2.0.15/Paperback.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.6.0-r2.0.13",
+          "date": "2021-09-08T18:13:02Z",
+          "size": 14564769,
+          "minOS": "",
+          "url": "https://github.com/Paperback-iOS/app/releases/download/v0.6.0-r2.0.13/Paperback.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.6.0-r2.0.9",
+          "date": "2021-09-04T17:46:22Z",
+          "size": 15668325,
+          "minOS": "",
+          "url": "https://github.com/Paperback-iOS/app/releases/download/v0.6.0-r2.0.9/Paperback.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "支持整理书架和记录阅读进度的漫画阅读器。",
+      "translationState": "summary"
     }
   ],
+  "rules": {
+    "repos": [
+      "aidoku/aidoku",
+      "claration/feather",
+      "flyinghead/flycast",
+      "hrydgard/ppsspp",
+      "ish-app/ish",
+      "jellyfin/swiftfin",
+      "jevonlipsey/pico-ios",
+      "linroid/ketch",
+      "livecontainer/livecontainer",
+      "lolendor/lbox",
+      "lukelefox/ninefin",
+      "moonlight-stream/moonlight-ios",
+      "oatmealdome/dolphin-ios",
+      "paperback-ios/app",
+      "pojavlauncherteam/pojavlauncher_ios",
+      "provenance-emu/provenance",
+      "sidestore/sidestore",
+      "thebaselab/codeapp",
+      "ventspew/openoriel",
+      "xitrix/itorrent",
+      "yattee/yattee"
+    ],
+    "feeds": {}
+  },
+  "format": 2,
+  "discovery": [
+    "liuliuya2333/LiLite",
+    "mengangs/ipadn",
+    "Visxoz/Lily-ios",
+    "noneedtobesad7-sketch/Livebox",
+    "faroukbmiled/RyukSign"
+  ],
+  "discoveryCached": false,
   "telegram": {
-    "checked": "2026-12-17T08:14:50.825634+00:00",
+    "checked": "2026-12-17T08:21:55.332091+00:00",
     "mode": "official-link-match",
     "channels": [
       {
