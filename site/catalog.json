@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:44:23.024617+00:00",
+  "updated": "2026-12-17T08:47:20.472099+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -299,6 +299,10 @@
           "url": "https://cdn.altstore.io/file/altstore/apps/altstore/1_6.ipa",
           "sha256": ""
         }
+      ],
+      "telegramSources": [
+        "Helper_iOS",
+        "iosboom3"
       ],
       "descriptionZh": "Alt Store 是非监禁性设备的一个替代应用程序仓库。 Alt Store 允许您安装 Delta, 一个用于iOS 的全在模拟器, 以及从文件应用程序中侧载其它 .ipa 文件 。",
       "translationState": "machine"
@@ -608,6 +612,9 @@
           "versionKind": "release"
         }
       ],
+      "telegramSources": [
+        "Helper_iOS"
+      ],
       "descriptionZh": "Side Store是Alt Store的叉子 不需要高级服务员",
       "translationState": "machine"
     },
@@ -697,6 +704,10 @@
           "sha256": "",
           "versionKind": "release"
         }
+      ],
+      "telegramSources": [
+        "Helper_iOS",
+        "iosboom3"
       ],
       "descriptionZh": "运行 iOS 应用程序而不安装 !",
       "translationState": "machine"
@@ -2374,7 +2385,8 @@
       ],
       "telegramSources": [
         "ae86_ok",
-        "iosrxwy"
+        "iosrxwy",
+        "jianjiaoPD"
       ],
       "descriptionZh": "面向 iPhone 和 iPad 的第三方哔哩哔哩客户端。",
       "translationState": "summary"
@@ -3352,11 +3364,26 @@
   ],
   "discoveryCached": false,
   "telegram": {
-    "checked": "2026-12-17T08:44:46.837762+00:00",
+    "checked": "2026-12-17T08:48:34.020703+00:00",
     "mode": "preview-metadata",
     "records": [
       {
-        "file": "Reynard-0.25.1 beta巨魔版_秋名山.tipaReynard-0.25.1 beta越狱版_秋名山.ipa",
+        "file": "Reynard-0.25.1 beta越狱版_秋名山.ipa",
+        "name": "Reynard",
+        "kind": "attachment",
+        "version": "0.25.1",
+        "size": "106 MB",
+        "category": "其他应用",
+        "summary": "🌐 Reynard 浏览器(Geoko内核)",
+        "photo": "",
+        "date": "2026-12-17T04:12:02+00:00",
+        "post": "ae86_ok/6699",
+        "posts": [
+          "ae86_ok/6699"
+        ]
+      },
+      {
+        "file": "Reynard-0.25.1 beta.ipa",
         "name": "Reynard",
         "kind": "attachment",
         "version": "0.25.1",
@@ -3364,10 +3391,25 @@
         "category": "其他应用",
         "summary": "",
         "photo": "",
-        "date": "2026-12-17T04:12:02+00:00",
-        "post": "ae86_ok/6699",
+        "date": "2026-12-17T04:08:13+00:00",
+        "post": "trollersteamvn/5427",
         "posts": [
-          "ae86_ok/6699"
+          "trollersteamvn/5427"
+        ]
+      },
+      {
+        "file": "WQFiles_0.9.73_秋名山.ipa",
+        "name": "WQFiles",
+        "kind": "attachment",
+        "version": "0.9.73",
+        "size": "3.8 MB",
+        "category": "文件管理",
+        "summary": "💠 WQFiles 文件管理",
+        "photo": "",
+        "date": "2026-12-17T02:10:07+00:00",
+        "post": "ae86_ok/6695",
+        "posts": [
+          "ae86_ok/6695"
         ]
       },
       {
@@ -3377,7 +3419,7 @@
         "version": "1.0.80",
         "size": "38.3 MB",
         "category": "影音播放",
-        "summary": "",
+        "summary": "📺 轻哩 LiLite · 哔哩哔哩第三方",
         "photo": "",
         "date": "2026-12-17T00:45:10+00:00",
         "post": "ae86_ok/6694",
@@ -3392,7 +3434,7 @@
         "version": "2.2.2",
         "size": "23.6 MB",
         "category": "影音播放",
-        "summary": "",
+        "summary": "📺 CiliCili ——> SwiftUI开发的第三方B站",
         "photo": "",
         "date": "2026-12-17T00:31:01+00:00",
         "post": "ae86_ok/6693",
@@ -3407,7 +3449,7 @@
         "version": "1.3.3",
         "size": "46.6 MB",
         "category": "影音播放",
-        "summary": "",
+        "summary": "📺 BiliSail（哔帆）",
         "photo": "",
         "date": "2026-12-16T23:33:01+00:00",
         "post": "ae86_ok/6692",
@@ -3416,13 +3458,28 @@
         ]
       },
       {
-        "file": "YTMusicLiquidGlass-V2.dylibYTMusic_9.50.2_液态v2_秋名山.ipa",
-        "name": "YTMusicLiquidGlass-V2.dylibYTMusic",
+        "file": "Online Помощник v1.13 (@appbankRU).ipa",
+        "name": "Online Помощник",
+        "kind": "attachment",
+        "version": "1.13",
+        "size": "161.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T17:10:47+00:00",
+        "post": "appbankRU/3361",
+        "posts": [
+          "appbankRU/3361"
+        ]
+      },
+      {
+        "file": "YTMusic_9.50.2_液态v2_秋名山.ipa",
+        "name": "YTMusic",
         "kind": "attachment",
         "version": "9.50.2",
         "size": "121.1 MB",
         "category": "音乐播放",
-        "summary": "",
+        "summary": "⏺ 注入 Ultimate插件 带来不一样的体验，选项在YTM设置里。插件已N久无更，功能（如下载）失效很正常！",
         "photo": "",
         "date": "2026-12-16T16:44:59+00:00",
         "post": "ae86_ok/6688",
@@ -3434,25 +3491,41 @@
         "file": "LockIPCC27v2.0正式版.ipa",
         "name": "LockIPCC27v2.0正式版",
         "kind": "attachment",
-        "version": "",
+        "version": "2.0",
         "size": "22.1 MB",
         "category": "其他应用",
-        "summary": "",
+        "summary": "⏺ 原作者锋情万种，有条件的建议支持正版！",
         "photo": "",
-        "date": "2026-12-16T13:51:49+00:00",
-        "post": "ae86_ok/6687",
+        "date": "2026-12-16T14:15:15+00:00",
+        "post": "trollersteamvn/5425",
         "posts": [
+          "trollersteamvn/5425",
           "ae86_ok/6687"
         ]
       },
       {
-        "file": "抖音_41.6.0_折腾版1216+1_秋名山.ipa抖音_40.4.0_折腾版1216+1_秋名山.ipa",
+        "file": "抖音_41.6.0_折腾版1216+1_秋名山.ipa",
         "name": "抖音",
         "kind": "attachment",
         "version": "41.6.0",
+        "size": "695.9 MB",
+        "category": "其他应用",
+        "summary": "⭐️ 注入相关插件，具体插件看说明：",
+        "photo": "",
+        "date": "2026-12-16T13:29:30+00:00",
+        "post": "ae86_ok/6684",
+        "posts": [
+          "ae86_ok/6684"
+        ]
+      },
+      {
+        "file": "抖音_40.4.0_折腾版1216+1_秋名山.ipa",
+        "name": "抖音",
+        "kind": "attachment",
+        "version": "40.4.0",
         "size": "740.4 MB",
         "category": "其他应用",
-        "summary": "",
+        "summary": "⭐️ 注入相关插件，具体插件看说明：",
         "photo": "",
         "date": "2026-12-16T13:29:30+00:00",
         "post": "ae86_ok/6684",
@@ -3467,12 +3540,42 @@
         "version": "1.5",
         "size": "20.6 MB",
         "category": "签名与安装",
-        "summary": "",
+        "summary": "⭐️ ✍️ LCSign · 简洁优雅的 iOS 签名工具",
         "photo": "",
         "date": "2026-12-16T13:13:42+00:00",
         "post": "ae86_ok/6681",
         "posts": [
           "ae86_ok/6681"
+        ]
+      },
+      {
+        "file": "LCSign-1.5-6.ipa",
+        "name": "LCSign",
+        "kind": "attachment",
+        "version": "1.5",
+        "size": "20.6 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T12:27:21+00:00",
+        "post": "trollersteamvn/5420",
+        "posts": [
+          "trollersteamvn/5420"
+        ]
+      },
+      {
+        "file": "WCLab_2.0.5.ipa",
+        "name": "WCLab",
+        "kind": "attachment",
+        "version": "2.0.5",
+        "size": "1.1 MB",
+        "category": "影音播放",
+        "summary": "💎 WCLab微信实验室",
+        "photo": "",
+        "date": "2026-12-16T10:29:59+00:00",
+        "post": "ae86_ok/6677",
+        "posts": [
+          "ae86_ok/6677"
         ]
       },
       {
@@ -3482,7 +3585,7 @@
         "version": "0.1.2",
         "size": "262.8 KB",
         "category": "其他应用",
-        "summary": "",
+        "summary": "💎 BattLab电池实验室",
         "photo": "",
         "date": "2026-12-16T10:29:52+00:00",
         "post": "ae86_ok/6676",
@@ -3491,13 +3594,89 @@
         ]
       },
       {
-        "file": "抖音_41.6.0_折腾版1216_秋名山.ipa抖音_40.4.0_折腾版1216_秋名山.ipa",
+        "file": "Facet_0.2.5.ipa",
+        "name": "Facet",
+        "kind": "attachment",
+        "version": "0.2.5",
+        "size": "1.5 MB",
+        "category": "文件管理",
+        "summary": "⏺ 适用于 iPhone 的系统自定义工具：钱包卡面、状态栏覆盖、全局偏好开关与通话录音提示音静音。由 huamidev 开发。",
+        "photo": "",
+        "date": "2026-12-16T10:28:03+00:00",
+        "post": "ae86_ok/6674",
+        "posts": [
+          "ae86_ok/6674",
+          "trollersteamvn/5416"
+        ]
+      },
+      {
+        "file": "BattLab_0.1.1.ipa",
+        "name": "BattLab",
+        "kind": "attachment",
+        "version": "0.1.1",
+        "size": "262.4 KB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T08:36:26+00:00",
+        "post": "trollersteamvn/5415",
+        "posts": [
+          "trollersteamvn/5415"
+        ]
+      },
+      {
+        "file": "Facet_0.2.4.ipa",
+        "name": "Facet",
+        "kind": "attachment",
+        "version": "0.2.4",
+        "size": "1.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T08:32:57+00:00",
+        "post": "trollersteamvn/5412",
+        "posts": [
+          "trollersteamvn/5412"
+        ]
+      },
+      {
+        "file": "Flake.ipa",
+        "name": "Flake",
+        "kind": "attachment",
+        "version": "",
+        "size": "2.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T06:10:01+00:00",
+        "post": "trollersteamvn/5408",
+        "posts": [
+          "trollersteamvn/5408"
+        ]
+      },
+      {
+        "file": "Flake_1.2.2_VH.ipa",
+        "name": "Flake",
+        "kind": "attachment",
+        "version": "1.2.2",
+        "size": "2.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T06:10:01+00:00",
+        "post": "trollersteamvn/5409",
+        "posts": [
+          "trollersteamvn/5409"
+        ]
+      },
+      {
+        "file": "抖音_41.6.0_折腾版1216_秋名山.ipa",
         "name": "抖音",
         "kind": "attachment",
         "version": "41.6.0",
-        "size": "740.4 MB",
+        "size": "695.9 MB",
         "category": "其他应用",
-        "summary": "",
+        "summary": "⭐️ 注入相关插件，具体插件看说明：",
         "photo": "",
         "date": "2026-12-16T05:30:37+00:00",
         "post": "ae86_ok/6669",
@@ -3506,43 +3685,43 @@
         ]
       },
       {
-        "file": "抖音_41.6.0.ipa",
+        "file": "抖音_40.4.0_折腾版1216_秋名山.ipa",
         "name": "抖音",
         "kind": "attachment",
-        "version": "41.6.0",
-        "size": "656.9 MB",
+        "version": "40.4.0",
+        "size": "740.4 MB",
         "category": "其他应用",
-        "summary": "",
+        "summary": "⭐️ 注入相关插件，具体插件看说明：",
         "photo": "",
-        "date": "2026-12-16T05:16:11+00:00",
-        "post": "ae86_ok/6668",
+        "date": "2026-12-16T05:30:37+00:00",
+        "post": "ae86_ok/6669",
         "posts": [
-          "ae86_ok/6668"
+          "ae86_ok/6669"
         ]
       },
       {
-        "file": "Surge6.1.0正式版（4063）破解_证书测试.ipa",
-        "name": "Surge6.1.0正式版（4063）破解_证书测试",
+        "file": "Корпоративный_кабинет_Бизнеса_v1_4_8_@appbankRU.ipa",
+        "name": "Корпоративный_кабинет_Бизнеса_v1_4_8_@appbankRU",
         "kind": "attachment",
         "version": "",
-        "size": "54.3 MB",
-        "category": "签名与安装",
+        "size": "36.3 MB",
+        "category": "其他应用",
         "summary": "",
         "photo": "",
-        "date": "2026-12-16T05:14:58+00:00",
-        "post": "ae86_ok/6667",
+        "date": "2026-12-16T05:09:44+00:00",
+        "post": "appbankRU/3346",
         "posts": [
-          "ae86_ok/6667"
+          "appbankRU/3346"
         ]
       },
       {
         "file": "Instagram_459_Ryuk200_iOS16.3+_秋名山.ipa",
         "name": "Instagram_459_Ryuk200_iOS16.3+_秋名山",
         "kind": "attachment",
-        "version": "",
+        "version": "16.3",
         "size": "397.6 MB",
         "category": "影音播放",
-        "summary": "",
+        "summary": "✔️ 注入 RyukGram 多功能插件，支持多语言（包括中文），功能密密麻麻，太多了，可以下载1080p等。",
         "photo": "",
         "date": "2026-12-16T02:16:58+00:00",
         "post": "ae86_ok/6661",
@@ -3557,12 +3736,72 @@
         "version": "7.29.60",
         "size": "170 MB",
         "category": "其他应用",
-        "summary": "",
+        "summary": "😀 咸鱼也疯狂，咸鱼也要液态！",
         "photo": "",
         "date": "2026-12-15T23:14:58+00:00",
         "post": "ae86_ok/6660",
         "posts": [
           "ae86_ok/6660"
+        ]
+      },
+      {
+        "file": "WhatsApp - [26.48.76].ipa",
+        "name": "WhatsApp",
+        "kind": "attachment",
+        "version": "26.48.76",
+        "size": "190.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T20:13:05+00:00",
+        "post": "AMARYT/7958",
+        "posts": [
+          "AMARYT/7958"
+        ]
+      },
+      {
+        "file": "Instagram - [456.0.0].ipa",
+        "name": "Instagram",
+        "kind": "attachment",
+        "version": "456.0.0",
+        "size": "337.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T20:13:05+00:00",
+        "post": "AMARYT/7958",
+        "posts": [
+          "AMARYT/7958"
+        ]
+      },
+      {
+        "file": "YouTube - [21.45.4].ipa",
+        "name": "YouTube",
+        "kind": "attachment",
+        "version": "21.45.4",
+        "size": "131.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T20:13:05+00:00",
+        "post": "AMARYT/7958",
+        "posts": [
+          "AMARYT/7958"
+        ]
+      },
+      {
+        "file": "Telegram - [13.2].ipa",
+        "name": "Telegram",
+        "kind": "attachment",
+        "version": "13.2",
+        "size": "88.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T20:13:05+00:00",
+        "post": "AMARYT/7958",
+        "posts": [
+          "AMARYT/7958"
         ]
       },
       {
@@ -3572,7 +3811,7 @@
         "version": "12.52",
         "size": "277.4 MB",
         "category": "社交通讯",
-        "summary": "",
+        "summary": "📱 X(推特) -NFB版",
         "photo": "",
         "date": "2026-12-15T19:21:58+00:00",
         "post": "ae86_ok/6659",
@@ -3587,7 +3826,7 @@
         "version": "1.0.1",
         "size": "1.6 MB",
         "category": "社交通讯",
-        "summary": "",
+        "summary": "😀 支持 iOS26-27.3正式版开启微信、QQ、淘宝、小红书、微博和 X 开启液态玻璃。",
         "photo": "",
         "date": "2026-12-15T18:01:14+00:00",
         "post": "ae86_ok/6657",
@@ -3602,7 +3841,7 @@
         "version": "48.2.0",
         "size": "561.9 MB",
         "category": "音乐播放",
-        "summary": "",
+        "summary": "📱 TikTok 开心版",
         "photo": "",
         "date": "2026-12-15T16:13:18+00:00",
         "post": "ae86_ok/6652",
@@ -3611,18 +3850,124 @@
         ]
       },
       {
-        "file": "LiveContainer+SideStore_LP1.0.1_秋名山.ipaLiveContainer_LP1.0.1_秋名山.ipa",
-        "name": "LiveContainer+SideStore_LP1.0.1_秋名山.ipaLiveContainer_LP1.0.1_秋名山",
+        "file": "X_12.52_Plus@巨魔商店.ipa",
+        "name": "X",
         "kind": "attachment",
-        "version": "",
-        "size": "3.4 MB",
+        "version": "12.52",
+        "size": "260.7 MB",
         "category": "其他应用",
         "summary": "",
+        "photo": "",
+        "date": "2026-12-15T15:21:42+00:00",
+        "post": "trollersteamvn/5393",
+        "posts": [
+          "trollersteamvn/5393"
+        ]
+      },
+      {
+        "file": "YTPlus_6.0.2_21.50.4.ipa",
+        "name": "YTPlus",
+        "kind": "attachment",
+        "version": "6.0.2",
+        "size": "149.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T14:27:15+00:00",
+        "post": "trollersteamvn/5385",
+        "posts": [
+          "trollersteamvn/5385"
+        ]
+      },
+      {
+        "file": "YTPlus_6.0.2_21.32.4.ipa",
+        "name": "YTPlus",
+        "kind": "attachment",
+        "version": "6.0.2",
+        "size": "132.6 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T14:27:15+00:00",
+        "post": "trollersteamvn/5385",
+        "posts": [
+          "trollersteamvn/5385"
+        ]
+      },
+      {
+        "file": "YTPlus_6.0.2_20.21.6.ipa",
+        "name": "YTPlus",
+        "kind": "attachment",
+        "version": "6.0.2",
+        "size": "119 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T14:27:15+00:00",
+        "post": "trollersteamvn/5385",
+        "posts": [
+          "trollersteamvn/5385"
+        ]
+      },
+      {
+        "file": "YTPlus_6.0.2_19.20.2.ipa",
+        "name": "YTPlus",
+        "kind": "attachment",
+        "version": "6.0.2",
+        "size": "113.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T14:27:15+00:00",
+        "post": "trollersteamvn/5385",
+        "posts": [
+          "trollersteamvn/5385"
+        ]
+      },
+      {
+        "file": "LiveContainer+SideStore_LP1.0.1_秋名山.ipa",
+        "name": "LiveContainer+SideStore_LP1.0.1_秋名山",
+        "kind": "attachment",
+        "version": "1.0.1",
+        "size": "21.4 MB",
+        "category": "其他应用",
+        "summary": "📣 LiveContainer LP版",
         "photo": "",
         "date": "2026-12-15T13:25:42+00:00",
         "post": "ae86_ok/6649",
         "posts": [
           "ae86_ok/6649"
+        ]
+      },
+      {
+        "file": "LiveContainer_LP1.0.1_秋名山.ipa",
+        "name": "LiveContainer_LP1.0.1_秋名山",
+        "kind": "attachment",
+        "version": "1.0.1",
+        "size": "3.4 MB",
+        "category": "其他应用",
+        "summary": "📣 LiveContainer LP版",
+        "photo": "",
+        "date": "2026-12-15T13:25:42+00:00",
+        "post": "ae86_ok/6649",
+        "posts": [
+          "ae86_ok/6649"
+        ]
+      },
+      {
+        "file": "CarTV_1.2.0_双引擎.ipa",
+        "name": "CarT",
+        "kind": "attachment",
+        "version": "1.2.0",
+        "size": "16.4 MB",
+        "category": "其他应用",
+        "summary": "⏺ CarPlay 应用",
+        "photo": "",
+        "date": "2026-12-15T13:09:13+00:00",
+        "post": "trollersteamvn/5383",
+        "posts": [
+          "trollersteamvn/5383",
+          "ae86_ok/6641"
         ]
       },
       {
@@ -3632,7 +3977,7 @@
         "version": "9.50.2",
         "size": "121.1 MB",
         "category": "音乐播放",
-        "summary": "",
+        "summary": "⏺ 注入 Ultimate插件 带来不一样的体验，选项在YTM设置里。插件已N久无更，功能（如下载）失效很正常！",
         "photo": "",
         "date": "2026-12-15T11:26:58+00:00",
         "post": "ae86_ok/6643",
@@ -3647,7 +3992,7 @@
         "version": "0.1.0",
         "size": "158.1 KB",
         "category": "其他应用",
-        "summary": "",
+        "summary": "⏺ 在 iOS 27 上设置自定义显示分辨率。",
         "photo": "",
         "date": "2026-12-15T10:21:18+00:00",
         "post": "ae86_ok/6642",
@@ -3656,18 +4001,48 @@
         ]
       },
       {
-        "file": "CarTV_1.2.0_双引擎.ipa",
-        "name": "CarT",
+        "file": "Resident Evil 4 [v1.0.7].ipa",
+        "name": "Resident Evil 4",
         "kind": "attachment",
-        "version": "1.2.0",
-        "size": "16.4 MB",
-        "category": "影音播放",
+        "version": "1.0.7",
+        "size": "462.7 MB",
+        "category": "其他应用",
         "summary": "",
         "photo": "",
-        "date": "2026-12-15T10:21:12+00:00",
-        "post": "ae86_ok/6641",
+        "date": "2026-12-15T09:37:47+00:00",
+        "post": "AMARYT/7946",
         "posts": [
-          "ae86_ok/6641"
+          "AMARYT/7946"
+        ]
+      },
+      {
+        "file": "Tomb Raider - [1.3.3].ipa",
+        "name": "Tomb Raider",
+        "kind": "attachment",
+        "version": "1.3.3",
+        "size": "2.8 GB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T09:37:47+00:00",
+        "post": "AMARYT/7946",
+        "posts": [
+          "AMARYT/7946"
+        ]
+      },
+      {
+        "file": "DayPebble v1.0.0 (@appbankRU).ipa",
+        "name": "DayPebble",
+        "kind": "attachment",
+        "version": "1.0.0",
+        "size": "233.6 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T07:31:41+00:00",
+        "post": "appbankRU/3338",
+        "posts": [
+          "appbankRU/3338"
         ]
       },
       {
@@ -3677,7 +4052,7 @@
         "version": "3.0.8",
         "size": "249.9 KB",
         "category": "文件管理",
-        "summary": "",
+        "summary": "🟡 AirBeep 是一款 iOS 工具，用于静音系统内置的通话录音提示音。首次静音时会自动备份原始提示音，之后随时可从备份中恢复原音。",
         "photo": "",
         "date": "2026-12-15T04:24:14+00:00",
         "post": "ae86_ok/6637",
@@ -3692,7 +4067,7 @@
         "version": "1.3.3",
         "size": "46.5 MB",
         "category": "影音播放",
-        "summary": "",
+        "summary": "📺 BiliSail（哔帆）",
         "photo": "",
         "date": "2026-12-15T03:04:26+00:00",
         "post": "ae86_ok/6636",
@@ -3707,7 +4082,7 @@
         "version": "0.4.2",
         "size": "4.6 MB",
         "category": "音乐播放",
-        "summary": "",
+        "summary": "🎵 雲の音 — 第三方网易云",
         "photo": "",
         "date": "2026-12-15T02:54:58+00:00",
         "post": "ae86_ok/6635",
@@ -3722,12 +4097,58 @@
         "version": "1.1.1",
         "size": "5 MB",
         "category": "文件管理",
-        "summary": "",
+        "summary": "⏺ iOS 15.0 至 27.3 (RC) 具体自测",
         "photo": "",
         "date": "2026-12-15T02:14:58+00:00",
         "post": "ae86_ok/6634",
         "posts": [
           "ae86_ok/6634"
+        ]
+      },
+      {
+        "file": "WQFiles_0.9.72_秋名山.ipa",
+        "name": "WQFiles",
+        "kind": "attachment",
+        "version": "0.9.72",
+        "size": "3.8 MB",
+        "category": "其他应用",
+        "summary": "WQFiles_0.9.71巨魔版_秋名山.tipa💠 WQFiles 文件管理",
+        "photo": "",
+        "date": "2026-12-15T01:53:38+00:00",
+        "post": "trollersteamvn/5366",
+        "posts": [
+          "trollersteamvn/5366",
+          "ae86_ok/6632"
+        ]
+      },
+      {
+        "file": "Infinitok-unpatched.ipa",
+        "name": "Infinitok-unpatched",
+        "kind": "attachment",
+        "version": "1.1.0",
+        "size": "527 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T00:33:30+00:00",
+        "post": "trollersteamvn/5361",
+        "posts": [
+          "trollersteamvn/5361"
+        ]
+      },
+      {
+        "file": "Infinitok-patched.ipa",
+        "name": "Infinitok-patched",
+        "kind": "attachment",
+        "version": "1.1.0",
+        "size": "527.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T00:33:30+00:00",
+        "post": "trollersteamvn/5361",
+        "posts": [
+          "trollersteamvn/5361"
         ]
       },
       {
@@ -3737,7 +4158,7 @@
         "version": "",
         "size": "3.3 MB",
         "category": "文件管理",
-        "summary": "",
+        "summary": "LockIPCC27 手搓锁 IPCC 教程（全运营商通用）",
         "photo": "",
         "date": "2026-12-14T18:06:35+00:00",
         "post": "ae86_ok/6628",
@@ -3752,7 +4173,7 @@
         "version": "9.23.1",
         "size": "381.2 MB",
         "category": "影音播放",
-        "summary": "",
+        "summary": "⏺ 注入 iosdump 的 BBB下载 插件（下载按钮在右上角三点菜单内，或分享菜单内的「BB」按钮）",
         "photo": "",
         "date": "2026-12-14T16:58:58+00:00",
         "post": "ae86_ok/6627",
@@ -3761,18 +4182,96 @@
         ]
       },
       {
-        "file": "YouTube_21.50.4_YTKACE-1.2.2_iOS17.0+_秋名山.ipaYouTube_21.33.6_YTKACE-1.2.2_iOS16.x_秋名山.ipa",
+        "file": "Life Compass Цели и Баланс v3.0 (@appbankRU).ipa",
+        "name": "Life Compass Цели и Баланс",
+        "kind": "attachment",
+        "version": "3.0",
+        "size": "192.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T14:41:41+00:00",
+        "post": "appbankRU/3328",
+        "posts": [
+          "appbankRU/3328"
+        ]
+      },
+      {
+        "file": "Facet_0.2.3.ipa",
+        "name": "Facet",
+        "kind": "attachment",
+        "version": "0.2.3",
+        "size": "1.5 MB",
+        "category": "文件管理",
+        "summary": "⏺ 适用于 iPhone 的系统自定义工具：钱包卡面、状态栏覆盖、全局偏好开关与通话录音提示音静音。由 huamidev 开发。",
+        "photo": "",
+        "date": "2026-12-14T13:24:25+00:00",
+        "post": "ae86_ok/6623",
+        "posts": [
+          "ae86_ok/6623"
+        ]
+      },
+      {
+        "file": "YouTube_21.50.4_YTKACE-1.2.2_iOS17.0+_秋名山.ipa",
         "name": "YouTube",
         "kind": "attachment",
         "version": "21.50.4",
-        "size": "143.2 MB",
+        "size": "154 MB",
         "category": "影音播放",
-        "summary": "",
+        "summary": "📱 YouTube YTKACE开心版",
         "photo": "",
         "date": "2026-12-14T13:23:29+00:00",
         "post": "ae86_ok/6621",
         "posts": [
-          "ae86_ok/6621"
+          "ae86_ok/6621",
+          "trollersteamvn/5357"
+        ]
+      },
+      {
+        "file": "YouTube_21.33.6_YTKACE-1.2.2_iOS16.x_秋名山.ipa",
+        "name": "YouTube",
+        "kind": "attachment",
+        "version": "21.33.6",
+        "size": "143.2 MB",
+        "category": "影音播放",
+        "summary": "📱 YouTube YTKACE开心版",
+        "photo": "",
+        "date": "2026-12-14T13:23:29+00:00",
+        "post": "ae86_ok/6621",
+        "posts": [
+          "ae86_ok/6621",
+          "trollersteamvn/5357"
+        ]
+      },
+      {
+        "file": "Facet_0.2.2.ipa",
+        "name": "Facet",
+        "kind": "attachment",
+        "version": "0.2.2",
+        "size": "1.5 MB",
+        "category": "文件管理",
+        "summary": "⏺ 适用于 iPhone 的系统自定义工具：钱包卡面、状态栏覆盖、全局偏好开关与通话录音提示音静音。由 huamidev 开发。",
+        "photo": "",
+        "date": "2026-12-14T11:06:51+00:00",
+        "post": "ae86_ok/6616",
+        "posts": [
+          "ae86_ok/6616",
+          "trollersteamvn/5353"
+        ]
+      },
+      {
+        "file": "hotd0g-unsigned-bc7e7de.ipa",
+        "name": "hotd0g-unsigned-bc7e7de",
+        "kind": "attachment",
+        "version": "1.1",
+        "size": "60.9 KB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T10:24:15+00:00",
+        "post": "trollersteamvn/5350",
+        "posts": [
+          "trollersteamvn/5350"
         ]
       },
       {
@@ -3781,12 +4280,13 @@
         "kind": "attachment",
         "version": "3.0.7",
         "size": "251 KB",
-        "category": "文件管理",
-        "summary": "",
+        "category": "其他应用",
+        "summary": "😀  AirBeep 原生通话录音禁提示音",
         "photo": "",
-        "date": "2026-12-14T08:53:33+00:00",
-        "post": "ae86_ok/6612",
+        "date": "2026-12-14T09:38:04+00:00",
+        "post": "trollersteamvn/5347",
         "posts": [
+          "trollersteamvn/5347",
           "ae86_ok/6612"
         ]
       },
@@ -3797,7 +4297,7 @@
         "version": "0.2.1",
         "size": "1.5 MB",
         "category": "文件管理",
-        "summary": "",
+        "summary": "⏺ 适用于 iPhone 的系统自定义工具：钱包卡面、状态栏覆盖、全局偏好开关与通话录音提示音静音。由 huamidev 开发。",
         "photo": "",
         "date": "2026-12-14T06:02:02+00:00",
         "post": "ae86_ok/6611",
@@ -3812,12 +4312,72 @@
         "version": "0.0.1",
         "size": "409.1 KB",
         "category": "文件管理",
-        "summary": "",
+        "summary": "⏺一个 hotd0g 链路的探针。它不装 App，只做一件事：证明 siri XPC → 伪造 FileProvider bookmark ",
         "photo": "",
         "date": "2026-12-14T05:59:02+00:00",
         "post": "ae86_ok/6610",
         "posts": [
           "ae86_ok/6610"
+        ]
+      },
+      {
+        "file": "Regitela_1.1.0.ipa",
+        "name": "Regitela",
+        "kind": "attachment",
+        "version": "1.1.0",
+        "size": "3.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T05:09:56+00:00",
+        "post": "trollersteamvn/5345",
+        "posts": [
+          "trollersteamvn/5345"
+        ]
+      },
+      {
+        "file": "Flake.ipa",
+        "name": "Flake",
+        "kind": "attachment",
+        "version": "1.1.0",
+        "size": "2.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T05:09:56+00:00",
+        "post": "trollersteamvn/5345",
+        "posts": [
+          "trollersteamvn/5345"
+        ]
+      },
+      {
+        "file": "Facet_0.2.0.ipa",
+        "name": "Facet",
+        "kind": "attachment",
+        "version": "0.2.0",
+        "size": "1.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T05:09:00+00:00",
+        "post": "trollersteamvn/5344",
+        "posts": [
+          "trollersteamvn/5344"
+        ]
+      },
+      {
+        "file": "Teens v1.0 (@appbankRU).ipa",
+        "name": "Teens",
+        "kind": "attachment",
+        "version": "1.0",
+        "size": "37.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T05:03:57+00:00",
+        "post": "appbankRU/3321",
+        "posts": [
+          "appbankRU/3321"
         ]
       },
       {
@@ -3827,7 +4387,7 @@
         "version": "3.0.2",
         "size": "844.5 KB",
         "category": "签名与安装",
-        "summary": "",
+        "summary": "⏺ 利用 worse_query/hotd0g 实现的 CarPlay 自定义壁纸软件，支持 iOS16.0–27.3RC",
         "photo": "",
         "date": "2026-12-14T04:26:01+00:00",
         "post": "ae86_ok/6609",
@@ -3842,12 +4402,27 @@
         "version": "2.1",
         "size": "522.2 KB",
         "category": "其他应用",
-        "summary": "",
+        "summary": "⏺强制 iPhone Duo 应用使用最新 SDK 以进行自适应并支持 iPhone Duo，否则它通常会回退到 iPad UI。",
         "photo": "",
         "date": "2026-12-14T04:12:01+00:00",
         "post": "ae86_ok/6605",
         "posts": [
           "ae86_ok/6605"
+        ]
+      },
+      {
+        "file": "Minecraft__Play_with_Friends_1.26.70_1796750315.ipa",
+        "name": "Minecraft__Play_with_Friends",
+        "kind": "attachment",
+        "version": "1.26.70",
+        "size": "670.6 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T02:41:28+00:00",
+        "post": "AMARYT/7937",
+        "posts": [
+          "AMARYT/7937"
         ]
       },
       {
@@ -3857,27 +4432,164 @@
         "version": "2.0",
         "size": "519.9 KB",
         "category": "其他应用",
-        "summary": "",
+        "summary": "⏺强制 iPhone Duo 应用使用最新 SDK 以进行自适应并支持 iPhone Duo，否则它通常会回退到 iPad UI。",
         "photo": "",
         "date": "2026-12-13T16:48:18+00:00",
         "post": "ae86_ok/6600",
         "posts": [
-          "ae86_ok/6600"
+          "ae86_ok/6600",
+          "trollersteamvn/5343"
         ]
       },
       {
-        "file": "WQFiles_0.9.63_秋名山.ipa",
+        "file": "WQFiles_0.9.71_秋名山.ipa",
         "name": "WQFiles",
-        "kind": "caption",
-        "version": "0.9.63",
+        "kind": "attachment",
+        "version": "0.9.71",
         "size": "3.7 MB",
         "category": "文件管理",
-        "summary": "",
+        "summary": "📱 _kolbicz 大佬基于 worse_query/hotd0g 技术开发的 iOS 无越狱文件管理与系统数据维护工具，访问沙盒目录及共",
         "photo": "",
         "date": "2026-12-13T16:47:48+00:00",
         "post": "ae86_ok/6598",
         "posts": [
           "ae86_ok/6598"
+        ]
+      },
+      {
+        "file": "保版本抹除_1.0@巨魔商店.ipa",
+        "name": "保版本抹除",
+        "kind": "attachment",
+        "version": "1.0",
+        "size": "1.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T15:59:49+00:00",
+        "post": "trollersteamvn/5342",
+        "posts": [
+          "trollersteamvn/5342"
+        ]
+      },
+      {
+        "file": "FilzaEscaped_5.0-d.ipa",
+        "name": "FilzaEscaped",
+        "kind": "attachment",
+        "version": "5.0",
+        "size": "122.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T15:41:38+00:00",
+        "post": "trollersteamvn/5337",
+        "posts": [
+          "trollersteamvn/5337"
+        ]
+      },
+      {
+        "file": "FilzaEscaped_5.0.ipa",
+        "name": "FilzaEscaped",
+        "kind": "attachment",
+        "version": "5.0",
+        "size": "22.6 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T15:41:38+00:00",
+        "post": "trollersteamvn/5337",
+        "posts": [
+          "trollersteamvn/5337",
+          "trollersteamvn/5331"
+        ]
+      },
+      {
+        "file": "FilzaEscaped27_4.0-d.ipa",
+        "name": "FilzaEscaped27",
+        "kind": "attachment",
+        "version": "4.0",
+        "size": "116.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T15:41:38+00:00",
+        "post": "trollersteamvn/5337",
+        "posts": [
+          "trollersteamvn/5337"
+        ]
+      },
+      {
+        "file": "FilzaEscaped27_4.0.ipa",
+        "name": "FilzaEscaped27",
+        "kind": "attachment",
+        "version": "4.0",
+        "size": "17.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T15:41:38+00:00",
+        "post": "trollersteamvn/5337",
+        "posts": [
+          "trollersteamvn/5337"
+        ]
+      },
+      {
+        "file": "LCSign-1.5-4.ipa",
+        "name": "LCSign",
+        "kind": "attachment",
+        "version": "1.5",
+        "size": "20.6 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T15:25:22+00:00",
+        "post": "trollersteamvn/5336",
+        "posts": [
+          "trollersteamvn/5336"
+        ]
+      },
+      {
+        "file": "Facet_0.1.10_VH.ipa",
+        "name": "Facet",
+        "kind": "attachment",
+        "version": "0.1.10",
+        "size": "1.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T14:28:54+00:00",
+        "post": "trollersteamvn/5335",
+        "posts": [
+          "trollersteamvn/5335"
+        ]
+      },
+      {
+        "file": "Facet_0.1.10_unsigned.ipa",
+        "name": "Facet",
+        "kind": "attachment",
+        "version": "0.1.10",
+        "size": "988.8 KB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T14:13:44+00:00",
+        "post": "trollersteamvn/5334",
+        "posts": [
+          "trollersteamvn/5334"
+        ]
+      },
+      {
+        "file": "dsh-go-1.8.2-iOS宝藏.ipa",
+        "name": "dsh-go",
+        "kind": "attachment",
+        "version": "1.8.2",
+        "size": "132.9 MB",
+        "category": "其他应用",
+        "summary": "🐋 DSH Go：把 DeepSeek Harness 装进口袋",
+        "photo": "",
+        "date": "2026-12-13T11:00:16+00:00",
+        "post": "iosrxwy/15220",
+        "posts": [
+          "iosrxwy/15220"
         ]
       },
       {
@@ -3896,18 +4608,153 @@
         ]
       },
       {
+        "file": "FilzaEscaped27_4.0 2.ipa",
+        "name": "FilzaEscaped27",
+        "kind": "attachment",
+        "version": "4.0",
+        "size": "17.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T10:39:35+00:00",
+        "post": "trollersteamvn/5331",
+        "posts": [
+          "trollersteamvn/5331"
+        ]
+      },
+      {
+        "file": "WQFiles_0.9.63_秋名山.ipa",
+        "name": "WQFiles",
+        "kind": "attachment",
+        "version": "0.9.63",
+        "size": "3.6 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T09:52:48+00:00",
+        "post": "trollersteamvn/5330",
+        "posts": [
+          "trollersteamvn/5330"
+        ]
+      },
+      {
+        "file": "CarCanvas-v3.0.1-unsigned.ipa",
+        "name": "CarCanvas",
+        "kind": "attachment",
+        "version": "3.0.1",
+        "size": "833.1 KB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T09:34:30+00:00",
+        "post": "trollersteamvn/5329",
+        "posts": [
+          "trollersteamvn/5329"
+        ]
+      },
+      {
+        "file": "Dazz Cam - Vintage Camera v2.18.2 Dazz Pro blatant Patched.ipa",
+        "name": "Dazz Cam - Vintage Camera",
+        "kind": "attachment",
+        "version": "2.18.2",
+        "size": "117.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T09:29:55+00:00",
+        "post": "trollersteamvn/5328",
+        "posts": [
+          "trollersteamvn/5328"
+        ]
+      },
+      {
+        "file": "HDmanager-0.7.1_VH.ipa",
+        "name": "HDmanager",
+        "kind": "attachment",
+        "version": "0.7.1",
+        "size": "2.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T08:55:30+00:00",
+        "post": "trollersteamvn/5326",
+        "posts": [
+          "trollersteamvn/5326"
+        ]
+      },
+      {
+        "file": "LCSign-1.5-3.ipa",
+        "name": "LCSign",
+        "kind": "attachment",
+        "version": "1.5",
+        "size": "20.6 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T07:46:04+00:00",
+        "post": "trollersteamvn/5325",
+        "posts": [
+          "trollersteamvn/5325"
+        ]
+      },
+      {
+        "file": "SledRush_v1.0.0-ipaomtk.com.ipa",
+        "name": "SledRush",
+        "kind": "attachment",
+        "version": "1.0.0",
+        "size": "63.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-12T20:32:34+00:00",
+        "post": "ipaomtk/12793",
+        "posts": [
+          "ipaomtk/12793"
+        ]
+      },
+      {
+        "file": "Facet_0.1.0.ipa",
+        "name": "Facet",
+        "kind": "attachment",
+        "version": "0.1.0",
+        "size": "591.2 KB",
+        "category": "其他应用",
+        "summary": "• 钱包卡面：扫描钱包卡片，二级详情页支持一键还原与历史备份；交互式拖动/双指缩放裁剪（1536×969），自动备份并失效缓存",
+        "photo": "",
+        "date": "2026-12-12T15:31:14+00:00",
+        "post": "iokhk/12526",
+        "posts": [
+          "iokhk/12526"
+        ]
+      },
+      {
         "file": "Facet_0.1.9_unsigned.ipa",
         "name": "Facet",
         "kind": "attachment",
         "version": "0.1.9",
         "size": "971.9 KB",
         "category": "其他应用",
-        "summary": "",
+        "summary": "💳 𝗙𝗮𝗰𝗲𝘁：自定义钱包卡面与状态栏",
         "photo": "",
         "date": "2026-12-12T13:33:39+00:00",
         "post": "iosrxwy/15208",
         "posts": [
           "iosrxwy/15208"
+        ]
+      },
+      {
+        "file": "WCLab_2.0.3.ipa",
+        "name": "WCLab",
+        "kind": "attachment",
+        "version": "2.0.3",
+        "size": "1.1 MB",
+        "category": "社交通讯",
+        "summary": "🌐 WCLab 2.0.3 微信实验室自签可用",
+        "photo": "",
+        "date": "2026-12-12T13:24:14+00:00",
+        "post": "iosrxwy/15206",
+        "posts": [
+          "iosrxwy/15206"
         ]
       },
       {
@@ -3917,7 +4764,7 @@
         "version": "3.0.4",
         "size": "253.8 KB",
         "category": "文件管理",
-        "summary": "",
+        "summary": "🔕 𝗔𝗶𝗿𝗕𝗲𝗲𝗽 𝟯.𝟬.4：静音通话录音提示音",
         "photo": "",
         "date": "2026-12-12T13:15:41+00:00",
         "post": "iosrxwy/15204",
@@ -3926,18 +4773,228 @@
         ]
       },
       {
-        "file": "X_12.51-NeoFreeBird_7.4.1_巨魔.tipaX_12.51-NeoFreeBird_7.4.1_自签.ipa",
+        "file": "GTA V.ipa",
+        "name": "GTA V",
+        "kind": "attachment",
+        "version": "",
+        "size": "618.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-12T11:17:06+00:00",
+        "post": "ipafire/4485",
+        "posts": [
+          "ipafire/4485"
+        ]
+      },
+      {
+        "file": "Medieval II Total War - [1.2.3].ipa",
+        "name": "Medieval II Total War",
+        "kind": "attachment",
+        "version": "1.2.3",
+        "size": "1.2 GB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-12T10:19:26+00:00",
+        "post": "AMARYT/7916",
+        "posts": [
+          "AMARYT/7916"
+        ]
+      },
+      {
+        "file": "Resident Evil Village - [1.1.2].ipa",
+        "name": "Resident Evil Village",
+        "kind": "attachment",
+        "version": "1.1.2",
+        "size": "1.1 GB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-12T10:19:26+00:00",
+        "post": "AMARYT/7916",
+        "posts": [
+          "AMARYT/7916"
+        ]
+      },
+      {
+        "file": "Sifu_1.0.254260_iPad兼容版本.ipa",
+        "name": "Sifu",
+        "kind": "attachment",
+        "version": "1.0.254260",
+        "size": "1.1 GB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-11T18:17:09+00:00",
+        "post": "AMARYT/7915",
+        "posts": [
+          "AMARYT/7915"
+        ]
+      },
+      {
+        "file": "Gather Desc v1.26.1 (@appbankRU).ipa",
+        "name": "Gather Desc",
+        "kind": "attachment",
+        "version": "1.26.1",
+        "size": "56.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-11T14:28:47+00:00",
+        "post": "appbankRU/3316",
+        "posts": [
+          "appbankRU/3316"
+        ]
+      },
+      {
+        "file": "Forza Horizon 2.ipa",
+        "name": "Forza Horizon 2",
+        "kind": "attachment",
+        "version": "",
+        "size": "55.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-10T18:35:31+00:00",
+        "post": "ipafire/4482",
+        "posts": [
+          "ipafire/4482"
+        ]
+      },
+      {
+        "file": "WQManager-0.7.1.ipa",
+        "name": "WQManager",
+        "kind": "attachment",
+        "version": "0.7.1",
+        "size": "1.6 MB",
+        "category": "文件管理",
+        "summary": "📂 WQManager 支持至 iOS27.3beta1",
+        "photo": "",
+        "date": "2026-12-10T16:04:20+00:00",
+        "post": "iosrxwy/15188",
+        "posts": [
+          "iosrxwy/15188"
+        ]
+      },
+      {
+        "file": "Surge6_TF_4051.ipa",
+        "name": "Surge6_TF_4051",
+        "kind": "attachment",
+        "version": "",
+        "size": "43.6 MB",
+        "category": "其他应用",
+        "summary": "🐔 Surge6 最新测试版 4051",
+        "photo": "",
+        "date": "2026-12-10T15:57:19+00:00",
+        "post": "iosrxwy/15186",
+        "posts": [
+          "iosrxwy/15186"
+        ]
+      },
+      {
+        "file": "X_12.51-NeoFreeBird_7.4.1_自签.ipa",
         "name": "X",
         "kind": "attachment",
         "version": "12.51",
         "size": "256 MB",
         "category": "其他应用",
-        "summary": "",
+        "summary": "🆕 插件更新 + 软件更新",
         "photo": "",
         "date": "2026-12-10T15:56:40+00:00",
         "post": "iosrxwy/15184",
         "posts": [
           "iosrxwy/15184"
+        ]
+      },
+      {
+        "file": "Арена_Шпионский_детектив_v1_2_0_@appbankRU.ipa",
+        "name": "Арена_Шпионский_детектив_v1_2_0_@appbankRU",
+        "kind": "attachment",
+        "version": "",
+        "size": "199.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-10T09:55:09+00:00",
+        "post": "appbankRU/3305",
+        "posts": [
+          "appbankRU/3305"
+        ]
+      },
+      {
+        "file": "Strata Archeology v1.4.1 (@appbankRU).ipa",
+        "name": "Strata Archeology",
+        "kind": "attachment",
+        "version": "1.4.1",
+        "size": "235.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-10T06:38:47+00:00",
+        "post": "appbankRU/3301",
+        "posts": [
+          "appbankRU/3301"
+        ]
+      },
+      {
+        "file": "Mafiall-Arabic @AMARYT.ipa",
+        "name": "Mafiall-Arabic @AMARYT",
+        "kind": "attachment",
+        "version": "",
+        "size": "50 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-09T00:37:16+00:00",
+        "post": "AMARYT/7914",
+        "posts": [
+          "AMARYT/7914"
+        ]
+      },
+      {
+        "file": "Generals ZH (1.04).ipa",
+        "name": "Generals ZH",
+        "kind": "attachment",
+        "version": "1.04",
+        "size": "1.4 GB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-08T15:37:56+00:00",
+        "post": "ipafire/4479",
+        "posts": [
+          "ipafire/4479"
+        ]
+      },
+      {
+        "file": "Team Assist v1.2.0 (@appbankRU).ipa",
+        "name": "Team Assist",
+        "kind": "attachment",
+        "version": "1.2.0",
+        "size": "184.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-08T15:11:50+00:00",
+        "post": "appbankRU/3288",
+        "posts": [
+          "appbankRU/3288"
+        ]
+      },
+      {
+        "file": "HollowKnightSilksong.ipa",
+        "name": "HollowKnightSilksong",
+        "kind": "attachment",
+        "version": "",
+        "size": "2 GB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-07T17:48:26+00:00",
+        "post": "ipafire/4477",
+        "posts": [
+          "ipafire/4477"
         ]
       },
       {
@@ -3956,18 +5013,93 @@
         ]
       },
       {
+        "file": "WCLab_1.0.4.ipa",
+        "name": "WCLab",
+        "kind": "attachment",
+        "version": "1.0.4",
+        "size": "970.1 KB",
+        "category": "照片管理",
+        "summary": "🛰️ WCLab 1.0.4 支持iOS27.3以下版本",
+        "photo": "",
+        "date": "2026-12-07T16:13:52+00:00",
+        "post": "iosrxwy/15161",
+        "posts": [
+          "iosrxwy/15161"
+        ]
+      },
+      {
         "file": "WCLab_1.0.2.ipa",
         "name": "WCLab",
         "kind": "attachment",
         "version": "1.0.2",
         "size": "561.5 KB",
         "category": "社交通讯",
-        "summary": "",
+        "summary": "🌐 WCLab 1.0.2 一站开关微信灰度实验",
         "photo": "",
         "date": "2026-12-06T12:49:08+00:00",
         "post": "iosrxwy/15145",
         "posts": [
           "iosrxwy/15145"
+        ]
+      },
+      {
+        "file": "NinebotDash-1.6.5-build28-iOS宝藏.ipa",
+        "name": "NinebotDash",
+        "kind": "attachment",
+        "version": "1.6.5",
+        "size": "5.7 MB",
+        "category": "其他应用",
+        "summary": "🛵 𝗡𝗶𝗻𝗲𝗯𝗼𝘁𝗗𝗮𝘀𝗵：九号全彩仪表投屏工具",
+        "photo": "",
+        "date": "2026-12-04T13:12:29+00:00",
+        "post": "iosrxwy/15128",
+        "posts": [
+          "iosrxwy/15128"
+        ]
+      },
+      {
+        "file": "Вслед v1.1 (@appbankRU).ipa",
+        "name": "Вслед",
+        "kind": "attachment",
+        "version": "1.1",
+        "size": "78.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-04T07:32:32+00:00",
+        "post": "appbankRU/3272",
+        "posts": [
+          "appbankRU/3272"
+        ]
+      },
+      {
+        "file": "ВКонтакте [1.0.4].ipa",
+        "name": "ВКонтакте",
+        "kind": "attachment",
+        "version": "1.0.4",
+        "size": "409.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-03T17:15:10+00:00",
+        "post": "ipaworldd/6033",
+        "posts": [
+          "ipaworldd/6033"
+        ]
+      },
+      {
+        "file": "Корпоративный_кабинет_Бизнеса_v1_4_7_@appbankRU.ipa",
+        "name": "Корпоративный_кабинет_Бизнеса_v1_4_7_@appbankRU",
+        "kind": "attachment",
+        "version": "",
+        "size": "36.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-03T13:22:32+00:00",
+        "post": "appbankRU/3262",
+        "posts": [
+          "appbankRU/3262"
         ]
       },
       {
@@ -3986,18 +5118,138 @@
         ]
       },
       {
+        "file": "Горизонт познания v4.6.0 (@appbankRU).ipa",
+        "name": "Горизонт познания",
+        "kind": "attachment",
+        "version": "4.6.0",
+        "size": "118.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-02T11:36:35+00:00",
+        "post": "appbankRU/3239",
+        "posts": [
+          "appbankRU/3239"
+        ]
+      },
+      {
+        "file": "Вкусняшка_гуляем_вместе_v1_0_4_@appbankRU.ipa",
+        "name": "Вкусняшка_гуляем_вместе_v1_0_4_@appbankRU",
+        "kind": "attachment",
+        "version": "",
+        "size": "386.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-01T14:28:04+00:00",
+        "post": "appbankRU/3233",
+        "posts": [
+          "appbankRU/3233"
+        ]
+      },
+      {
+        "file": "Учимся словам v1.07 (@appbankRU).ipa",
+        "name": "Учимся словам",
+        "kind": "attachment",
+        "version": "1.07",
+        "size": "274.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-01T07:46:02+00:00",
+        "post": "appbankRU/3228",
+        "posts": [
+          "appbankRU/3228"
+        ]
+      },
+      {
+        "file": "Мой NTS v2.2.0 (@appbankRU).ipa",
+        "name": "Мой NTS",
+        "kind": "attachment",
+        "version": "2.2.0",
+        "size": "72.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-01T07:38:56+00:00",
+        "post": "appbankRU/3226",
+        "posts": [
+          "appbankRU/3226"
+        ]
+      },
+      {
+        "file": "Мой NTS v2.1.0 (@appbankRU).ipa",
+        "name": "Мой NTS",
+        "kind": "attachment",
+        "version": "2.1.0",
+        "size": "59.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-30T16:39:00+00:00",
+        "post": "appbankRU/3220",
+        "posts": [
+          "appbankRU/3220"
+        ]
+      },
+      {
         "file": "LCSign-1.4-9.ipa",
         "name": "LCSign",
         "kind": "attachment",
         "version": "1.4",
         "size": "21.9 MB",
         "category": "签名与安装",
-        "summary": "",
+        "summary": "🌸 LCSign - 优雅简约签名应用 v1.4-9",
         "photo": "",
         "date": "2026-11-30T15:46:14+00:00",
         "post": "iosrxwy/15097",
         "posts": [
           "iosrxwy/15097"
+        ]
+      },
+      {
+        "file": "MyFlow Endless Music v1.2 (@appbankRU).ipa",
+        "name": "MyFlow Endless Music",
+        "kind": "attachment",
+        "version": "1.2",
+        "size": "15.3 MB",
+        "category": "音乐播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-30T14:18:44+00:00",
+        "post": "appbankRU/3215",
+        "posts": [
+          "appbankRU/3215"
+        ]
+      },
+      {
+        "file": "小果影视-2.0.4+116-iOS宝藏.ipa",
+        "name": "小果影视",
+        "kind": "attachment",
+        "version": "2.0.4",
+        "size": "32.7 MB",
+        "category": "影音播放",
+        "summary": "🎬 小果影视：多端适配的多源聚合影视 APP",
+        "photo": "",
+        "date": "2026-11-29T16:11:37+00:00",
+        "post": "iosrxwy/15091",
+        "posts": [
+          "iosrxwy/15091"
+        ]
+      },
+      {
+        "file": "RustTikTok - [v47.9.0].ipa",
+        "name": "RustTikTok",
+        "kind": "attachment",
+        "version": "47.9.0",
+        "size": "525 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-29T08:25:54+00:00",
+        "post": "ipaworldd/6031",
+        "posts": [
+          "ipaworldd/6031"
         ]
       },
       {
@@ -4007,7 +5259,7 @@
         "version": "1.0.47",
         "size": "27.5 MB",
         "category": "影音播放",
-        "summary": "",
+        "summary": "📺 轻哩 LiLite：原生 B 站第三方客户端",
         "photo": "",
         "date": "2026-11-28T15:32:23+00:00",
         "post": "iosrxwy/15086",
@@ -4022,7 +5274,7 @@
         "version": "1.0.6",
         "size": "4.2 MB",
         "category": "音乐播放",
-        "summary": "",
+        "summary": "-新增路线模拟模式：",
         "photo": "",
         "date": "2026-11-28T15:21:47+00:00",
         "post": "iosrxwy/15083",
@@ -4031,13 +5283,28 @@
         ]
       },
       {
-        "file": "wloc.1.3(27系统).ipawloc.1.2.2(18-26系统).ipa",
-        "name": "wloc.1.3(27系统).ipawloc.1.2.2(18-26系统)",
+        "file": "wloc.1.3(27系统).ipa",
+        "name": "wloc.1.3(27系统)",
         "kind": "attachment",
         "version": "",
         "size": "2.1 MB",
         "category": "其他应用",
-        "summary": "",
+        "summary": "定位注入走 iAP2 虚拟配件(私钥已内置)",
+        "photo": "",
+        "date": "2026-11-28T15:18:05+00:00",
+        "post": "iosrxwy/15081",
+        "posts": [
+          "iosrxwy/15081"
+        ]
+      },
+      {
+        "file": "wloc.1.2.2(18-26系统).ipa",
+        "name": "wloc.1.2.2(18-26系统)",
+        "kind": "attachment",
+        "version": "",
+        "size": "2.1 MB",
+        "category": "其他应用",
+        "summary": "定位注入走 iAP2 虚拟配件(私钥已内置)",
         "photo": "",
         "date": "2026-11-28T15:18:05+00:00",
         "post": "iosrxwy/15081",
@@ -4052,7 +5319,7 @@
         "version": "2.4",
         "size": "4.2 MB",
         "category": "照片管理",
-        "summary": "",
+        "summary": "🗺️ 账号星图：身份绑定记录工具",
         "photo": "",
         "date": "2026-11-26T15:47:54+00:00",
         "post": "iosrxwy/15061",
@@ -4067,12 +5334,2601 @@
         "version": "",
         "size": "4.2 MB",
         "category": "音乐播放",
-        "summary": "",
+        "summary": "🛰️ Reloc -虚拟定位：外设级iOS定位模拟工具",
         "photo": "",
         "date": "2026-11-26T15:43:34+00:00",
         "post": "iosrxwy/15060",
         "posts": [
           "iosrxwy/15060"
+        ]
+      },
+      {
+        "file": "iPadn (2.2.1).ipa",
+        "name": "iPadn",
+        "kind": "attachment",
+        "version": "2.2.1",
+        "size": "48.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-19T12:38:09+00:00",
+        "post": "ipafire/4470",
+        "posts": [
+          "ipafire/4470"
+        ]
+      },
+      {
+        "file": "mimose.ipa",
+        "name": "mimose",
+        "kind": "attachment",
+        "version": "",
+        "size": "14.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-14T21:12:08+00:00",
+        "post": "iapps/1873",
+        "posts": [
+          "iapps/1873"
+        ]
+      },
+      {
+        "file": "‎WhatsApp HUB (26.44.74).ipa",
+        "name": "‎WhatsApp HUB",
+        "kind": "attachment",
+        "version": "26.44.74",
+        "size": "226.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-13T17:50:12+00:00",
+        "post": "ipafire/4468",
+        "posts": [
+          "ipafire/4468"
+        ]
+      },
+      {
+        "file": "GestaltX_1.0.0.ipa",
+        "name": "GestaltX",
+        "kind": "attachment",
+        "version": "1.0.0",
+        "size": "2.3 MB",
+        "category": "其他应用",
+        "summary": "🍎  国行 iPhone 解锁 Apple AI 新工具",
+        "photo": "",
+        "date": "2026-11-09T00:36:31+00:00",
+        "post": "tossichannel/5175",
+        "posts": [
+          "tossichannel/5175"
+        ]
+      },
+      {
+        "file": "MAX [1.3.0]@ipaworldd.ipa",
+        "name": "MAX",
+        "kind": "attachment",
+        "version": "1.3.0",
+        "size": "38.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-08T12:35:01+00:00",
+        "post": "ipaworldd/6027",
+        "posts": [
+          "ipaworldd/6027"
+        ]
+      },
+      {
+        "file": "XeniOS (2.3.1).ipa",
+        "name": "XeniOS",
+        "kind": "attachment",
+        "version": "2.3.1",
+        "size": "46.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-08T04:32:08+00:00",
+        "post": "ipafire/4466",
+        "posts": [
+          "ipafire/4466"
+        ]
+      },
+      {
+        "file": "tv.twitch-31.7-TwitchAdBlock-0.1.17.ipa",
+        "name": "tv.twitch",
+        "kind": "attachment",
+        "version": "31.7",
+        "size": "188.7 MB",
+        "category": "影音播放",
+        "summary": "它开箱即用，内置代理，或者您可以添加自己的代理（包括按顺序尝试的备份列表）。",
+        "photo": "",
+        "date": "2026-11-06T13:06:50+00:00",
+        "post": "iparxwy/3158",
+        "posts": [
+          "iparxwy/3158"
+        ]
+      },
+      {
+        "file": "Instagram (454.1.0).ipa",
+        "name": "Instagram",
+        "kind": "attachment",
+        "version": "454.1.0",
+        "size": "349.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-06T09:44:46+00:00",
+        "post": "ipafire/4465",
+        "posts": [
+          "ipafire/4465"
+        ]
+      },
+      {
+        "file": "YouTube Plus (21.32.4).ipa",
+        "name": "YouTube Plus",
+        "kind": "attachment",
+        "version": "21.32.4",
+        "size": "132.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-06T08:41:12+00:00",
+        "post": "ipafire/4464",
+        "posts": [
+          "ipafire/4464"
+        ]
+      },
+      {
+        "file": "AirBeep (2.5.2).ipa",
+        "name": "AirBeep",
+        "kind": "attachment",
+        "version": "2.5.2",
+        "size": "5.6 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-05T04:14:03+00:00",
+        "post": "ipafire/4463",
+        "posts": [
+          "ipafire/4463"
+        ]
+      },
+      {
+        "file": "MiniWatts (1.6).ipa",
+        "name": "MiniWatts",
+        "kind": "attachment",
+        "version": "1.6",
+        "size": "3.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-05T04:09:33+00:00",
+        "post": "ipafire/4462",
+        "posts": [
+          "ipafire/4462"
+        ]
+      },
+      {
+        "file": "Whitegram (13.1.1).ipa",
+        "name": "Whitegram",
+        "kind": "attachment",
+        "version": "13.1.1",
+        "size": "143.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-05T03:49:45+00:00",
+        "post": "ipafire/4460",
+        "posts": [
+          "ipafire/4460"
+        ]
+      },
+      {
+        "file": "Mornye (5.3.0).ipa",
+        "name": "Mornye",
+        "kind": "attachment",
+        "version": "5.3.0",
+        "size": "35.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-03T20:50:53+00:00",
+        "post": "ipafire/4458",
+        "posts": [
+          "ipafire/4458"
+        ]
+      },
+      {
+        "file": "Spotify Vitrine (9.1.90).ipa",
+        "name": "Spotify Vitrine",
+        "kind": "attachment",
+        "version": "9.1.90",
+        "size": "132.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-03T20:34:27+00:00",
+        "post": "ipafire/4457",
+        "posts": [
+          "ipafire/4457"
+        ]
+      },
+      {
+        "file": "ЮMoney [1.5.9].ipa",
+        "name": "ЮMoney",
+        "kind": "attachment",
+        "version": "1.5.9",
+        "size": "68.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-03T07:25:35+00:00",
+        "post": "ipaworldd/6025",
+        "posts": [
+          "ipaworldd/6025"
+        ]
+      },
+      {
+        "file": "INCY - [2.6.6].ipa",
+        "name": "INCY",
+        "kind": "attachment",
+        "version": "2.6.6",
+        "size": "82.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-03T07:25:28+00:00",
+        "post": "ipaworldd/6024",
+        "posts": [
+          "ipaworldd/6024"
+        ]
+      },
+      {
+        "file": "PureStatus - [2026.02].ipa",
+        "name": "PureStatus",
+        "kind": "attachment",
+        "version": "2026.02",
+        "size": "59.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-03T07:25:22+00:00",
+        "post": "ipaworldd/6023",
+        "posts": [
+          "ipaworldd/6023"
+        ]
+      },
+      {
+        "file": "Дзен [26.6.3].ipa",
+        "name": "Дзен",
+        "kind": "attachment",
+        "version": "26.6.3",
+        "size": "120.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-03T07:25:19+00:00",
+        "post": "ipaworldd/6022",
+        "posts": [
+          "ipaworldd/6022"
+        ]
+      },
+      {
+        "file": "VK Знакомства [1.33].ipa",
+        "name": "VK Знакомства",
+        "kind": "attachment",
+        "version": "1.33",
+        "size": "137.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-03T07:25:13+00:00",
+        "post": "ipaworldd/6021",
+        "posts": [
+          "ipaworldd/6021"
+        ]
+      },
+      {
+        "file": "Яндекс Книги [2.78.0].ipa",
+        "name": "Яндекс Книги",
+        "kind": "attachment",
+        "version": "2.78.0",
+        "size": "92.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-03T07:25:02+00:00",
+        "post": "ipaworldd/6020",
+        "posts": [
+          "ipaworldd/6020"
+        ]
+      },
+      {
+        "file": "Husk 3.3.ipa",
+        "name": "Husk",
+        "kind": "attachment",
+        "version": "3.3",
+        "size": "135.6 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-02T12:22:46+00:00",
+        "post": "ipafire/4456",
+        "posts": [
+          "ipafire/4456"
+        ]
+      },
+      {
+        "file": "RepoManager-1.4.4-com.abyss.repomgr.ipa",
+        "name": "RepoManager",
+        "kind": "attachment",
+        "version": "1.4.4",
+        "size": "763.7 KB",
+        "category": "其他应用",
+        "summary": "Repo Manager 一款iOS 越狱软件源管理工具，专为使用 GitHub搭建 APT 软件源的用户设计。",
+        "photo": "",
+        "date": "2026-11-02T03:46:15+00:00",
+        "post": "iparxwy/3149",
+        "posts": [
+          "iparxwy/3149"
+        ]
+      },
+      {
+        "file": "Dylix-1.0.4.ipa",
+        "name": "Dylix",
+        "kind": "attachment",
+        "version": "1.0.4",
+        "size": "121.3 MB",
+        "category": "其他应用",
+        "summary": "⚠️：TweakForge更名为 Dylix",
+        "photo": "",
+        "date": "2026-10-31T06:04:58+00:00",
+        "post": "iparxwy/3148",
+        "posts": [
+          "iparxwy/3148",
+          "iparxwy/3143"
+        ]
+      },
+      {
+        "file": "douban-7.134.0.v1.2.0.ipa",
+        "name": "douban-7.134.0.v1.2.0",
+        "kind": "attachment",
+        "version": "7.134.0",
+        "size": "98.5 MB",
+        "category": "其他应用",
+        "summary": "适配豆瓣 7.134.0 版本",
+        "photo": "",
+        "date": "2026-10-24T15:23:19+00:00",
+        "post": "iparxwy/3131",
+        "posts": [
+          "iparxwy/3131"
+        ]
+      },
+      {
+        "file": "Spotify_Vitrine_9.1.90[tg@iapps_ipa].ipa",
+        "name": "Spotify_Vitrine",
+        "kind": "attachment",
+        "version": "9.1.90",
+        "size": "132.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-10-22T23:18:31+00:00",
+        "post": "iapps/1853",
+        "posts": [
+          "iapps/1853"
+        ]
+      },
+      {
+        "file": "Автотека 2.5.3.ipa",
+        "name": "Автотека",
+        "kind": "attachment",
+        "version": "2.5.3",
+        "size": "172.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-10-22T13:45:01+00:00",
+        "post": "ipaworldd/6018",
+        "posts": [
+          "ipaworldd/6018"
+        ]
+      },
+      {
+        "file": "Амина [v2.3.2].ipa",
+        "name": "Амина",
+        "kind": "attachment",
+        "version": "2.3.2",
+        "size": "51.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-10-22T13:40:29+00:00",
+        "post": "ipaworldd/6017",
+        "posts": [
+          "ipaworldd/6017"
+        ]
+      },
+      {
+        "file": "Okko [v14.4.0].ipa",
+        "name": "Okko",
+        "kind": "attachment",
+        "version": "14.4.0",
+        "size": "261.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-10-22T13:40:23+00:00",
+        "post": "ipaworldd/6016",
+        "posts": [
+          "ipaworldd/6016"
+        ]
+      },
+      {
+        "file": "Лукойл [v4.10.3].ipa",
+        "name": "Лукойл",
+        "kind": "attachment",
+        "version": "4.10.3",
+        "size": "62.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-10-22T13:40:11+00:00",
+        "post": "ipaworldd/6014",
+        "posts": [
+          "ipaworldd/6014"
+        ]
+      },
+      {
+        "file": "Cloud Mail [v9.92.0].ipa",
+        "name": "Cloud Mail",
+        "kind": "attachment",
+        "version": "9.92.0",
+        "size": "315.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-10-22T13:40:01+00:00",
+        "post": "ipaworldd/6013",
+        "posts": [
+          "ipaworldd/6013"
+        ]
+      },
+      {
+        "file": "Haraba [6.1.13].ipa",
+        "name": "Haraba",
+        "kind": "attachment",
+        "version": "6.1.13",
+        "size": "85.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-10-18T17:50:39+00:00",
+        "post": "ipaworldd/6012",
+        "posts": [
+          "ipaworldd/6012"
+        ]
+      },
+      {
+        "file": "GTA V PORT (1.3.1).ipa",
+        "name": "GTA V PORT",
+        "kind": "attachment",
+        "version": "1.3.1",
+        "size": "88.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-10-14T20:34:23+00:00",
+        "post": "ipafire/4439",
+        "posts": [
+          "ipafire/4439"
+        ]
+      },
+      {
+        "file": "PicsArt AI Photo Editor - [v30.8.2].ipa",
+        "name": "PicsArt AI Photo Editor",
+        "kind": "attachment",
+        "version": "30.8.2",
+        "size": "113.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-10-08T13:40:01+00:00",
+        "post": "ipaworldd/6010",
+        "posts": [
+          "ipaworldd/6010"
+        ]
+      },
+      {
+        "file": "TikTok GTok(2.0) - [v46.9.0].ipa",
+        "name": "TikTok GTok",
+        "kind": "attachment",
+        "version": "2.0",
+        "size": "432.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-09-24T08:40:01+00:00",
+        "post": "ipaworldd/6009",
+        "posts": [
+          "ipaworldd/6009"
+        ]
+      },
+      {
+        "file": "OrwellVK [8.144.1].ipa",
+        "name": "OrwellVK",
+        "kind": "attachment",
+        "version": "8.144.1",
+        "size": "199.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-09-16T17:05:01+00:00",
+        "post": "ipaworldd/6007",
+        "posts": [
+          "ipaworldd/6007"
+        ]
+      },
+      {
+        "file": "АЗС Газпромнефть.ipa",
+        "name": "АЗС Газпромнефть",
+        "kind": "attachment",
+        "version": "",
+        "size": "80.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-09-16T17:05:01+00:00",
+        "post": "ipaworldd/6008",
+        "posts": [
+          "ipaworldd/6008"
+        ]
+      },
+      {
+        "file": "VK [8.183].ipa",
+        "name": "VK",
+        "kind": "attachment",
+        "version": "8.183",
+        "size": "231.6 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-09-14T17:49:25+00:00",
+        "post": "ipaworldd/6006",
+        "posts": [
+          "ipaworldd/6006",
+          "ipaworldd/5988"
+        ]
+      },
+      {
+        "file": "Duolingo Language Lessons - [v7.139.0].ipa",
+        "name": "Duolingo Language Lessons",
+        "kind": "attachment",
+        "version": "7.139.0",
+        "size": "203 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-09-11T10:35:01+00:00",
+        "post": "ipaworldd/6002",
+        "posts": [
+          "ipaworldd/6002"
+        ]
+      },
+      {
+        "file": "InShot Video Editor - [v1.99.1].ipa",
+        "name": "InShot Video Editor",
+        "kind": "attachment",
+        "version": "1.99.1",
+        "size": "159.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-09-11T10:35:01+00:00",
+        "post": "ipaworldd/6003",
+        "posts": [
+          "ipaworldd/6003"
+        ]
+      },
+      {
+        "file": "PicsArt AI Photo Editor - [v30.7.2].ipa",
+        "name": "PicsArt AI Photo Editor",
+        "kind": "attachment",
+        "version": "30.7.2",
+        "size": "112.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-09-11T10:35:01+00:00",
+        "post": "ipaworldd/6004",
+        "posts": [
+          "ipaworldd/6004"
+        ]
+      },
+      {
+        "file": "РЖД Пассажирам [1.0].ipa",
+        "name": "РЖД Пассажирам",
+        "kind": "attachment",
+        "version": "1.0",
+        "size": "44.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-08-29T14:35:01+00:00",
+        "post": "ipaworldd/6000",
+        "posts": [
+          "ipaworldd/6000"
+        ]
+      },
+      {
+        "file": "Яндекс Банк [0.234.4].ipa",
+        "name": "Яндекс Банк",
+        "kind": "attachment",
+        "version": "0.234.4",
+        "size": "53 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-08-29T14:35:01+00:00",
+        "post": "ipaworldd/6001",
+        "posts": [
+          "ipaworldd/6001"
+        ]
+      },
+      {
+        "file": "Online[17.6.1].ipa",
+        "name": "Online",
+        "kind": "attachment",
+        "version": "17.6.1",
+        "size": "277.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-08-21T16:05:01+00:00",
+        "post": "ipaworldd/5999",
+        "posts": [
+          "ipaworldd/5999"
+        ]
+      },
+      {
+        "file": "TikTok R3Tok(2.1) - [v46.4.0].ipa",
+        "name": "TikTok R3Tok",
+        "kind": "attachment",
+        "version": "2.1",
+        "size": "433 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-08-17T19:47:19+00:00",
+        "post": "ipaworldd/5998",
+        "posts": [
+          "ipaworldd/5998"
+        ]
+      },
+      {
+        "file": "Filza Mod (1.0.2).ipa",
+        "name": "Filza Mod",
+        "kind": "attachment",
+        "version": "1.0.2",
+        "size": "16.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-08-13T13:46:47+00:00",
+        "post": "ipafire/4424",
+        "posts": [
+          "ipafire/4424"
+        ]
+      },
+      {
+        "file": "MAX [26.17.3].ipa",
+        "name": "MAX",
+        "kind": "attachment",
+        "version": "26.17.3",
+        "size": "48.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-08-07T13:10:01+00:00",
+        "post": "ipaworldd/5995",
+        "posts": [
+          "ipaworldd/5995",
+          "ipaworldd/5980"
+        ]
+      },
+      {
+        "file": "VK Video [1.60].ipa",
+        "name": "VK Video",
+        "kind": "attachment",
+        "version": "1.60",
+        "size": "80.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-07-26T10:01:16+00:00",
+        "post": "ipaworldd/5992",
+        "posts": [
+          "ipaworldd/5992"
+        ]
+      },
+      {
+        "file": "Cinemana ✦ HUB (5.3.0).ipa",
+        "name": "Cinemana ✦ HUB",
+        "kind": "attachment",
+        "version": "5.3.0",
+        "size": "7.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-07-22T11:22:40+00:00",
+        "post": "ipafire/4421",
+        "posts": [
+          "ipafire/4421"
+        ]
+      },
+      {
+        "file": "TikTok R3Tok - [v46.0.0].ipa",
+        "name": "TikTok R3Tok",
+        "kind": "attachment",
+        "version": "46.0.0",
+        "size": "426.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-07-20T10:10:01+00:00",
+        "post": "ipaworldd/5991",
+        "posts": [
+          "ipaworldd/5991"
+        ]
+      },
+      {
+        "file": "Cinemana ✦ HUB (5.2.2).ipa",
+        "name": "Cinemana ✦ HUB",
+        "kind": "attachment",
+        "version": "5.2.2",
+        "size": "6.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-07-17T06:31:04+00:00",
+        "post": "ipafire/4418",
+        "posts": [
+          "ipafire/4418"
+        ]
+      },
+      {
+        "file": "Cinemana ✦ HUB (5.2.0).ipa",
+        "name": "Cinemana ✦ HUB",
+        "kind": "attachment",
+        "version": "5.2.0",
+        "size": "6.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-07-17T05:10:22+00:00",
+        "post": "ipafire/4417",
+        "posts": [
+          "ipafire/4417"
+        ]
+      },
+      {
+        "file": "VK Music [8.30].ipa",
+        "name": "VK Music",
+        "kind": "attachment",
+        "version": "8.30",
+        "size": "108 MB",
+        "category": "音乐播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-07-13T15:03:30+00:00",
+        "post": "ipaworldd/5990",
+        "posts": [
+          "ipaworldd/5990"
+        ]
+      },
+      {
+        "file": "Cinemana ✦ HUB (5.0.0).ipa",
+        "name": "Cinemana ✦ HUB",
+        "kind": "attachment",
+        "version": "5.0.0",
+        "size": "8.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-07-13T13:44:55+00:00",
+        "post": "ipafire/4413",
+        "posts": [
+          "ipafire/4413"
+        ]
+      },
+      {
+        "file": "Почта Mail.ru [15.92.0].ipa",
+        "name": "Почта Mail.ru",
+        "kind": "attachment",
+        "version": "15.92.0",
+        "size": "477 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-07-08T15:35:01+00:00",
+        "post": "ipaworldd/5989",
+        "posts": [
+          "ipaworldd/5989"
+        ]
+      },
+      {
+        "file": "Glassify (1.3.6).ipa",
+        "name": "Glassify",
+        "kind": "attachment",
+        "version": "1.3.6",
+        "size": "29.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-06-16T09:49:46+00:00",
+        "post": "ipafire/4401",
+        "posts": [
+          "ipafire/4401"
+        ]
+      },
+      {
+        "file": "Lightroom (11.3.3).ipa",
+        "name": "Lightroom",
+        "kind": "attachment",
+        "version": "11.3.3",
+        "size": "191 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-06-15T09:31:26+00:00",
+        "post": "ipafire/4399",
+        "posts": [
+          "ipafire/4399"
+        ]
+      },
+      {
+        "file": "دراما لايف_1.0.0.ipa",
+        "name": "دراما لايف",
+        "kind": "attachment",
+        "version": "1.0.0",
+        "size": "20.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-06-13T13:26:03+00:00",
+        "post": "ipafire/4398",
+        "posts": [
+          "ipafire/4398"
+        ]
+      },
+      {
+        "file": "Rodi Player (1.0).ipa",
+        "name": "Rodi Player",
+        "kind": "attachment",
+        "version": "1.0",
+        "size": "9.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-06-12T20:11:43+00:00",
+        "post": "ipafire/4397",
+        "posts": [
+          "ipafire/4397"
+        ]
+      },
+      {
+        "file": "Я.Музыка [v7.87].ipa",
+        "name": "Я.Музыка",
+        "kind": "attachment",
+        "version": "7.87",
+        "size": "113.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-06-10T19:00:25+00:00",
+        "post": "ipaworldd/5983",
+        "posts": [
+          "ipaworldd/5983"
+        ]
+      },
+      {
+        "file": "Avito [221.0].ipa",
+        "name": "Avito",
+        "kind": "attachment",
+        "version": "221.0",
+        "size": "357.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-06-10T19:00:01+00:00",
+        "post": "ipaworldd/5982",
+        "posts": [
+          "ipaworldd/5982"
+        ]
+      },
+      {
+        "file": "Regram 4.1 - (431.0.0).ipa",
+        "name": "Regram",
+        "kind": "attachment",
+        "version": "4.1",
+        "size": "294.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-06-02T20:52:56+00:00",
+        "post": "ipafire/4391",
+        "posts": [
+          "ipafire/4391"
+        ]
+      },
+      {
+        "file": "RyukGram 1.3.0 - (432.0.0).ipa",
+        "name": "RyukGram",
+        "kind": "attachment",
+        "version": "1.3.0",
+        "size": "339.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-06-02T20:45:40+00:00",
+        "post": "ipafire/4390",
+        "posts": [
+          "ipafire/4390"
+        ]
+      },
+      {
+        "file": "Bus Simulator Ultimate (2.9.9).ipa",
+        "name": "Bus Simulator Ultimate",
+        "kind": "attachment",
+        "version": "2.9.9",
+        "size": "1.2 GB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-06-02T20:09:35+00:00",
+        "post": "ipafire/4389",
+        "posts": [
+          "ipafire/4389"
+        ]
+      },
+      {
+        "file": "Instagram Regram(4.1) - [v431.0.0].ipa",
+        "name": "Instagram Regram",
+        "kind": "attachment",
+        "version": "4.1",
+        "size": "294.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-06-02T09:10:01+00:00",
+        "post": "ipaworldd/5979",
+        "posts": [
+          "ipaworldd/5979"
+        ]
+      },
+      {
+        "file": "المتفوق (1.0.71).ipa",
+        "name": "المتفوق",
+        "kind": "attachment",
+        "version": "1.0.71",
+        "size": "14.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-06-01T16:36:01+00:00",
+        "post": "ipafire/4388",
+        "posts": [
+          "ipafire/4388"
+        ]
+      },
+      {
+        "file": "WhatsApp GOLD - [v26.20.73].ipa",
+        "name": "WhatsApp GOLD",
+        "kind": "attachment",
+        "version": "26.20.73",
+        "size": "140.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-05-28T18:25:07+00:00",
+        "post": "ipaworldd/5978",
+        "posts": [
+          "ipaworldd/5978"
+        ]
+      },
+      {
+        "file": "Null’s Royale Infinity - [v14.593.1].ipa",
+        "name": "Null’s Royale Infinity",
+        "kind": "attachment",
+        "version": "14.593.1",
+        "size": "1.1 GB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-05-27T17:31:45+00:00",
+        "post": "ipaworldd/5977",
+        "posts": [
+          "ipaworldd/5977"
+        ]
+      },
+      {
+        "file": "SnapRoot_V2.5.0Code.ipa",
+        "name": "SnapRoot",
+        "kind": "link",
+        "version": "2.5.0",
+        "size": "",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "https://cdn4.telesco.pe/file/PdNFyZyybIgd95wHEr5kYXD0ixu905ESzpD89UaYP96ES7f52pBqbLVp6l_f9CffWom7OIQg7Qj-2Bf9wzf3wekNWK-N7JFFdYs-ZYR5UbCDfAPW20GbRjRH1FDZSKKr3j5tR4uIPA1rpGPzYbZbGiQRA5gSSyvy418IcsdfYrOhblUSl0LTSaM78qmAB4zt0R5iKW__wF8qHzoVAuSgFSnqfPlq2C3pHWI57zcmX9rbAmqwtJidK-vL0L0u7ZwD2cxE7M8VLLZVMedwiPU6FnruZFFZSnbX4alICITY6IVVdBIfwkWLPRpT0qxzK2HcWOxBwvzMdPRD2MGPobdyKQ.jpg",
+        "date": "2026-05-26T13:52:08+00:00",
+        "post": "ipafire/4358",
+        "posts": [
+          "ipafire/4358"
+        ]
+      },
+      {
+        "file": "Minecraft [v1.26.21].ipa",
+        "name": "Minecraft",
+        "kind": "attachment",
+        "version": "1.26.21",
+        "size": "598.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-05-23T20:50:04+00:00",
+        "post": "ipaworldd/5975",
+        "posts": [
+          "ipaworldd/5975"
+        ]
+      },
+      {
+        "file": "instagram RyukGram - [v428.1.0].ipa",
+        "name": "instagram RyukGram",
+        "kind": "attachment",
+        "version": "428.1.0",
+        "size": "328.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-05-19T11:15:01+00:00",
+        "post": "ipaworldd/5972",
+        "posts": [
+          "ipaworldd/5972"
+        ]
+      },
+      {
+        "file": "EeveeSpotify - [v9.1.48] FIX.ipa",
+        "name": "EeveeSpotify",
+        "kind": "attachment",
+        "version": "9.1.48",
+        "size": "108.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-05-17T16:43:10+00:00",
+        "post": "ipaworldd/5971",
+        "posts": [
+          "ipaworldd/5971"
+        ]
+      },
+      {
+        "file": "WhatsApp Watusi (V3) - [v26.16.74].ipa",
+        "name": "WhatsApp Watusi (V3)",
+        "kind": "attachment",
+        "version": "26.16.74",
+        "size": "133.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-05-13T18:09:39+00:00",
+        "post": "ipaworldd/5969",
+        "posts": [
+          "ipaworldd/5969"
+        ]
+      },
+      {
+        "file": "WGold_2.0.ipa",
+        "name": "WGold",
+        "kind": "attachment",
+        "version": "2.0",
+        "size": "128.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-05-11T18:45:01+00:00",
+        "post": "ipaworldd/5968",
+        "posts": [
+          "ipaworldd/5968"
+        ]
+      },
+      {
+        "file": "r3tok - [v43.9.0].ipa",
+        "name": "r3tok",
+        "kind": "attachment",
+        "version": "43.9.0",
+        "size": "389.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-05-11T11:35:01+00:00",
+        "post": "ipaworldd/5967",
+        "posts": [
+          "ipaworldd/5967"
+        ]
+      },
+      {
+        "file": "YouTubePlusEXTRA - [v21.17.3].ipa",
+        "name": "YouTubePlusEXTRA",
+        "kind": "attachment",
+        "version": "21.17.3",
+        "size": "124.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-05-02T13:01:35+00:00",
+        "post": "ipaworldd/5963",
+        "posts": [
+          "ipaworldd/5963"
+        ]
+      },
+      {
+        "file": "WhatsApp_WGold_1.9.ipa",
+        "name": "WhatsApp_WGold",
+        "kind": "attachment",
+        "version": "1.9",
+        "size": "127.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-04-28T11:20:03+00:00",
+        "post": "ipaworldd/5961",
+        "posts": [
+          "ipaworldd/5961"
+        ]
+      },
+      {
+        "file": "YouProEXTRA - [v21.15.5].ipa",
+        "name": "YouProEXTRA",
+        "kind": "attachment",
+        "version": "21.15.5",
+        "size": "113.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-04-22T12:30:35+00:00",
+        "post": "ipaworldd/5958",
+        "posts": [
+          "ipaworldd/5958"
+        ]
+      },
+      {
+        "file": "Teledark_12.6.2.ipa",
+        "name": "Teledark",
+        "kind": "attachment",
+        "version": "12.6.2",
+        "size": "69.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-04-20T13:30:57+00:00",
+        "post": "ipaworldd/5956",
+        "posts": [
+          "ipaworldd/5956"
+        ]
+      },
+      {
+        "file": "WhatsApp+ v26.13.10.ipa",
+        "name": "WhatsApp+",
+        "kind": "attachment",
+        "version": "26.13.10",
+        "size": "138.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-04-14T18:30:01+00:00",
+        "post": "ipaworldd/5955",
+        "posts": [
+          "ipaworldd/5955"
+        ]
+      },
+      {
+        "file": "[@theappbox] TikTok r3tok [v43.9.0].ipa",
+        "name": "[@theappbox] TikTok r3tok",
+        "kind": "attachment",
+        "version": "43.9.0",
+        "size": "394.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-03-20T10:02:38+00:00",
+        "post": "theipabox/541",
+        "posts": [
+          "theipabox/541"
+        ]
+      },
+      {
+        "file": "TikTok  - [v43.9.0].ipa",
+        "name": "TikTok",
+        "kind": "link",
+        "version": "43.9.0",
+        "size": "",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "https://cdn4.telesco.pe/file/YApXA6J8c48MJM6j9sU3dd6xNbX4GjaIkaGsSxp616j8P95cDhhHl_ByTWvNXf9IqwlU-v7wuhAhbrM5uUptff0f6aRHEdlOsaJKccWko0ob61UWlu3bEiPtI0wFT1DU8BTo7HQ76oCEpVjEMyt8H1RKoozn6vx8RglPnMCS2VZBP2R9YYn1zFyYT1Qvy1qjvzQdag9C6xZLodJx9VK0efavMQcfmnE-wWDQ5bKwhVfr0WdvAVMrNuJn3Ft5pnnjP8LEYw-qZNgDqZpvqxhGkcH8KPJE_0YSPs_MDYj-GN_9agL907txOSGVgaGFRWwAFEYp_ZKLgjD1wf6QjQ-D9Q.jpg",
+        "date": "2026-03-19T09:19:08+00:00",
+        "post": "ipaworldd/5934",
+        "posts": [
+          "ipaworldd/5934"
+        ]
+      },
+      {
+        "file": "Spotify Premium.ipa",
+        "name": "Spotify Premium",
+        "kind": "link",
+        "version": "",
+        "size": "",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "https://cdn4.telesco.pe/file/FyfJTZBz8RiX46y_bYmnw0sEIjdWe-W8UJClhzh_DhcUEUKfwmPzwHrJEXd9soGTmzXS2cUvCrFei2tdqoCHnqu2rZMTzMrJHRAb-bd21QOE2UcN1Rjs8bxp9s5we6lX7y7HTuWuWwcGi1YEiBFsZJQylis0hR4fSUIP5leles-b2IPAV2rt8pK0dI3dGB12Gr2UENHfY8SaWxuBCtuTgehfB0N7G8xPY5tamABhXllSKfnaMQd2dbprrz1LjVbZH6pXIO2ksa3Pl6Etv3zegaEB5NQJ_OozQmDGFsL9tDC3uOE9RlAO3N3WpWpLAqbnRZj2qVBP8qjQ-4oGQy64Iw.jpg",
+        "date": "2026-03-19T09:18:57+00:00",
+        "post": "ipaworldd/5932",
+        "posts": [
+          "ipaworldd/5932"
+        ]
+      },
+      {
+        "file": "TT 43.9.0_r3tok[tg@iapps_ipa].ipa",
+        "name": "TT",
+        "kind": "attachment",
+        "version": "43.9.0",
+        "size": "389.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-03-17T20:44:13+00:00",
+        "post": "iapps/1805",
+        "posts": [
+          "iapps/1805"
+        ]
+      },
+      {
+        "file": "Avito 217.0.ipa",
+        "name": "Avito",
+        "kind": "link",
+        "version": "217.0",
+        "size": "",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "https://cdn4.telesco.pe/file/SyQm9Ty52W5hv7z0W5m_K9Ewy9NYjrTHFAKpwdk34Za1Z3NI-aNCd5OVOrgJvXso188426hO3k9VKuows2VtlCpYNn8eBOy62dNo5Z4JFVUSo713Bv6oS-2bAy3ggjg-VwGKF9sSxgPGlMXjazm5wYrE4aCwbW5X7DQTv6cyxihfflhCxRR9QtO6BbsHYL9lBx1nZrrr7aaH9aOXRlHpFGOng7ebNI8_SoeIpBtTkxsY4bmEkdxJuE_Qa9JuqIMEjpxBgHrK4a7kidXnPY_MSaKl1_jyku1weyv8lwK0jMW_X1g3rIznCCmcX1RPeeeALyrmDPRiOS6AOOZq0WsTwQ.jpg",
+        "date": "2026-03-04T10:05:18+00:00",
+        "post": "ipaworldd/5926",
+        "posts": [
+          "ipaworldd/5926",
+          "ipaworldd/5919"
+        ]
+      },
+      {
+        "file": "Авито.ipa",
+        "name": "Авито",
+        "kind": "link",
+        "version": "",
+        "size": "",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "https://cdn4.telesco.pe/file/SyQm9Ty52W5hv7z0W5m_K9Ewy9NYjrTHFAKpwdk34Za1Z3NI-aNCd5OVOrgJvXso188426hO3k9VKuows2VtlCpYNn8eBOy62dNo5Z4JFVUSo713Bv6oS-2bAy3ggjg-VwGKF9sSxgPGlMXjazm5wYrE4aCwbW5X7DQTv6cyxihfflhCxRR9QtO6BbsHYL9lBx1nZrrr7aaH9aOXRlHpFGOng7ebNI8_SoeIpBtTkxsY4bmEkdxJuE_Qa9JuqIMEjpxBgHrK4a7kidXnPY_MSaKl1_jyku1weyv8lwK0jMW_X1g3rIznCCmcX1RPeeeALyrmDPRiOS6AOOZq0WsTwQ.jpg",
+        "date": "2026-03-04T10:05:18+00:00",
+        "post": "ipaworldd/5926",
+        "posts": [
+          "ipaworldd/5926",
+          "ipaworldd/5919"
+        ]
+      },
+      {
+        "file": "Sberbank Online .ipa",
+        "name": "Sberbank Online",
+        "kind": "link",
+        "version": "",
+        "size": "",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "https://cdn4.telesco.pe/file/SxKe4GxqYfQVDPEwmtcp4fiOf9w4KWB6UhNN_yJh_bTHCjZa77Mrng6cFfVzB48G6-mh21m3WHo-A-Keo6kyWoVmSrme6u4Fxp_whI29gydNqU5Gmb4Nshozr39SB_3j5tq1FPv8ynR0Ak69-oHrVG6zuWEpOOm2nNR15uatefLIjSVxCkrcEtt7RYtPe00q436_K4HpPftwj4uqfhRLtkny3ARNqMpnr8WZRPGOaRGTeU1tbAECw1AD1gHcBy7vJQeQ-YtIbPRkPdE1QwHTbcUzfScHBAkCb7BpWxE-KPn0qQ8iEvrFP5w_uqUlz8qeX1-PauD_tVhE6GKVc0cDwQ.jpg",
+        "date": "2026-02-28T15:30:02+00:00",
+        "post": "ipaworldd/5922",
+        "posts": [
+          "ipaworldd/5922"
+        ]
+      },
+      {
+        "file": "А-Ключ.ipa",
+        "name": "А-Ключ",
+        "kind": "link",
+        "version": "",
+        "size": "",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "https://cdn4.telesco.pe/file/o0BglhAjO31ZkFP9W15aXlRDa0Y2ZX3a6KVfY65o3QSv1VXZFjZyUKJaQ39hDQzQD7TTfSSLtBY5fq2d1GYLomMfsxhaWILeoUCuvDH6JMUzBxeFnrcOo8BAd7P81f3NkmmXZn3Zd_VKluNnwf8lEVe5TeRBSrXIhvwBAe-YvNEq6GHxrRsM1ZUeqaSBUhhcCIX2WjQ_dH5xs1kDzWrl0Q7CtN-IHgaTPVGwNHbhJtyl3K4PS-R7PYfs-XlIBhzEs4T54bXNs9RcdxVcp282TOOe5YxWEorNLZSsmEgJhGj2RQy9MNKE4DkEn_XgtBc2qydp5rGU2UgIz0Lncs29Sw.jpg",
+        "date": "2026-02-27T17:02:26+00:00",
+        "post": "ipaworldd/5920",
+        "posts": [
+          "ipaworldd/5920"
+        ]
+      },
+      {
+        "file": "Alfoto.ipa",
+        "name": "Alfoto",
+        "kind": "link",
+        "version": "",
+        "size": "",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "https://cdn4.telesco.pe/file/o0BglhAjO31ZkFP9W15aXlRDa0Y2ZX3a6KVfY65o3QSv1VXZFjZyUKJaQ39hDQzQD7TTfSSLtBY5fq2d1GYLomMfsxhaWILeoUCuvDH6JMUzBxeFnrcOo8BAd7P81f3NkmmXZn3Zd_VKluNnwf8lEVe5TeRBSrXIhvwBAe-YvNEq6GHxrRsM1ZUeqaSBUhhcCIX2WjQ_dH5xs1kDzWrl0Q7CtN-IHgaTPVGwNHbhJtyl3K4PS-R7PYfs-XlIBhzEs4T54bXNs9RcdxVcp282TOOe5YxWEorNLZSsmEgJhGj2RQy9MNKE4DkEn_XgtBc2qydp5rGU2UgIz0Lncs29Sw.jpg",
+        "date": "2026-02-27T17:02:26+00:00",
+        "post": "ipaworldd/5920",
+        "posts": [
+          "ipaworldd/5920"
+        ]
+      },
+      {
+        "file": "YouTubePlus_21.05.3[tg@iapps_ipa].ipa",
+        "name": "YouTubePlus",
+        "kind": "attachment",
+        "version": "21.05.3",
+        "size": "300.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-02-19T23:50:25+00:00",
+        "post": "iapps/1797",
+        "posts": [
+          "iapps/1797"
+        ]
+      },
+      {
+        "file": "Persona.ipa",
+        "name": "Persona",
+        "kind": "link",
+        "version": "",
+        "size": "",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "https://cdn4.telesco.pe/file/YN8syCmXVQUgMTMTlOLimWg8oa6eBWhmF2d8PmsTgfu3AGQh_LsR0fO85ke_ygGxtLiKTFOQN8VIQ16xZgqg2y2i2HqZOTxilZ2tlRIHnUVi4ZCPnDDjUfgjgrDQLO0cQo_n8m5-Eiw5IJsTRep-RQuuYtXUqlpFZ2ZjbsIjQURhndvJvlcwJxOc7ahMqwdk4gxg1fehtZKifEKy4_PW_nMZ_USjhpZQqX187bRrVyqJ-DR-T75nxcq6pvj-NI4QoIf63GQjkAFwP0By1S-deVjOs-Ib2R9zuoWv8sPqdTrt_731-VqshFdvTWdTD7F0bf37_E3xobimis63iML_ew.jpg",
+        "date": "2026-02-08T15:43:44+00:00",
+        "post": "ipaworldd/5911",
+        "posts": [
+          "ipaworldd/5911"
+        ]
+      },
+      {
+        "file": "[@theappbox] TikTok BH++ 42.2.0.ipa",
+        "name": "[@theappbox] TikTok BH++",
+        "kind": "attachment",
+        "version": "42.2.0",
+        "size": "355.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2025-11-07T09:07:32+00:00",
+        "post": "theipabox/524",
+        "posts": [
+          "theipabox/524"
+        ]
+      },
+      {
+        "file": "[@theappbox] TikTok BH++ 41.7.0.ipa",
+        "name": "[@theappbox] TikTok BH++",
+        "kind": "attachment",
+        "version": "41.7.0",
+        "size": "346.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2025-09-18T07:45:56+00:00",
+        "post": "theipabox/522",
+        "posts": [
+          "theipabox/522"
+        ]
+      },
+      {
+        "file": "[@theappbox] TikTok BH++ 41.2.0.ipa",
+        "name": "[@theappbox] TikTok BH++",
+        "kind": "attachment",
+        "version": "41.2.0",
+        "size": "308.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2025-08-07T08:10:28+00:00",
+        "post": "theipabox/514",
+        "posts": [
+          "theipabox/514"
+        ]
+      },
+      {
+        "file": "[@theappbox] TikTok BH++ 40.8.0.ipa",
+        "name": "[@theappbox] TikTok BH++",
+        "kind": "attachment",
+        "version": "40.8.0",
+        "size": "330.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2025-07-22T10:37:52+00:00",
+        "post": "theipabox/509",
+        "posts": [
+          "theipabox/509"
+        ]
+      },
+      {
+        "file": "[@theappbox] TikTok 40.7.0.ipa",
+        "name": "[@theappbox] TikTok",
+        "kind": "attachment",
+        "version": "40.7.0",
+        "size": "311.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2025-07-08T09:16:34+00:00",
+        "post": "theipabox/501",
+        "posts": [
+          "theipabox/501"
+        ]
+      },
+      {
+        "file": "[@theappbox] TikTok 40.1.0.ipa",
+        "name": "[@theappbox] TikTok",
+        "kind": "attachment",
+        "version": "40.1.0",
+        "size": "334.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2025-06-16T08:09:07+00:00",
+        "post": "theipabox/488",
+        "posts": [
+          "theipabox/488"
+        ]
+      },
+      {
+        "file": "[@theappbox] TikTok v34.1.0 iOS 26+.ipa",
+        "name": "[@theappbox] TikTok",
+        "kind": "attachment",
+        "version": "34.1.0",
+        "size": "238 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2025-06-11T16:20:46+00:00",
+        "post": "theipabox/486",
+        "posts": [
+          "theipabox/486"
+        ]
+      },
+      {
+        "file": "[@theappbox] TikTok v40.0.0.ipa",
+        "name": "[@theappbox] TikTok",
+        "kind": "attachment",
+        "version": "40.0.0",
+        "size": "286.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2025-05-27T13:28:49+00:00",
+        "post": "theipabox/478",
+        "posts": [
+          "theipabox/478"
+        ]
+      },
+      {
+        "file": "FL-Studio-Mobile-v4-7-2.ipa",
+        "name": "FL-Studio-Mobile-v4-7-2",
+        "kind": "attachment",
+        "version": "",
+        "size": "225.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2025-04-29T09:55:11+00:00",
+        "post": "IPA_FILES_IOSs/239",
+        "posts": [
+          "IPA_FILES_IOSs/239"
+        ]
+      },
+      {
+        "file": "[@theappbox] TikTok v39.7.0.ipa",
+        "name": "[@theappbox] TikTok",
+        "kind": "attachment",
+        "version": "39.7.0",
+        "size": "279 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2025-04-23T10:42:20+00:00",
+        "post": "theipabox/461",
+        "posts": [
+          "theipabox/461"
+        ]
+      },
+      {
+        "file": "[@theappbox] TikTok v39.5.0.ipa",
+        "name": "[@theappbox] TikTok",
+        "kind": "attachment",
+        "version": "39.5.0",
+        "size": "299.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2025-04-19T12:08:11+00:00",
+        "post": "theipabox/459",
+        "posts": [
+          "theipabox/459"
+        ]
+      },
+      {
+        "file": "Snapchat_12.83 2.ipa",
+        "name": "Snapchat",
+        "kind": "attachment",
+        "version": "12.83",
+        "size": "109 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2024-04-26T17:01:34+00:00",
+        "post": "ios778/833",
+        "posts": [
+          "ios778/833"
+        ]
+      },
+      {
+        "file": "Dopamine.ipa",
+        "name": "Dopamine",
+        "kind": "attachment",
+        "version": "",
+        "size": "47.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2024-03-01T17:53:29+00:00",
+        "post": "Planbreak/1087",
+        "posts": [
+          "Planbreak/1087",
+          "Planbreak/1086",
+          "Planbreak/1085",
+          "Planbreak/1084"
+        ]
+      },
+      {
+        "file": "Tiktok-33.3.0_BHTiktok+@DPixel.ipa",
+        "name": "Tiktok",
+        "kind": "attachment",
+        "version": "33.3.0",
+        "size": "229 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2024-02-20T15:05:05+00:00",
+        "post": "ios778/813",
+        "posts": [
+          "ios778/813"
+        ]
+      },
+      {
+        "file": "InstagramR-P_257.1_+_HI.ipa",
+        "name": "InstagramR-P",
+        "kind": "attachment",
+        "version": "257.1",
+        "size": "119.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2024-02-20T13:58:23+00:00",
+        "post": "ios778/811",
+        "posts": [
+          "ios778/811"
+        ]
+      },
+      {
+        "file": "SNBMobile_bypass.ipa",
+        "name": "SNBMobile_bypass",
+        "kind": "attachment",
+        "version": "",
+        "size": "61 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2024-02-20T13:02:52+00:00",
+        "post": "ios778/810",
+        "posts": [
+          "ios778/810"
+        ]
+      },
+      {
+        "file": "TikTok DL2 v32.8.0.ipa",
+        "name": "TikTok DL2",
+        "kind": "attachment",
+        "version": "32.8.0",
+        "size": "230.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2024-01-07T04:18:51+00:00",
+        "post": "ios778/793",
+        "posts": [
+          "ios778/793"
+        ]
+      },
+      {
+        "file": "Cowabunga 3.ipa",
+        "name": "Cowabunga 3",
+        "kind": "attachment",
+        "version": "",
+        "size": "15.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2023-12-27T02:56:15+00:00",
+        "post": "ios778/788",
+        "posts": [
+          "ios778/788"
+        ]
+      },
+      {
+        "file": "SCiota_12.65.1_riad.ipa",
+        "name": "SCiota",
+        "kind": "attachment",
+        "version": "12.65.1",
+        "size": "108 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2023-12-27T02:51:50+00:00",
+        "post": "ios778/783",
+        "posts": [
+          "ios778/783"
+        ]
+      },
+      {
+        "file": "YouTube v18.29.1 2.ipa",
+        "name": "YouTube",
+        "kind": "attachment",
+        "version": "18.29.1",
+        "size": "125 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2023-12-22T12:54:23+00:00",
+        "post": "ios778/781",
+        "posts": [
+          "ios778/781"
+        ]
+      },
+      {
+        "file": "JodelEmproved_7.94_TrollStore.ipa",
+        "name": "JodelEmproved",
+        "kind": "attachment",
+        "version": "7.94",
+        "size": "40.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2023-12-19T23:52:10+00:00",
+        "post": "ios778/776",
+        "posts": [
+          "ios778/776"
+        ]
+      },
+      {
+        "file": "JodelLRD_7.94_Cert.ipa",
+        "name": "JodelLRD",
+        "kind": "attachment",
+        "version": "7.94",
+        "size": "41.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2023-12-19T23:51:43+00:00",
+        "post": "ios778/775",
+        "posts": [
+          "ios778/775"
+        ]
+      },
+      {
+        "file": "JodelEmproved_7.94_Cert 2.ipa",
+        "name": "JodelEmproved",
+        "kind": "attachment",
+        "version": "7.94",
+        "size": "40.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2023-12-19T23:51:29+00:00",
+        "post": "ios778/774",
+        "posts": [
+          "ios778/774"
+        ]
+      },
+      {
+        "file": "AltStore_1.7.ipa",
+        "name": "AltStore",
+        "kind": "attachment",
+        "version": "1.7",
+        "size": "5.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2023-10-19T10:20:31+00:00",
+        "post": "fileipa/23",
+        "posts": [
+          "fileipa/23"
+        ]
+      },
+      {
+        "file": "DPixelTV_1.1.ipa",
+        "name": "DPixelT",
+        "kind": "attachment",
+        "version": "1.1",
+        "size": "3.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2023-08-12T15:34:35+00:00",
+        "post": "ios778/737",
+        "posts": [
+          "ios778/737"
+        ]
+      },
+      {
+        "file": "Music Remover_1.2_.ipa",
+        "name": "Music Remover",
+        "kind": "attachment",
+        "version": "1.2",
+        "size": "88.4 MB",
+        "category": "音乐播放",
+        "summary": "",
+        "photo": "",
+        "date": "2023-08-11T22:56:24+00:00",
+        "post": "ios778/734",
+        "posts": [
+          "ios778/734"
+        ]
+      },
+      {
+        "file": "Dopamine_1.0.4_Unc0ver风格tg巨魔商店.ipa",
+        "name": "Dopamine",
+        "kind": "attachment",
+        "version": "1.0.4",
+        "size": "38.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2023-05-12T17:06:26+00:00",
+        "post": "Planbreak/1082",
+        "posts": [
+          "Planbreak/1082"
+        ]
+      },
+      {
+        "file": "抖音_24.1.0.ipa",
+        "name": "抖音",
+        "kind": "attachment",
+        "version": "24.1.0",
+        "size": "206.7 MB",
+        "category": "签名与安装",
+        "summary": "抖音，注入哥哥的净化插件。会有开始的一个弹窗。",
+        "photo": "",
+        "date": "2023-02-01T01:53:29+00:00",
+        "post": "abcios/138",
+        "posts": [
+          "abcios/138"
+        ]
+      },
+      {
+        "file": "5.42.2_YTMusicUltimate_1.2.7.ipa",
+        "name": "5.42.2_YTMusicUltimate_1.2.7",
+        "kind": "attachment",
+        "version": "5.42.2",
+        "size": "61.8 MB",
+        "category": "音乐播放",
+        "summary": "youtube music ultimate版，ipa文件，导入巨魔安装或者喵喵签签名安装",
+        "photo": "",
+        "date": "2023-02-01T01:23:53+00:00",
+        "post": "abcios/137",
+        "posts": [
+          "abcios/137"
+        ]
+      },
+      {
+        "file": "PicsArtPlusPlus-21.4.6.ipa",
+        "name": "PicsArtPlusPlus",
+        "kind": "attachment",
+        "version": "21.4.6",
+        "size": "104.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2023-01-19T13:37:38+00:00",
+        "post": "abcios/134",
+        "posts": [
+          "abcios/134"
+        ]
+      },
+      {
+        "file": "YouTubeReborn-4.0.9-18.02.03.ipa",
+        "name": "YouTubeReborn",
+        "kind": "attachment",
+        "version": "4.0.9",
+        "size": "103.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2023-01-19T13:35:54+00:00",
+        "post": "abcios/133",
+        "posts": [
+          "abcios/133"
+        ]
+      },
+      {
+        "file": "ESign_4.5.1_iPhone Distribution_ Sichuan University.ipa",
+        "name": "ESign",
+        "kind": "link",
+        "version": "4.5.1",
+        "size": "",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2023-01-14T11:25:59+00:00",
+        "post": "fileipa/19",
+        "posts": [
+          "fileipa/19",
+          "fileipa/16"
+        ]
+      },
+      {
+        "file": "20University.ipa",
+        "name": "20University",
+        "kind": "caption",
+        "version": "",
+        "size": "",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2023-01-08T04:15:51+00:00",
+        "post": "fileipa/17",
+        "posts": [
+          "fileipa/17"
+        ]
+      },
+      {
+        "file": "PicsArt.ipa",
+        "name": "PicsArt",
+        "kind": "attachment",
+        "version": "",
+        "size": "81.3 MB",
+        "category": "文件管理",
+        "summary": "picsart 图像处理，图片处理APP",
+        "photo": "",
+        "date": "2022-12-31T02:57:28+00:00",
+        "post": "abcios/125",
+        "posts": [
+          "abcios/125"
+        ]
+      },
+      {
+        "file": "雷速体育.ipa",
+        "name": "雷速体育",
+        "kind": "attachment",
+        "version": "",
+        "size": "61.9 MB",
+        "category": "影音播放",
+        "summary": "体育类APP,可以看直播，看回放，看比赛分析。",
+        "photo": "",
+        "date": "2022-12-31T01:49:24+00:00",
+        "post": "abcios/124",
+        "posts": [
+          "abcios/124"
+        ]
+      },
+      {
+        "file": "Color.ipa",
+        "name": "Color",
+        "kind": "attachment",
+        "version": "",
+        "size": "48.9 MB",
+        "category": "游戏娱乐",
+        "summary": "游戏，玩着还不错，与颜色有关，好多游戏模式。很适合放松的小游戏合集",
+        "photo": "",
+        "date": "2022-12-31T00:30:31+00:00",
+        "post": "abcios/123",
+        "posts": [
+          "abcios/123"
+        ]
+      },
+      {
+        "file": "雨时.ipa",
+        "name": "雨时",
+        "kind": "attachment",
+        "version": "",
+        "size": "48.8 MB",
+        "category": "文件管理",
+        "summary": "一款好看的天气APP，ipa文件，使用巨魔安装或者用喵喵签签名安装",
+        "photo": "",
+        "date": "2022-12-30T23:17:58+00:00",
+        "post": "abcios/122",
+        "posts": [
+          "abcios/122"
+        ]
+      },
+      {
+        "file": "Listen1_1.0.0_纯净版.ipa",
+        "name": "Listen1",
+        "kind": "attachment",
+        "version": "1.0.0",
+        "size": "5.1 MB",
+        "category": "音乐播放",
+        "summary": "listen1 趣听音乐的iOS编译版本，IPA文件，需要自签",
+        "photo": "",
+        "date": "2022-12-29T04:33:20+00:00",
+        "post": "abcios/119",
+        "posts": [
+          "abcios/119"
+        ]
+      },
+      {
+        "file": "DeadCellsPlus-2.7.12 2.ipa",
+        "name": "DeadCellsPlus",
+        "kind": "attachment",
+        "version": "2.7.12",
+        "size": "804.9 MB",
+        "category": "游戏娱乐",
+        "summary": "死亡细胞，这个游戏在手机上体验也很棒",
+        "photo": "",
+        "date": "2022-12-26T06:41:16+00:00",
+        "post": "abcios/112",
+        "posts": [
+          "abcios/112"
+        ]
+      },
+      {
+        "file": "Pica.ipa",
+        "name": "Pica",
+        "kind": "attachment",
+        "version": "",
+        "size": "2.8 MB",
+        "category": "签名与安装",
+        "summary": "一个picacg客户端，哔咔网站的ipa下载不了，这个第三方的可以使用。下载ipa导入喵喵签，签名安装使用",
+        "photo": "",
+        "date": "2022-12-22T10:33:23+00:00",
+        "post": "abcios/107",
+        "posts": [
+          "abcios/107"
+        ]
+      },
+      {
+        "file": "霓虹深渊：无限.ipa",
+        "name": "霓虹深渊：无限",
+        "kind": "attachment",
+        "version": "",
+        "size": "493.4 MB",
+        "category": "游戏娱乐",
+        "summary": "内置外挂：弹道自定义数量、一键满生命满护盾、一键满攻速、一键满移速、一键满射程",
+        "photo": "",
+        "date": "2022-12-19T15:07:19+00:00",
+        "post": "abcios/105",
+        "posts": [
+          "abcios/105"
+        ]
+      },
+      {
+        "file": "WeChatPro_8.0.31.ipa",
+        "name": "WeChatPro",
+        "kind": "attachment",
+        "version": "8.0.31",
+        "size": "244.3 MB",
+        "category": "社交通讯",
+        "summary": "奇心整合的微信ipa，导入喵喵签签名安装",
+        "photo": "",
+        "date": "2022-12-10T07:55:23+00:00",
+        "post": "abcios/94",
+        "posts": [
+          "abcios/94"
+        ]
+      },
+      {
+        "file": "ESign_4.6.3_iPhone Distribution_ AIA BHD..ipa",
+        "name": "ESign",
+        "kind": "attachment",
+        "version": "4.6.3",
+        "size": "7.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-12-05T06:04:12+00:00",
+        "post": "fileipa/14",
+        "posts": [
+          "fileipa/14"
+        ]
+      },
+      {
+        "file": "微信_8.0.31注入.ipa",
+        "name": "微信",
+        "kind": "attachment",
+        "version": "8.0.31",
+        "size": "241.3 MB",
+        "category": "社交通讯",
+        "summary": "注入净化  酸果    微信助手   wechat助手",
+        "photo": "",
+        "date": "2022-12-02T10:02:14+00:00",
+        "post": "abcios/90",
+        "posts": [
+          "abcios/90"
+        ]
+      },
+      {
+        "file": "YaNetflix-IOS-v3.2.1.ipa",
+        "name": "YaNetflix-IOS",
+        "kind": "attachment",
+        "version": "3.2.1",
+        "size": "17.7 MB",
+        "category": "影音播放",
+        "summary": "",
+        "photo": "",
+        "date": "2022-11-29T10:23:16+00:00",
+        "post": "abcios/89",
+        "posts": [
+          "abcios/89"
+        ]
+      },
+      {
+        "file": "百度网盘.ipa",
+        "name": "百度网盘",
+        "kind": "attachment",
+        "version": "",
+        "size": "102.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-11-22T10:59:15+00:00",
+        "post": "abcios/82",
+        "posts": [
+          "abcios/82"
+        ]
+      },
+      {
+        "file": "喵圈.ipa",
+        "name": "喵圈",
+        "kind": "attachment",
+        "version": "",
+        "size": "56 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-11-22T10:58:29+00:00",
+        "post": "abcios/81",
+        "posts": [
+          "abcios/81"
+        ]
+      },
+      {
+        "file": "EhPanda.ipa",
+        "name": "EhPanda",
+        "kind": "attachment",
+        "version": "",
+        "size": "28.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-11-22T10:57:34+00:00",
+        "post": "abcios/80",
+        "posts": [
+          "abcios/80"
+        ]
+      },
+      {
+        "file": "欧路词典.ipa",
+        "name": "欧路词典",
+        "kind": "attachment",
+        "version": "",
+        "size": "106.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-11-22T10:57:05+00:00",
+        "post": "abcios/79",
+        "posts": [
+          "abcios/79"
+        ]
+      },
+      {
+        "file": "巨魔App Store.ipa",
+        "name": "巨魔App Store",
+        "kind": "attachment",
+        "version": "",
+        "size": "1.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-11-22T10:56:14+00:00",
+        "post": "abcios/78",
+        "posts": [
+          "abcios/78"
+        ]
+      },
+      {
+        "file": "Icons.ipa",
+        "name": "Icons",
+        "kind": "attachment",
+        "version": "",
+        "size": "14.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-11-22T10:55:54+00:00",
+        "post": "abcios/77",
+        "posts": [
+          "abcios/77"
+        ]
+      },
+      {
+        "file": "小黄书.ipa",
+        "name": "小黄书",
+        "kind": "attachment",
+        "version": "",
+        "size": "28.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-11-22T10:55:31+00:00",
+        "post": "abcios/76",
+        "posts": [
+          "abcios/76"
+        ]
+      },
+      {
+        "file": "源阅读.ipa",
+        "name": "源阅读",
+        "kind": "attachment",
+        "version": "",
+        "size": "27.9 MB",
+        "category": "阅读工具",
+        "summary": "",
+        "photo": "",
+        "date": "2022-11-22T10:55:00+00:00",
+        "post": "abcios/75",
+        "posts": [
+          "abcios/75"
+        ]
+      },
+      {
+        "file": "4.0_喵喵签_Be.ipa",
+        "name": "4.0_喵喵签_Be",
+        "kind": "attachment",
+        "version": "4.0",
+        "size": "6.7 MB",
+        "category": "文件管理",
+        "summary": "喵喵签更新4.0，修复了3.0的问题，软件源也正常使用了，推荐升级。",
+        "photo": "",
+        "date": "2022-11-18T09:51:57+00:00",
+        "post": "abcios/71",
+        "posts": [
+          "abcios/71"
+        ]
+      },
+      {
+        "file": "WeChatPro_8.0.30.ipa",
+        "name": "WeChatPro",
+        "kind": "attachment",
+        "version": "8.0.30",
+        "size": "242.4 MB",
+        "category": "文件管理",
+        "summary": "微信Pro 8.0.30,奇心那边注入整合的IPA包。",
+        "photo": "",
+        "date": "2022-11-16T03:01:58+00:00",
+        "post": "abcios/66",
+        "posts": [
+          "abcios/66"
+        ]
+      },
+      {
+        "file": "迅雷Beta.ipa",
+        "name": "迅雷Beta",
+        "kind": "attachment",
+        "version": "",
+        "size": "28.2 MB",
+        "category": "签名与安装",
+        "summary": "妈呀，终于找到一个签名不闪退的迅雷了。我刚签名的时候改了图标，你们再去用喵喵签自定义修改",
+        "photo": "",
+        "date": "2022-11-14T10:53:43+00:00",
+        "post": "abcios/64",
+        "posts": [
+          "abcios/64"
+        ]
+      },
+      {
+        "file": "TrollInstaller.ipa",
+        "name": "TrollInstaller",
+        "kind": "attachment",
+        "version": "",
+        "size": "647.7 KB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-09-30T18:11:53+00:00",
+        "post": "Planbreak/1034",
+        "posts": [
+          "Planbreak/1034"
+        ]
+      },
+      {
+        "file": "Filza_3.9.6.ipa",
+        "name": "Filza",
+        "kind": "attachment",
+        "version": "3.9.6",
+        "size": "13.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-09-28T07:25:58+00:00",
+        "post": "Planbreak/1033",
+        "posts": [
+          "Planbreak/1033"
+        ]
+      },
+      {
+        "file": "Taurine-1.1.6.ipa",
+        "name": "Taurine",
+        "kind": "attachment",
+        "version": "1.1.6",
+        "size": "30.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-07-17T12:41:09+00:00",
+        "post": "Planbreak/1004",
+        "posts": [
+          "Planbreak/1004"
+        ]
+      },
+      {
+        "file": "Taurine_1.1.5.ipa",
+        "name": "Taurine",
+        "kind": "attachment",
+        "version": "1.1.5",
+        "size": "31.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-07-05T03:54:33+00:00",
+        "post": "Planbreak/1000",
+        "posts": [
+          "Planbreak/1000"
+        ]
+      },
+      {
+        "file": "Clash Of Clan Hack.ipa",
+        "name": "Clash Of Clan Hack",
+        "kind": "attachment",
+        "version": "",
+        "size": "372.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-06-22T13:07:30+00:00",
+        "post": "fileipa/10",
+        "posts": [
+          "fileipa/10"
+        ]
+      },
+      {
+        "file": "Subway Surfers Mod.ipa",
+        "name": "Subway Surfers Mod",
+        "kind": "attachment",
+        "version": "",
+        "size": "152 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-06-22T09:21:51+00:00",
+        "post": "fileipa/9",
+        "posts": [
+          "fileipa/9"
+        ]
+      },
+      {
+        "file": "E-Sign.ipa",
+        "name": "E-Sign",
+        "kind": "attachment",
+        "version": "",
+        "size": "5.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-06-22T07:59:24+00:00",
+        "post": "fileipa/6",
+        "posts": [
+          "fileipa/6"
+        ]
+      },
+      {
+        "file": "Taurine-1.1.3.ipa",
+        "name": "Taurine",
+        "kind": "attachment",
+        "version": "1.1.3",
+        "size": "31.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-03-20T11:48:39+00:00",
+        "post": "Planbreak/989",
+        "posts": [
+          "Planbreak/989"
+        ]
+      },
+      {
+        "file": "Odyssey-1.4.2.ipa",
+        "name": "Odyssey",
+        "kind": "attachment",
+        "version": "1.4.2",
+        "size": "25.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-02-18T15:12:12+00:00",
+        "post": "Planbreak/973",
+        "posts": [
+          "Planbreak/973"
+        ]
+      },
+      {
+        "file": "Taurine-1.1.2.ipa",
+        "name": "Taurine",
+        "kind": "attachment",
+        "version": "1.1.2",
+        "size": "31.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2022-02-18T14:19:44+00:00",
+        "post": "Planbreak/972",
+        "posts": [
+          "Planbreak/972"
+        ]
+      },
+      {
+        "file": "unc0ver_Release_8.0.2.ipa",
+        "name": "unc0ver_Release",
+        "kind": "attachment",
+        "version": "8.0.2",
+        "size": "52 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2021-12-31T00:53:30+00:00",
+        "post": "Planbreak/951",
+        "posts": [
+          "Planbreak/951"
+        ]
+      },
+      {
+        "file": "Tapsi Driver_2.11.0.ipa",
+        "name": "Tapsi Driver",
+        "kind": "attachment",
+        "version": "2.11.0",
+        "size": "46.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2021-01-16T16:13:31+00:00",
+        "post": "ipastore_ir/2866",
+        "posts": [
+          "ipastore_ir/2866"
+        ]
+      },
+      {
+        "file": "Snapp Driver_3.7.2.ipa",
+        "name": "Snapp Driver",
+        "kind": "attachment",
+        "version": "3.7.2",
+        "size": "28.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2021-01-16T16:12:18+00:00",
+        "post": "ipastore_ir/2859",
+        "posts": [
+          "ipastore_ir/2859"
+        ]
+      },
+      {
+        "file": "Divar_8.1.0.ipa",
+        "name": "Divar",
+        "kind": "attachment",
+        "version": "8.1.0",
+        "size": "47.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2021-01-16T16:02:05+00:00",
+        "post": "ipastore_ir/2853",
+        "posts": [
+          "ipastore_ir/2853"
+        ]
+      },
+      {
+        "file": "Digikala_2.4.5.ipa",
+        "name": "Digikala",
+        "kind": "attachment",
+        "version": "2.4.5",
+        "size": "30.6 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2021-01-16T15:59:46+00:00",
+        "post": "ipastore_ir/2847",
+        "posts": [
+          "ipastore_ir/2847"
+        ]
+      },
+      {
+        "file": "Snapp Driver_3.6.3.ipa",
+        "name": "Snapp Driver",
+        "kind": "attachment",
+        "version": "3.6.3",
+        "size": "28.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2021-01-01T19:24:02+00:00",
+        "post": "ipastore_ir/2838",
+        "posts": [
+          "ipastore_ir/2838"
+        ]
+      },
+      {
+        "file": "Sepah Bank_7.1.7.ipa",
+        "name": "Sepah Bank",
+        "kind": "attachment",
+        "version": "7.1.7",
+        "size": "33.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2020-12-31T19:13:08+00:00",
+        "post": "ipastore_ir/2831",
+        "posts": [
+          "ipastore_ir/2831"
+        ]
+      },
+      {
+        "file": "IDPay_3.1.1.ipa",
+        "name": "IDPay",
+        "kind": "attachment",
+        "version": "3.1.1",
+        "size": "12.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2020-12-31T17:03:35+00:00",
+        "post": "ipastore_ir/2824",
+        "posts": [
+          "ipastore_ir/2824"
+        ]
+      },
+      {
+        "file": "Hamrah Sandogh_1.3.0.ipa",
+        "name": "Hamrah Sandogh",
+        "kind": "attachment",
+        "version": "1.3.0",
+        "size": "21.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2020-12-31T16:47:25+00:00",
+        "post": "ipastore_ir/2814",
+        "posts": [
+          "ipastore_ir/2814"
+        ]
+      },
+      {
+        "file": "Hamrah Bam Melli_3.0.2.ipa",
+        "name": "Hamrah Bam Melli",
+        "kind": "attachment",
+        "version": "3.0.2",
+        "size": "30.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2020-12-31T16:42:14+00:00",
+        "post": "ipastore_ir/2806",
+        "posts": [
+          "ipastore_ir/2806"
+        ]
+      },
+      {
+        "file": "Mencherz_3.4.5.ipa",
+        "name": "Mencherz",
+        "kind": "attachment",
+        "version": "3.4.5",
+        "size": "64.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2020-12-31T16:39:18+00:00",
+        "post": "ipastore_ir/2796",
+        "posts": [
+          "ipastore_ir/2796"
+        ]
+      },
+      {
+        "file": "Setareh Avval_1.9.1.ipa",
+        "name": "Setareh Avval",
+        "kind": "attachment",
+        "version": "1.9.1",
+        "size": "28.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2020-12-05T09:47:18+00:00",
+        "post": "ipastore_ir/2788",
+        "posts": [
+          "ipastore_ir/2788"
+        ]
+      },
+      {
+        "file": "Mellat Bank_1.1.5.ipa",
+        "name": "Mellat Bank",
+        "kind": "attachment",
+        "version": "1.1.5",
+        "size": "41.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2020-12-03T19:22:11+00:00",
+        "post": "ipastore_ir/2782",
+        "posts": [
+          "ipastore_ir/2782"
+        ]
+      },
+      {
+        "file": "Tapsi Driver_2.10.4.ipa",
+        "name": "Tapsi Driver",
+        "kind": "attachment",
+        "version": "2.10.4",
+        "size": "47.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2020-12-03T19:20:43+00:00",
+        "post": "ipastore_ir/2775",
+        "posts": [
+          "ipastore_ir/2775"
+        ]
+      },
+      {
+        "file": "Snapp_5.5.4.ipa",
+        "name": "Snapp",
+        "kind": "attachment",
+        "version": "5.5.4",
+        "size": "34.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2020-12-03T19:19:35+00:00",
+        "post": "ipastore_ir/2768",
+        "posts": [
+          "ipastore_ir/2768"
+        ]
+      },
+      {
+        "file": "Snapp Driver_3.6.2.ipa",
+        "name": "Snapp Driver",
+        "kind": "attachment",
+        "version": "3.6.2",
+        "size": "29 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2020-12-03T19:17:57+00:00",
+        "post": "ipastore_ir/2762",
+        "posts": [
+          "ipastore_ir/2762"
         ]
       }
     ],
@@ -4083,8 +7939,8 @@
         "messages": 71,
         "matches": 1,
         "adsFiltered": 0,
-        "rightsFiltered": 1,
-        "ipaCount": 35,
+        "rightsFiltered": 3,
+        "ipaCount": 43,
         "documents": 58,
         "hidden": 0,
         "captions": 71,
@@ -4107,8 +7963,8 @@
         "messages": 71,
         "matches": 1,
         "adsFiltered": 0,
-        "rightsFiltered": 1,
-        "ipaCount": 13,
+        "rightsFiltered": 6,
+        "ipaCount": 21,
         "documents": 32,
         "hidden": 0,
         "captions": 63,
@@ -4118,6 +7974,522 @@
       },
       {
         "channel": "iOS_TrollStore",
+        "state": "unavailable",
+        "messages": 0,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "reason": "redirect"
+      },
+      {
+        "channel": "abcios",
+        "state": "ok",
+        "messages": 92,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 15,
+        "ipaCount": 26,
+        "documents": 43,
+        "hidden": 0,
+        "captions": 81,
+        "pages": 5,
+        "partial": false,
+        "candidates": [
+          "fanyuecheng/pica"
+        ]
+      },
+      {
+        "channel": "iosjumo",
+        "state": "ok",
+        "messages": 57,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 57,
+        "ipaCount": 0,
+        "documents": 57,
+        "hidden": 0,
+        "captions": 57,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "iparxwy",
+        "state": "ok",
+        "messages": 50,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 3,
+        "ipaCount": 4,
+        "documents": 41,
+        "hidden": 0,
+        "captions": 47,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "ibilibili",
+        "state": "ok",
+        "messages": 92,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 1,
+        "ipaCount": 0,
+        "documents": 1,
+        "hidden": 0,
+        "captions": 90,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "tossichannel",
+        "state": "ok",
+        "messages": 94,
+        "matches": 0,
+        "adsFiltered": 1,
+        "rightsFiltered": 1,
+        "ipaCount": 1,
+        "documents": 1,
+        "hidden": 0,
+        "captions": 93,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "link_hyrule_channel",
+        "state": "ok",
+        "messages": 77,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 2,
+        "ipaCount": 0,
+        "documents": 0,
+        "hidden": 0,
+        "captions": 73,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "iokhk",
+        "state": "ok",
+        "messages": 98,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 2,
+        "ipaCount": 1,
+        "documents": 1,
+        "hidden": 0,
+        "captions": 81,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "wxfx8",
+        "state": "unavailable",
+        "messages": 0,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "reason": "redirect"
+      },
+      {
+        "channel": "jianjiaoPD",
+        "state": "ok",
+        "messages": 100,
+        "matches": 1,
+        "adsFiltered": 2,
+        "rightsFiltered": 5,
+        "ipaCount": 0,
+        "documents": 2,
+        "hidden": 0,
+        "captions": 100,
+        "pages": 5,
+        "partial": false,
+        "candidates": [
+          "juzinailao/xmgo",
+          "teikengstudio/xmplus",
+          "yfgqh/gitvault"
+        ]
+      },
+      {
+        "channel": "iapps",
+        "state": "ok",
+        "messages": 100,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 4,
+        "documents": 14,
+        "hidden": 0,
+        "captions": 100,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "IPAOMTK",
+        "state": "ok",
+        "messages": 99,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 2,
+        "ipaCount": 1,
+        "documents": 1,
+        "hidden": 0,
+        "captions": 99,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "ipahubdl",
+        "state": "unavailable",
+        "messages": 0,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "reason": "redirect"
+      },
+      {
+        "channel": "iOS_Programs",
+        "state": "unavailable",
+        "messages": 0,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "reason": "redirect"
+      },
+      {
+        "channel": "ipacentral",
+        "state": "ok",
+        "messages": 3,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 0,
+        "documents": 0,
+        "hidden": 0,
+        "captions": 3,
+        "pages": 1,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "lPAUniverse",
+        "state": "ok",
+        "messages": 100,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 0,
+        "documents": 0,
+        "hidden": 0,
+        "captions": 100,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "HIZ_IPA_IOS",
+        "state": "unavailable",
+        "messages": 0,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "reason": "redirect"
+      },
+      {
+        "channel": "theipabox",
+        "state": "ok",
+        "messages": 100,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 4,
+        "ipaCount": 11,
+        "documents": 11,
+        "hidden": 0,
+        "captions": 100,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "appbankRU",
+        "state": "ok",
+        "messages": 88,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 17,
+        "documents": 18,
+        "hidden": 0,
+        "captions": 80,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "ipaworldd",
+        "state": "ok",
+        "messages": 95,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 56,
+        "documents": 58,
+        "hidden": 0,
+        "captions": 95,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "ipswguru",
+        "state": "ok",
+        "messages": 95,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 2,
+        "ipaCount": 0,
+        "documents": 0,
+        "hidden": 0,
+        "captions": 95,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "amaryt",
+        "state": "ok",
+        "messages": 67,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 11,
+        "documents": 10,
+        "hidden": 0,
+        "captions": 53,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "ipafire",
+        "state": "ok",
+        "messages": 99,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 30,
+        "documents": 31,
+        "hidden": 0,
+        "captions": 97,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "appsiphone1",
+        "state": "ok",
+        "messages": 85,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 0,
+        "documents": 1,
+        "hidden": 0,
+        "captions": 82,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "jtisvn",
+        "state": "unavailable",
+        "messages": 0,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "reason": "redirect"
+      },
+      {
+        "channel": "trollersteamvn",
+        "state": "ok",
+        "messages": 66,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 1,
+        "ipaCount": 40,
+        "documents": 37,
+        "hidden": 0,
+        "captions": 64,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "ipastore_ir",
+        "state": "ok",
+        "messages": 30,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 15,
+        "documents": 15,
+        "hidden": 0,
+        "captions": 15,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "IPA_FILES_IOSs",
+        "state": "ok",
+        "messages": 5,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 1,
+        "documents": 1,
+        "hidden": 0,
+        "captions": 4,
+        "pages": 1,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "fileipa",
+        "state": "ok",
+        "messages": 14,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 7,
+        "documents": 5,
+        "hidden": 0,
+        "captions": 13,
+        "pages": 1,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "Planbreak",
+        "state": "ok",
+        "messages": 98,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 10,
+        "documents": 36,
+        "hidden": 0,
+        "captions": 93,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "appleAppsir",
+        "state": "ok",
+        "messages": 76,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 0,
+        "documents": 0,
+        "hidden": 0,
+        "captions": 76,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "ios778",
+        "state": "ok",
+        "messages": 81,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 3,
+        "ipaCount": 13,
+        "documents": 23,
+        "hidden": 0,
+        "captions": 64,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "Helper_iOS",
+        "state": "ok",
+        "messages": 94,
+        "matches": 3,
+        "adsFiltered": 0,
+        "rightsFiltered": 5,
+        "ipaCount": 0,
+        "documents": 0,
+        "hidden": 0,
+        "captions": 91,
+        "pages": 5,
+        "partial": false,
+        "candidates": [
+          "huamidev/gestaltx",
+          "jailbreakdotparty/erosion",
+          "lnpandy/nx2apple",
+          "mengangs/ipadn",
+          "re13orn/ipa-decrypt"
+        ]
+      },
+      {
+        "channel": "iosboom3",
+        "state": "ok",
+        "messages": 99,
+        "matches": 2,
+        "adsFiltered": 0,
+        "rightsFiltered": 1,
+        "ipaCount": 0,
+        "documents": 0,
+        "hidden": 0,
+        "captions": 97,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "SultanModsiOS",
+        "state": "ok",
+        "messages": 100,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 0,
+        "documents": 0,
+        "hidden": 0,
+        "captions": 100,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "zamanraheem",
+        "state": "ok",
+        "messages": 97,
+        "matches": 0,
+        "adsFiltered": 0,
+        "rightsFiltered": 0,
+        "ipaCount": 0,
+        "documents": 0,
+        "hidden": 0,
+        "captions": 96,
+        "pages": 5,
+        "partial": false,
+        "candidates": []
+      },
+      {
+        "channel": "tokermodipa",
         "state": "unavailable",
         "messages": 0,
         "matches": 0,
