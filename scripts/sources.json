@@ -60,18 +60,6 @@
     "description": "轻量的第三方哔哩哔哩视频客户端。"
   },
   {
-    "repo": "miyiwi/BiliPure",
-    "name": "BiliPure",
-    "category": "影音播放",
-    "description": "使用 Flutter 开发的第三方哔哩哔哩客户端。"
-  },
-  {
-    "repo": "hunixcode/jellify",
-    "name": "Jellify",
-    "category": "音乐播放",
-    "description": "连接自己的 Jellyfin 服务器，浏览并播放音乐库。"
-  },
-  {
     "repo": "silentprovider423/HomeRoll",
     "name": "HomeRoll",
     "category": "照片管理",
@@ -102,76 +90,16 @@
     "description": "浏览本地音频文件并管理播放列表。"
   },
   {
-    "repo": "GimGyumin/Luma-Music",
-    "name": "Luma Music",
-    "category": "音乐播放",
-    "description": "浏览和播放音乐的移动客户端。"
-  },
-  {
     "repo": "GopeedLab/gopeed",
     "name": "Gopeed",
     "category": "文件管理",
     "description": "管理文件下载任务，查看下载进度。"
   },
   {
-    "repo": "lollipopkit/flutter_server_box",
-    "name": "ServerBox",
-    "category": "开发工具",
-    "description": "在移动设备上查看自己服务器的运行状态。"
-  },
-  {
     "repo": "LinwoodDev/Butterfly",
     "name": "Butterfly",
     "category": "效率办公",
     "description": "用手写、绘图和文字记录笔记。"
-  },
-  {
-    "repo": "Anuken/Mindustry",
-    "name": "Mindustry",
-    "category": "游戏娱乐",
-    "description": "建造生产线、布局防御设施和管理资源。"
-  },
-  {
-    "repo": "KRTirtho/spotube",
-    "name": "Spotube",
-    "category": "音乐播放",
-    "description": "跨平台音乐播放器，可浏览歌单和音乐收藏。"
-  },
-  {
-    "repo": "anandnet/Harmony-Music",
-    "name": "Harmony Music",
-    "category": "音乐播放",
-    "description": "跨平台音乐播放器，支持管理歌单。"
-  },
-  {
-    "repo": "AppFlowy-IO/AppFlowy",
-    "name": "AppFlowy",
-    "category": "效率办公",
-    "description": "整理文档、任务和项目看板。"
-  },
-  {
-    "repo": "immich-app/immich",
-    "name": "Immich",
-    "category": "照片管理",
-    "description": "连接自建 Immich 服务，备份和浏览个人照片与视频。"
-  },
-  {
-    "repo": "KaringX/karing",
-    "name": "Karing",
-    "category": "网络工具",
-    "description": "管理网络配置和连接规则。"
-  },
-  {
-    "repo": "xiaoyaocz/dart_simple_live",
-    "name": "Simple Live",
-    "category": "影音播放",
-    "description": "在一个界面中浏览直播平台与收藏的直播间。"
-  },
-  {
-    "repo": "jellyfin/jellyfin-expo",
-    "name": "Jellyfin Mobile",
-    "category": "影音播放",
-    "description": "连接个人 Jellyfin 媒体服务器，播放电影和剧集。"
   },
   {
     "repo": "Predidit/oneAnime",
