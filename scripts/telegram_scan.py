@@ -9,34 +9,111 @@ CHANNELS=['ae86_ok','ae86_ios','iosrxwy','iOS_TrollStore']
 ADS=re.compile(r'广告合作|广告投放|广告位招租|商务合作|商务推广|有偿推广|付费推广|赞助广告|代理招商|招代理|推广返佣|开户链接|注册返利|充值返利|博彩|赌场|体育投注|接广告|广告联系|推广链接|赞助商[:：]|(?:^|\s)[#＃]广告(?:\s|$)|\b(?:paid promotion|sponsored post|advertise with us|affiliate link|casino|sports betting)\b',re.I)
 UNAUTHORIZED=re.compile(r'内购破解|破解付费|付费破解|解锁会员|解锁付费|付费解锁|盗版|盗版激活码|premium unlocked|pirated|cracked paid',re.I)
 def rejection(post):
-    text=' '.join(post['text'])
+    text=' '.join(post['text']+post.get('file',[]))
     if ADS.search(text):return 'ad'
     if UNAUTHORIZED.search(text):return 'rights'
     return ''
 class Preview(HTMLParser):
+    fields={'tgme_widget_message_text':'text','tgme_widget_message_document_title':'file',
+            'tgme_widget_message_document_extra':'size','tgme_widget_message_document_size':'size'}
     def __init__(self,channel):
         super().__init__(convert_charrefs=True)
-        self.channel=channel;self.posts=[];self.post=None;self.depth=0;self.text_depth=0
+        self.channel=channel
+        self.posts=[]
+        self.post=None
+        self.stack=[]
     def handle_starttag(self,tag,attrs):
-        a=dict(attrs);classes=a.get('class','').split()
+        a=dict(attrs)
+        classes=(a.get('class') or '').split()
+        if self.post is None:
+            if tag!='div' or 'tgme_widget_message' not in classes:return
+            p=a.get('data-post') or ''
+            if not re.fullmatch(re.escape(self.channel)+r'/[0-9]{1,16}',p,re.I):return
+            self.post=dict(id=p,text=[],links=[],file=[],size=[],photo='',date='',hidden=False)
+            self.stack=[]
         if tag=='div':
-            if self.post is None and 'tgme_widget_message' in classes:
-                p=a.get('data-post','')
-                if re.fullmatch(re.escape(self.channel)+r'/[0-9]+',p,re.I):
-                    self.post={'id':p,'text':[],'links':[]};self.depth=1;self.text_depth=0
-                return
-            if self.post is not None:
-                self.depth+=1
-                if 'tgme_widget_message_text' in classes:self.text_depth=self.depth
-        if self.post is not None and self.text_depth and tag=='a' and a.get('href'):
-            self.post['links'].append(a['href'])
+            field=next((self.fields[c] for c in classes if c in self.fields),None)
+            self.stack.append(field or (self.stack[-1] if self.stack else None))
+        if any('unsupported' in c or c=='tgme_widget_message_error' for c in classes):
+            self.post['hidden']=True
+        if tag=='time' and a.get('datetime'):
+            self.post['date']=a['datetime'][:32]
+        if any(c in classes for c in ('tgme_widget_message_photo_wrap','tgme_widget_message_document_thumb','tgme_widget_message_document_icon')):
+            m=re.search(r"""url\(['"]?(https://cdn[0-9]+\.telesco\.pe/[^'"()\s]+)""",a.get('style') or '')
+            if m:self.post['photo']=m[1][:1000]
+        if self.stack and self.stack[-1]=='text':
+            if tag=='a' and a.get('href'):self.post['links'].append(a['href'])
+            if tag=='br':self.post['text'].append('\n')
     def handle_endtag(self,tag):
         if self.post is None or tag!='div':return
-        if self.depth==self.text_depth:self.text_depth=0
-        self.depth-=1
-        if self.depth==0:self.posts.append(self.post);self.post=None
+        self.stack.pop()
+        if not self.stack:
+            self.posts.append(self.post)
+            self.post=None
     def handle_data(self,s):
-        if self.post is not None and self.text_depth:self.post['text'].append(s)
+        if self.post and self.stack and self.stack[-1]:
+            self.post[self.stack[-1]].append(s)
+
+def category(text):
+    for pattern,label in [('音乐|播放器音频|music|音频','音乐播放'),('漫画|阅读|小说|reader','阅读工具'),
+        ('模拟器|emulator','游戏模拟器'),('游戏|game','游戏娱乐'),('视频|影视|追剧|直播|哔哩|影音','影音播放'),
+        ('相册|相机|修图|照片','照片管理'),('文件|下载器|解压','文件管理'),('聊天|微信|QQ|社交','社交通讯'),
+        ('笔记|文档|办公','效率办公'),('签名|侧载','签名与安装')]:
+        if re.search(pattern,text,re.I):return label
+    return '其他应用'
+
+def metadata(post):
+    if rejection(post):return []
+    text=''.join(post['text']).strip()
+    doc=''.join(post.get('file',[])).strip()
+    size=''.join(post.get('size',[]))
+    files=[]
+    if doc.lower().endswith('.ipa'):
+        files=[(doc,'attachment')]
+    else:
+        for href in post['links']:
+            try:
+                path=urllib.parse.unquote(urllib.parse.urlsplit(href).path)
+            except ValueError:continue
+            if path.lower().endswith('.ipa'):files.append((path.split('/')[-1],'link'))
+        if not files:
+            files=[(x,'caption') for x in re.findall(r'(?<![\w/])([\w+().@-]{2,110}\.ipa)(?!\w)',text,re.I)]
+    output=[]
+    for filename,kind in files[:8]:
+        if len(filename)>150 or re.search(r'[/\\\x00-\x1f\u202a-\u202e\u2066-\u2069]',filename):continue
+        stem=filename[:-4].strip()
+        if not stem or not re.search(r'\w',stem):continue
+        m=re.search(r'(?i)(?:^|[\s_\-\[(]|[a-z](?=v\d))v?(\d{1,4}(?:\.\d+){1,4})(?![.\d])',stem)
+        version=m[1] if m else ''
+        if not version:
+            ver=re.search(r'(?i)(?:版本(?:号)?|version|\bv)\s*[:：]?\s*v?(\d+(?:\.\d+){1,4})',text)
+            if ver:version=ver[1]
+        title=stem[:m.start(1)].rstrip(' _-([') if m else stem
+        if m and title.lower().endswith('v'):title=title[:-1].rstrip(' _-([')
+        size_match=re.search(r'(?i)\d+(?:[.,]\d+)?\s*[KMG]i?B\b',size or text)
+        summary=''
+        for line in text.splitlines():
+            if re.match(r'^\s*(?:软件|应用|功能)?(?:介绍|简介|描述|说明)\s*[:：]',line):
+                summary=line.split('：',1)[-1] if '：' in line else line.split(':',1)[-1]
+                summary=re.split(r'https?://|@|t\.me/',summary)[0].strip()[:80]
+                break
+        output.append(dict(file=filename,name=title or stem,kind=kind,version=version,
+             size=size_match[0] if size_match else '',category=category(stem+' '+text[:240]),
+             summary=summary,photo=post.get('photo',''),date=post.get('date',''),post=post['id']))
+    return output
+
+def aggregate(rows):
+    unique={}
+    for row in sorted(rows,key=lambda r:r['date'],reverse=True):
+        key=(row['file'].casefold(),row['version'])
+        if key not in unique:unique[key]={**row,'posts':[]}
+        entry=unique[key]
+        if row['post'] not in entry['posts']:entry['posts'].append(row['post'])
+        if row['kind']=='attachment':entry['kind']='attachment'
+        for name in ('size','summary','photo'):
+            if not entry[name]:entry[name]=row[name]
+    return list(unique.values())
+
 def canonical(s):
     try:
         u=urllib.parse.urlsplit(s)
@@ -69,7 +146,7 @@ def match(posts,apps):
     return matched
 def fetch(channel,before=None):
     target='https://t.me/s/'+channel+('?before='+str(before) if before else '')
-    req=urllib.request.Request(target,headers={'User-Agent':'Mozilla/5.0 IPA-Hub/1.6'})
+    req=urllib.request.Request(target,headers={'User-Agent':'Mozilla/5.0 IPA-Hub/2.1'})
     with urllib.request.urlopen(req,timeout=12) as r:
         if canonical(r.geturl()).lower()!=target.split('?')[0].lower():raise ValueError('unexpected preview redirect')
         raw=r.read(3000001)
@@ -123,12 +200,16 @@ def candidates(posts,apps):
 def scan():
     data=json.loads(OUT.read_text());apps=data.get('apps',[])
     for a in apps:a.pop('telegramSources',None)
-    statuses=[]
+    statuses=[];records=[]
     for channel in CHANNELS:
         st={'channel':channel,'state':'unavailable','messages':0,'matches':0,'adsFiltered':0,'rightsFiltered':0}
         try:
             posts,pages,partial=history(channel)
             found=match(posts,apps)
+            items=[row for post in posts for row in metadata(post)]
+            records.extend(items)
+            st.update(ipaCount=len(aggregate(items)),documents=sum(bool(p.get('file')) for p in posts),
+                      hidden=sum(bool(p.get('hidden')) for p in posts),captions=sum(bool(p['text']) for p in posts))
             st.update(pages=pages,partial=partial,candidates=candidates(posts,apps))
             for a in apps:
                 if a['id'] in found:a.setdefault('telegramSources',[]).append(channel)
@@ -137,7 +218,7 @@ def scan():
             st['reason']='redirect' if 'redirect' in str(ex) else 'empty' if 'no readable' in str(ex) else 'network'
             print(channel,'public preview unavailable:',type(ex).__name__)
         statuses.append(st)
-    data['telegram']={'checked':datetime.datetime.now(datetime.timezone.utc).isoformat(),'mode':'official-link-match','channels':statuses}
+    data['telegram']={'checked':datetime.datetime.now(datetime.timezone.utc).isoformat(),'mode':'preview-metadata','records':aggregate(records),'channels':statuses}
     OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 def test():
     p=Preview('ae86_ios')
@@ -164,6 +245,14 @@ def test():
     assert candidates([sample,sample],apps)==['new/app']
     assert candidates([dict(sample,text=['#广告 IPA'])],apps)==[]
     assert official_match(apps[0],sample['links'][-1])
+    parser=Preview('demo')
+    parser.feed("""<div class="tgme_widget_message" data-post="demo/6"><a><div class="tgme_widget_message_document_title">Music Box_v2.3.1.ipa</div><div class="tgme_widget_message_document_extra">13.4 MB</div></a><div class="tgme_widget_message_text">音乐<br>简介：离线音乐播放器</div><time datetime="2026-01-01T00:00:00+00:00"></time></div>""")
+    item=metadata(parser.posts[0])[0]
+    assert (item['version'],item['size'],item['name'],item['category'],item['summary'])==('2.3.1','13.4 MB','Music Box','音乐播放','离线音乐播放器')
+    assert len(aggregate([item,dict(item,post='x/5')])[0]['posts'])==2
+    assert not metadata(dict(parser.posts[0],text=['广告合作']))
+    assert not metadata(dict(parser.posts[0],file=['other.jpg'],text=['just IPA']))
+    assert metadata(dict(parser.posts[0],file=[],text=['Demo_1.2.ipa']))[0]['kind']=='caption'
     print('Telegram preview parser, ad separation and official-source tests passed')
 if __name__=='__main__':
     test() if '--self-test' in sys.argv else scan()
