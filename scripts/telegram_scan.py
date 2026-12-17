@@ -11,7 +11,7 @@ abcios iosjumo iparxwy ibilibili tossichannel link_hyrule_channel iokhk wxfx8 ji
 iapps IPAOMTK ipahubdl iOS_Programs ipacentral lPAUniverse HIZ_IPA_IOS theipabox
 appbankRU ipaworldd ipswguru amaryt ipafire appsiphone1 jtisvn trollersteamvn
 ipastore_ir IPA_FILES_IOSs fileipa Planbreak appleAppsir ios778 Helper_iOS
-iosboom3 SultanModsiOS zamanraheem tokermodipa""".split()
+iosboom3 SultanModsiOS zamanraheem tokermodipa helloworld_1024""".split()
 ADS=re.compile(r'广告合作|广告投放|广告位招租|商务合作|商务推广|有偿推广|付费推广|赞助广告|代理招商|招代理|推广返佣|开户链接|注册返利|充值返利|博彩|赌场|体育投注|接广告|广告联系|推广链接|赞助商[:：]|(?:^|\s)[#＃]广告(?:\s|$)|\b(?:paid promotion|sponsored post|advertise with us|affiliate link|casino|sports betting)\b',re.I)
 UNAUTHORIZED=re.compile(r'内购破解|破解付费|付费破解|解锁会员|解锁付费|付费解锁|盗版|盗版激活码|premium unlocked|pirated|cracked paid',re.I)
 def rejection(post):
