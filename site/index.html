@@ -23,15 +23,15 @@
 #tgDirect{width:18px;height:18px;accent-color:#2363de}
 .tgItem a.primary{color:white;background:#2456d4;padding:10px 16px;border-radius:14px;margin:4px 0}
 .tgItem small{display:block;margin:6px 0;overflow-wrap:anywhere}
-</style></head><body><header><div><div><h1>IPA 资源站</h1><small>IPA HUB / V2.2</small></div><button id="refresh">刷新资源</button></div></header><main><section class="hero"><small>IPA HUB　/　多源目录</small><h2>探索 iOS 应用</h2><p>按来源浏览，查看版本记录和开发者下载链接。</p><div id="metrics"></div><p id="status" class="muted" role="status">正在读取目录…</p></section><details class="note" id="sources"><summary>查看同步来源与下载检查</summary><div id="report"></div></details><section id="tgBox">
+@media(max-width:600px){#tgTools{grid-template-columns:minmax(0,1fr)}#tgChannel{width:100%}}</style></head><body><header><div><div><h1>IPA 资源站</h1><small>IPA HUB / V2.3</small></div><button id="refresh">刷新资源</button></div></header><main><section class="hero"><small>IPA HUB　/　多源目录</small><h2>探索 iOS 应用</h2><p>按来源浏览，查看版本记录和开发者下载链接。</p><div id="metrics"></div><p id="status" class="muted" role="status">正在读取目录…</p></section><details class="note" id="sources"><summary>查看同步来源与下载检查</summary><div id="report"></div></details><section id="tgBox">
  <div class="row"><h3>频道 IPA 线索</h3><small id="tgTotal">读取中…</small></div>
  <p class="muted">下载使用开发者发布的 IPA，可能与频道附件不同。没有对应版本时可查看站内其他版本。</p>
  <details id="tgBrowse"><summary>浏览频道记录</summary>
- <label class="onlyDirect"><input type="checkbox" id="tgDirect"> 只看可直下的版本</label><div id="tgTools"><input type="search" id="tgSearch" placeholder="搜索文件名或版本" aria-label="搜索频道文件"><select id="tgChannel" aria-label="选择频道"></select><select id="tgCategory" aria-label="频道分类"></select></div>
+ <label class="onlyDirect"><input type="checkbox" id="tgDirect"> 只看可直下的版本</label><div id="tgTools"><input type="search" id="tgSearch" placeholder="搜索文件名、版本或频道" aria-label="搜索频道文件"><select id="tgChannel" aria-label="选择频道"></select><select id="tgCategory" aria-label="频道分类"></select></div>
  <p id="tgResults" role="status" class="muted"></p><div id="tgItems"></div><button id="tgMore">加载更多</button>
  </details>
 </section>
-<details class="note tgpanel"  id="tgPanel"><summary>Telegram 频道同步 <span id="tgCount">读取中…</span></summary><p>每个频道最多读取 5 页公开消息。待核对项目仅供查看名称，下载区只提供已收录的开发者链接。</p><div id="telegramStatus">尚未同步</div></details><select id="source" aria-label="按来源筛选"><option value="">全部来源</option></select><div class="search"><input id="search" type="search" placeholder="搜索应用、开发者、频道" aria-label="搜索应用"><select id="sort" aria-label="排序"><option value="new">最近更新</option><option value="name">应用名称</option><option value="size">文件大小</option></select></div><nav class="filters" id="filters" aria-label="分类"></nav><div class="row"><h3>应用资源</h3><small id="count"></small></div><div class="grid" id="grid"></div><div class="note">本站仅索引开发者公开允许获取的应用，不托管 IPA 文件，不提供破解或付费解锁资源。下载不等于安装，需按照开发者说明合法签名。本站未检验 IPA 内容，不保证设备兼容性。<br><a href="https://altstore.io/">AltStore 官网</a> · <a href="https://docs.getutm.app/installation/ios/">UTM 安装说明</a></div><footer>IPA HUB · 免费使用 · ipa.qqniu.cn · <a href="admin.html">来源管理</a></footer></main><dialog id="dialog"><div class="row"><h2 id="title">应用详情</h2><button id="close">关闭</button></div><div id="details"></div></dialog><script>
+<details class="note tgpanel"  id="tgPanel"><summary>Telegram 频道同步 <span id="tgCount">读取中…</span></summary><p>每个频道最多读取 5 页公开消息。部分外语名称使用中文译名或简称。待核对项目仅供查看名称，下载区只提供已收录的开发者链接。</p><div id="telegramStatus">尚未同步</div></details><select id="source" aria-label="按来源筛选"><option value="">全部来源</option></select><div class="search"><input id="search" type="search" placeholder="搜索应用、开发者、频道" aria-label="搜索应用"><select id="sort" aria-label="排序"><option value="new">最近更新</option><option value="name">应用名称</option><option value="size">文件大小</option></select></div><nav class="filters" id="filters" aria-label="分类"></nav><div class="row"><h3>应用资源</h3><small id="count"></small></div><div class="grid" id="grid"></div><div class="note">本站仅索引开发者公开允许获取的应用，不托管 IPA 文件，不提供破解或付费解锁资源。下载不等于安装，需按照开发者说明合法签名。本站未检验 IPA 内容，不保证设备兼容性。<br><a href="https://altstore.io/">AltStore 官网</a> · <a href="https://docs.getutm.app/installation/ios/">UTM 安装说明</a></div><footer>IPA HUB · 免费使用 · ipa.qqniu.cn · <a href="admin.html">来源管理</a></footer></main><dialog id="dialog"><div class="row"><h2 id="title">应用详情</h2><button id="close">关闭</button></div><div id="details"></div></dialog><script>
 'use strict';const $=id=>document.getElementById(id);let data={apps:[],status:[]},cat='全部',mode='all';function e(t,c,s){let x=document.createElement(t);if(c)x.className=c;if(s!==undefined)x.textContent=s;return x}function url(s){try{if(!s)return null;if(/^\/packages\/[a-f0-9]{64}\.(ipa|png)$/.test(s))return new URL(s,location.origin);let u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password?u:null}catch{return null}}const approvedRepos=new Set(["sidestore/sidestore","livecontainer/livecontainer","claration/feather","provenance-emu/provenance","hrydgard/ppsspp","xitrix/itorrent","ish-app/ish","lolendor/lbox","flyinghead/flycast","oatmealdome/dolphin-ios","jevonlipsey/pico-ios","thebaselab/codeapp","yattee/yattee","ventspew/openoriel","linroid/ketch","lukelefox/ninefin","pojavlauncherteam/pojavlauncher_ios","jellyfin/swiftfin","moonlight-stream/moonlight-ios"]);function allowed(a,v){
 if(v.linkState==='missing')return false;
 if(a.source==='本地存储')return /^\/packages\/[a-f0-9]{64}\.ipa$/.test(v.url);
@@ -53,7 +53,56 @@ function dashboard(){
  for(const key of Object.keys(states))report.append(e('span','muted',states[key]+' '+apps.filter(a=>(a.versions[0].linkState||'unknown')===key).length+'　'));
  for(const x of data.status||[])report.append(e('p','muted',x.name+' · '+({ok:'已同步',empty:'暂无正式版',cached:'使用上次缓存',failed:'读取失败'}[x.state]||x.state)));
 }
-function render(){let q=$('search').value.toLowerCase().trim(),s=$('sort').value;let arr=data.apps.filter(a=>(!$('source').value||a.source===$('source').value)&&(mode==='all'||(mode==='gh'?a.source.startsWith('GitHub: '):!a.source.startsWith('GitHub: ')&&a.source!=='本地存储'))&&(cat==='全部'||a.category===cat)&&[a.name,a.source,a.developer,a.description,a.descriptionZh,a.descriptionOriginal,...(a.telegramSources||[]),a.category].join(' ').toLowerCase().includes(q));arr.sort((a,b)=>s==='name'?a.name.localeCompare(b.name):s==='size'?b.versions[0].size-a.versions[0].size:(Date.parse(b.versions[0].date)||0)-(Date.parse(a.versions[0].date)||0));$('count').textContent=arr.length+' 款应用';$('grid').replaceChildren(...arr.map(card));if(!arr.length)$('grid').append(e('p','muted','暂无匹配资源，目录首次同步或来源暂时不可用时可稍后刷新。'))}function channelPackage(r){
+function render(){let q=$('search').value.toLowerCase().trim(),s=$('sort').value;let arr=data.apps.filter(a=>(!$('source').value||a.source===$('source').value)&&(mode==='all'||(mode==='gh'?a.source.startsWith('GitHub: '):!a.source.startsWith('GitHub: ')&&a.source!=='本地存储'))&&(cat==='全部'||a.category===cat)&&[a.name,a.source,a.developer,a.description,a.descriptionZh,a.descriptionOriginal,...(a.telegramSources||[]).map(channelLabel),a.category].join(' ').toLowerCase().includes(q));arr.sort((a,b)=>s==='name'?a.name.localeCompare(b.name):s==='size'?b.versions[0].size-a.versions[0].size:(Date.parse(b.versions[0].date)||0)-(Date.parse(a.versions[0].date)||0));$('count').textContent=arr.length+' 款应用';$('grid').replaceChildren(...arr.map(card));if(!arr.length)$('grid').append(e('p','muted','暂无匹配资源，目录首次同步或来源暂时不可用时可稍后刷新。'))}const channelNames={
+  "ae86_ok": "秋名山巨魔软件商店",
+  "ae86_ios": "秋名山巨魔俱乐部",
+  "iosrxwy": "iOS宝藏",
+  "ios_trollstore": "巨魔商店",
+  "abcios": "喵喵签：苹果iOS软件资源频道",
+  "iosjumo": "iOS 越狱巨魔玩家",
+  "iparxwy": "iOS破解与 TrollFools 插件",
+  "ibilibili": "可莉日常",
+  "tossichannel": "折腾搞机频道",
+  "link_hyrule_channel": "林克的频道",
+  "iokhk": "OKHK 资讯",
+  "wxfx8": "微信插件与 TrollFools",
+  "jianjiaopd": "秀儿の科技软件资源分享社",
+  "iapps": "iApps 应用库",
+  "ipaomtk": "IPAOMTK 资源库",
+  "ipahubdl": "iOS 实用工具库",
+  "ios_programs": "IPA 应用",
+  "ipacentral": "iOS 应用中心",
+  "lpauniverse": "IPA 宇宙商店",
+  "hiz_ipa_ios": "HIZ 苹果应用库",
+  "theipabox": "IPA 盒子",
+  "appbankru": "应用银行",
+  "ipaworldd": "IPA 世界",
+  "ipswguru": "IPSW 应用库",
+  "amaryt": "AMARYT 应用与游戏",
+  "ipafire": "IPA 火焰",
+  "appsiphone1": "苹果手机应用",
+  "jtisvn": "JTISVN 软件源",
+  "trollersteamvn": "越南巨魔商店",
+  "ipastore_ir": "伊朗 IPA 商店",
+  "ipa_files_ioss": "iOS 安装包资源",
+  "fileipa": "IPA 文件库",
+  "planbreak": "越狱资讯 Planbreak",
+  "appleappsir": "苹果应用商店资讯",
+  "ios778": "苹果手机教程",
+  "helper_ios": "iOS 小助手",
+  "iosboom3": "iOS Boom 资讯",
+  "sultanmodsios": "苏丹苹果应用资讯",
+  "zamanraheem": "扎曼手机应用",
+  "tokermodipa": "Toker 应用库",
+  "helloworld_1024": "HW · 資源分享"
+};
+function channelTitle(id){
+ const key=id.toLowerCase();
+ const current=data.telegram?.channels?.find(c=>c.channel.toLowerCase()===key)?.title;
+ return current||channelNames[key]||'@'+id;
+}
+function channelLabel(id){const title=channelTitle(id);return title==='@'+id?title:title+' @'+id}
+function channelPackage(r){
  const byName={'lilite':'liuliuya2333/lilite','reynard':'minh-ton/reynard-browser','cilicili':'rone89/cilicili','wqfiles':'kolbicz/wqfiles','bilisail':'ckopoer/bilisail','ninebotdash':'zyfzsi/ninebotdash'};
  const key=r.name.trim().toLowerCase();
  const apps=data.apps.filter(a=>a.source.startsWith('GitHub: ')&&(byName[key]?a.source.slice(8).toLowerCase()===byName[key]:a.name.toLowerCase()===key));
@@ -82,7 +131,7 @@ function tgRecords(t){
  const prev=ch.value,last=cat.value;
  ch.replaceChildren(new Option('全部频道',''));
  cat.replaceChildren(new Option('全部分类',''));
- for(const c of channels)ch.add(new Option('@'+c.channel+' · '+(c.state==='ok'?(c.ipaCount||0)+' 条':'暂不可读'),c.channel));
+ for(const c of channels)ch.add(new Option(channelTitle(c.channel)+' · '+(c.state==='ok'?(c.ipaCount||0)+' 条':'暂不可读'),c.channel));
  for(const k of [...new Set(records.map(r=>r.category))])cat.add(new Option(k,k));
  if(channels.some(s=>s.channel===prev))ch.value=prev;
  if(records.some(r=>r.category===last))cat.value=last;
@@ -92,7 +141,7 @@ function tgRecords(t){
  let limit=10;
  function draw(){
    const q=input.value.toLowerCase().trim();
-   const list=records.filter(r=>(!direct.checked||packages.get(r).v)&&(!ch.value||r.posts.some(p=>p.split('/')[0].toLowerCase()===ch.value.toLowerCase()))&&(!cat.value||cat.value===r.category)&&[r.file,r.name,r.version,r.summary,r.category,...r.posts].join(' ').toLowerCase().includes(q));
+   const list=records.filter(r=>(!direct.checked||packages.get(r).v)&&(!ch.value||r.posts.some(p=>p.split('/')[0].toLowerCase()===ch.value.toLowerCase()))&&(!cat.value||cat.value===r.category)&&[r.file,r.name,r.version,r.summary,r.category,...r.posts.map(id=>channelLabel(id.split('/')[0]))].join(' ').toLowerCase().includes(q));
    box.replaceChildren();
    $('tgResults').textContent=list.length?'共 '+list.length+' 条，已显示 '+Math.min(limit,list.length)+' 条':'没有符合条件的记录。可切换频道或清空搜索。';
    for(const r of list.slice(0,limit)){
@@ -103,7 +152,7 @@ function tgRecords(t){
      card.append(e('strong','',r.file),e('p','muted',[r.kind==='attachment'?'预览附件':r.kind==='link'?'正文链接':'正文提及',r.category,r.version?'v'+r.version:'',r.size,r.date?.slice(0,10)].filter(Boolean).join(' · ')));
      if(r.summary)card.append(e('p','',r.summary));
      const {app,v}=packages.get(r);
-     card.append(e('small','muted',Array.from(new Set(r.posts.map(id=>'@'+id.split('/')[0]))).join(' · ')));
+     card.append(e('small','muted',Array.from(new Set(r.posts.map(id=>channelLabel(id.split('/')[0])))).join(' · ')));
      if(v){
        const label='下载开发者版 IPA · '+v.version+(v.beta?' beta':'')+(v.variant?' · '+v.variant:'');
        const download=link(v.url,label,'primary');
@@ -134,7 +183,7 @@ function telegramStatus(){
   box.append(e('p','muted','检查时间：'+new Date(t.checked).toLocaleString()));
   for(const s of channels){
     const reason={redirect:'公开预览发生跳转',empty:'未读取到公开消息',network:'请求失败'}[s.reason]||'公开预览暂不可读';
-    const line=e('p','muted','@'+s.channel+' · '+(s.state==='ok'?
+    const line=e('p','muted',channelLabel(s.channel)+' · '+(s.state==='ok'?
       (s.pages?s.pages+' 页 · ':'')+s.messages+' 条消息 · IPA 线索 '+(s.ipaCount||0)+' 条 · 对应目录 '+s.matches+' 款 · 过滤广告 '+(s.adsFiltered||0)+' 条'+(s.partial?' · 翻页中断，已保留前页':''):reason));
     box.append(line);
     if(s.matches){
@@ -153,5 +202,5 @@ function telegramStatus(){
     }
   }
 }
-function details(a){$('title').textContent=a.name;let d=$('details');d.replaceChildren(e('p','muted',a.developer+' · '+a.category),e('p','introLabel',translationLabel(a)||'应用介绍'),e('p','fullintro',desc(a)),a.source==='本地存储'?e('small','','服务器本地文件'):link(a.sourceURL,'原始应用源',''));if(a.descriptionOriginal&&a.descriptionOriginal!==desc(a)){let original=e('details','originalintro');original.append(e('summary','','查看原文'),e('p','fullintro',a.descriptionOriginal));d.append(original)}if(a.telegramSources?.length)d.append(e('p','muted','公开频道提及：'+a.telegramSources.map(x=>'@'+x).join('、')));for(let v of a.versions){let r=e('div','version');r.append(e('strong','',(v.versionKind==='release'?'发布标签 ':'版本 ')+v.version+(v.beta?' beta':'')+(v.variant?' · '+v.variant:'')),e('p','muted',size(v.size)+' · '+(v.date||'日期未知')));if(v.linkState)r.append(e('p','muted',states[v.linkState]));if(v.sha256)r.append(e('p','muted',(a.source==='本地存储'?'上传时计算的 SHA-256：':'源提供 SHA-256（未校验）：')+v.sha256));if(allowed(a,v))r.append(link(v.url,'下载此版本','primary'));d.append(r)}$('dialog').showModal()}$('close').onclick=()=>$('dialog').close();$('search').oninput=render;$('sort').onchange=render;async function load(){$('refresh').disabled=true;try{let r=await fetch('catalog.json?v=2.2',{cache:'no-store'});if(!r.ok)throw Error();let j=await r.json();if(!Array.isArray(j.apps))throw Error();data=j;data.apps=data.apps.filter(a=>Array.isArray(a.versions)&&a.versions.length);if(cat!=='全部'&&!data.apps.some(a=>a.category===cat))cat='全部';$('status').textContent=(data.updated?'目录更新：'+new Date(data.updated).toLocaleString():'尚未首次同步')+' · '+'已同步 '+(data.status||[]).filter(s=>s.state==='ok').length+' 个来源 · 缓存 '+(data.status||[]).filter(s=>s.state==='cached').length+' · 无正式 IPA '+(data.status||[]).filter(s=>s.state==='empty').length+' · 失败 '+(data.status||[]).filter(s=>s.state==='failed').length;dashboard();filters();render();telegramStatus()}catch{$('status').textContent='目录读取失败，请稍后刷新';render()}finally{$('refresh').disabled=false}}$('refresh').onclick=load;load();
+function details(a){$('title').textContent=a.name;let d=$('details');d.replaceChildren(e('p','muted',a.developer+' · '+a.category),e('p','introLabel',translationLabel(a)||'应用介绍'),e('p','fullintro',desc(a)),a.source==='本地存储'?e('small','','服务器本地文件'):link(a.sourceURL,'原始应用源',''));if(a.descriptionOriginal&&a.descriptionOriginal!==desc(a)){let original=e('details','originalintro');original.append(e('summary','','查看原文'),e('p','fullintro',a.descriptionOriginal));d.append(original)}if(a.telegramSources?.length)d.append(e('p','muted','公开频道提及：'+a.telegramSources.map(channelLabel).join('、')));for(let v of a.versions){let r=e('div','version');r.append(e('strong','',(v.versionKind==='release'?'发布标签 ':'版本 ')+v.version+(v.beta?' beta':'')+(v.variant?' · '+v.variant:'')),e('p','muted',size(v.size)+' · '+(v.date||'日期未知')));if(v.linkState)r.append(e('p','muted',states[v.linkState]));if(v.sha256)r.append(e('p','muted',(a.source==='本地存储'?'上传时计算的 SHA-256：':'源提供 SHA-256（未校验）：')+v.sha256));if(allowed(a,v))r.append(link(v.url,'下载此版本','primary'));d.append(r)}$('dialog').showModal()}$('close').onclick=()=>$('dialog').close();$('search').oninput=render;$('sort').onchange=render;async function load(){$('refresh').disabled=true;try{let r=await fetch('catalog.json?v=2.3',{cache:'no-store'});if(!r.ok)throw Error();let j=await r.json();if(!Array.isArray(j.apps))throw Error();data=j;data.apps=data.apps.filter(a=>Array.isArray(a.versions)&&a.versions.length);if(cat!=='全部'&&!data.apps.some(a=>a.category===cat))cat='全部';$('status').textContent=(data.updated?'目录更新：'+new Date(data.updated).toLocaleString():'尚未首次同步')+' · '+'已同步 '+(data.status||[]).filter(s=>s.state==='ok').length+' 个来源 · 缓存 '+(data.status||[]).filter(s=>s.state==='cached').length+' · 无正式 IPA '+(data.status||[]).filter(s=>s.state==='empty').length+' · 失败 '+(data.status||[]).filter(s=>s.state==='failed').length;dashboard();filters();render();telegramStatus()}catch{$('status').textContent='目录读取失败，请稍后刷新';render()}finally{$('refresh').disabled=false}}$('refresh').onclick=load;load();
 </script></body></html>

@@ -25,11 +25,16 @@ class Preview(HTMLParser):
     def __init__(self,channel):
         super().__init__(convert_charrefs=True)
         self.channel=channel
+        self.title=''
         self.posts=[]
         self.post=None
         self.stack=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
+        if tag=='meta' and a.get('property')=='og:title':
+            title=' '.join((a.get('content') or '').split())
+            if re.search('[一-龥]',title) and len(title)<=48 and not re.search(r'@|https?:|t\.me/',title,re.I):
+                self.title=title
         classes=(a.get('class') or '').split()
         if self.post is None:
             if tag!='div' or 'tgme_widget_message' not in classes:return
@@ -173,6 +178,7 @@ def fetch(channel,before=None):
         if len(raw)>3000000:raise ValueError('preview too large')
     parser=Preview(channel);parser.feed(raw.decode('utf-8','replace'))
     if not parser.posts and before is None:raise ValueError('no readable public messages')
+    if parser.posts:parser.posts[0]['channelTitle']=parser.title
     return parser.posts
 def history(channel,reader=fetch):
     unique={}
@@ -235,7 +241,7 @@ def scan():
             found=match(posts,apps)
             items=[row for post in posts for row in metadata(post)]
             records.extend(items)
-            st.update(ipaCount=len(aggregate(items)),documents=sum(bool(p.get('file')) for p in posts),
+            st.update(title=next((p['channelTitle'] for p in posts if p.get('channelTitle')),''),ipaCount=len(aggregate(items)),documents=sum(bool(p.get('file')) for p in posts),
                       hidden=sum(bool(p.get('hidden')) for p in posts),captions=sum(bool(p['text']) for p in posts))
             st.update(pages=pages,partial=partial,candidates=candidates(posts,apps))
             for a in apps:
