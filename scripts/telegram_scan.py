@@ -53,7 +53,7 @@ def official_match(app,href):
         if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+',repo):return False
         base='https://github.com/'+repo.lower()
         l=u.lower()
-        return l==base or l==base+'/releases' or l.startswith(base+'/releases/tag/')
+        return l==base or l in (base+'/releases',base+'/releases/latest') or l.startswith(base+'/releases/tag/')
     if src=='UTM':
         return u in ('https://github.com/utmapp/UTM','https://github.com/utmapp/UTM/releases','https://getutm.app','https://alt.getutm.app')
     if src=='AltStore' and app.get('name')=='AltStore':
@@ -67,16 +67,59 @@ def match(posts,apps):
             if any(official_match(a,h) for h in p['links']):
                 matched[a['id']]=p['id'].split('/')[0]
     return matched
-def fetch(channel):
-    target='https://t.me/s/'+channel
-    req=urllib.request.Request(target,headers={'User-Agent':'Mozilla/5.0 IPA-Hub/1.3'})
+def fetch(channel,before=None):
+    target='https://t.me/s/'+channel+('?before='+str(before) if before else '')
+    req=urllib.request.Request(target,headers={'User-Agent':'Mozilla/5.0 IPA-Hub/1.6'})
     with urllib.request.urlopen(req,timeout=12) as r:
-        if canonical(r.geturl()).lower()!=target.lower():raise ValueError('unexpected preview redirect')
+        if canonical(r.geturl()).lower()!=target.split('?')[0].lower():raise ValueError('unexpected preview redirect')
         raw=r.read(3000001)
         if len(raw)>3000000:raise ValueError('preview too large')
     parser=Preview(channel);parser.feed(raw.decode('utf-8','replace'))
-    if not parser.posts:raise ValueError('no readable public messages')
+    if not parser.posts and before is None:raise ValueError('no readable public messages')
     return parser.posts
+def history(channel,reader=fetch):
+    unique={}
+    cursor=None
+    pages=0
+    for _ in range(5):
+        try:
+            batch=reader(channel,cursor)
+        except Exception as exc:
+            if not unique:
+                raise
+            print(channel,'partial history:',type(exc).__name__)
+            return list(unique.values()),pages,True
+        previous=len(unique)
+        for post in batch:
+            number=int(post['id'].split('/')[-1])
+            if number>0 and (cursor is None or number<cursor):
+                unique.setdefault(number,post)
+        if len(unique)==previous:
+            break
+        pages+=1
+        cursor=min(unique)
+        if cursor==1:
+            break
+    return list(unique.values()),pages,False
+
+def candidates(posts,apps):
+    known={a.get('source','')[8:].lower() for a in apps if a.get('source','').startswith('GitHub: ')}
+    known.add('utmapp/utm')
+    found=set()
+    for post in posts:
+        if rejection(post):
+            continue
+        for link in post['links']:
+            url=canonical(link)
+            m=re.fullmatch(r'https://github\.com/([a-z0-9-]+/[a-z0-9_.-]+)/releases(?:/download/[^/]+/[^/]+\.ipa|/latest|/tag/[^/]+)?',url,re.I)
+            if not m or m[1].split('/')[-1] in ('.','..'):
+                continue
+            if not (url.lower().endswith('.ipa') or re.search(r'\bipa\b',' '.join(post['text']),re.I)):
+                continue
+            if m[1].lower() not in known and not any(official_match(a,link) for a in apps):
+                found.add(m[1].lower())
+    return sorted(found)[:50]
+
 def scan():
     data=json.loads(OUT.read_text());apps=data.get('apps',[])
     for a in apps:a.pop('telegramSources',None)
@@ -84,11 +127,14 @@ def scan():
     for channel in CHANNELS:
         st={'channel':channel,'state':'unavailable','messages':0,'matches':0,'adsFiltered':0,'rightsFiltered':0}
         try:
-            posts=fetch(channel);found=match(posts,apps)
+            posts,pages,partial=history(channel)
+            found=match(posts,apps)
+            st.update(pages=pages,partial=partial,candidates=candidates(posts,apps))
             for a in apps:
                 if a['id'] in found:a.setdefault('telegramSources',[]).append(channel)
             st.update(state='ok',messages=len(posts),matches=len(found),adsFiltered=sum(rejection(p)=='ad' for p in posts),rightsFiltered=sum(rejection(p)=='rights' for p in posts))
         except Exception as ex:
+            st['reason']='redirect' if 'redirect' in str(ex) else 'empty' if 'no readable' in str(ex) else 'network'
             print(channel,'public preview unavailable:',type(ex).__name__)
         statuses.append(st)
     data['telegram']={'checked':datetime.datetime.now(datetime.timezone.utc).isoformat(),'mode':'official-link-match','channels':statuses}
@@ -108,6 +154,17 @@ def test():
     assert rejection({'text':['内购破解 解锁会员']})=='rights'
     assert match([{'id':'ae86_ios/3','text':['开源修改版，去广告'],'links':['https://github.com/SideStore/SideStore/releases']}],apps)=={'side':'ae86_ios'}
     assert match([{'id':'ae86_ios/4','text':['开源修改版'],'links':['https://unknown.test/mod.ipa']}],apps)=={}
+    def page(channel,cursor):
+        if cursor==2:raise TimeoutError()
+        return [{'id':channel+'/'+str(i)} for i in ([4,3] if cursor is None else [3,2])]
+    rows,pages,partial=history('example',page)
+    assert len(rows)==3 and pages==2 and partial
+    assert history('example',lambda c,n:rows)[1:]==(1,False)
+    sample={'text':['IPA'],'links':['https://github.com/New/App/releases/latest','https://github.com.evil.test/Fake/App/releases','https://github.com/SideStore/SideStore/releases/latest']}
+    assert candidates([sample,sample],apps)==['new/app']
+    assert candidates([dict(sample,text=['#广告 IPA'])],apps)==[]
+    assert official_match(apps[0],sample['links'][-1])
     print('Telegram preview parser, ad separation and official-source tests passed')
 if __name__=='__main__':
     test() if '--self-test' in sys.argv else scan()
+
