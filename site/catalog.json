@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:25:40.540991+00:00",
+  "updated": "2026-12-17T08:36:05.275291+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -35,7 +35,7 @@
     },
     {
       "name": "iSH",
-      "state": "empty"
+      "state": "ok"
     },
     {
       "name": "LBox",
@@ -59,7 +59,7 @@
     },
     {
       "name": "Yattee",
-      "state": "empty"
+      "state": "ok"
     },
     {
       "name": "Oriel",
@@ -91,6 +91,126 @@
     },
     {
       "name": "Paperback",
+      "state": "ok"
+    },
+    {
+      "name": "Anx 阅读器",
+      "state": "ok"
+    },
+    {
+      "name": "Kazumi",
+      "state": "ok"
+    },
+    {
+      "name": "iNDS",
+      "state": "ok"
+    },
+    {
+      "name": "Hiddify",
+      "state": "ok"
+    },
+    {
+      "name": "Auric",
+      "state": "ok"
+    },
+    {
+      "name": "Nyora",
+      "state": "ok"
+    },
+    {
+      "name": "轻哩 LiLite",
+      "state": "ok"
+    },
+    {
+      "name": "BiliFast",
+      "state": "ok"
+    },
+    {
+      "name": "BiliPure",
+      "state": "empty"
+    },
+    {
+      "name": "Jellify",
+      "state": "failed"
+    },
+    {
+      "name": "HomeRoll",
+      "state": "ok"
+    },
+    {
+      "name": "Classipod",
+      "state": "ok"
+    },
+    {
+      "name": "Spool",
+      "state": "ok"
+    },
+    {
+      "name": "iKoda",
+      "state": "ok"
+    },
+    {
+      "name": "Lokal",
+      "state": "ok"
+    },
+    {
+      "name": "Luma Music",
+      "state": "empty"
+    },
+    {
+      "name": "Gopeed",
+      "state": "ok"
+    },
+    {
+      "name": "ServerBox",
+      "state": "empty"
+    },
+    {
+      "name": "Butterfly",
+      "state": "ok"
+    },
+    {
+      "name": "Mindustry",
+      "state": "empty"
+    },
+    {
+      "name": "Spotube",
+      "state": "empty"
+    },
+    {
+      "name": "Harmony Music",
+      "state": "empty"
+    },
+    {
+      "name": "AppFlowy",
+      "state": "empty"
+    },
+    {
+      "name": "Immich",
+      "state": "empty"
+    },
+    {
+      "name": "Karing",
+      "state": "empty"
+    },
+    {
+      "name": "Simple Live",
+      "state": "empty"
+    },
+    {
+      "name": "Jellyfin Mobile",
+      "state": "empty"
+    },
+    {
+      "name": "oneAnime",
+      "state": "ok"
+    },
+    {
+      "name": "PiliPala",
+      "state": "ok"
+    },
+    {
+      "name": "PiliPlus",
       "state": "ok"
     }
   ],
@@ -432,6 +552,7 @@
       "translationState": "machine"
     },
     {
+      "summaryZh": "",
       "id": "com.SideStore.SideStore",
       "name": "SideStore",
       "developer": "SideStore",
@@ -539,6 +660,7 @@
       "translationState": "machine"
     },
     {
+      "summaryZh": "",
       "id": "com.kdt.livecontainer",
       "name": "LiveContainer",
       "developer": "LiveContainer",
@@ -628,6 +750,7 @@
       "translationState": "machine"
     },
     {
+      "summaryZh": "",
       "id": "thewonderofyou.Feather",
       "name": "Feather",
       "developer": "CLARATION",
@@ -735,6 +858,7 @@
       "translationState": "machine"
     },
     {
+      "summaryZh": "",
       "id": "org.provenance-emu.provenance",
       "name": "Provenance",
       "developer": "Provenance-Emu",
@@ -833,6 +957,7 @@
       "translationState": "machine"
     },
     {
+      "summaryZh": "",
       "id": "org.ppsspp.ppsspp-free",
       "name": "PPSSPP",
       "developer": "hrydgard",
@@ -922,6 +1047,7 @@
       "translationState": "machine"
     },
     {
+      "summaryZh": "",
       "id": "com.xitrix.iTorrent2",
       "name": "iTorrent",
       "developer": "XITRIX",
@@ -1029,6 +1155,34 @@
       "translationState": "machine"
     },
     {
+      "summaryZh": "",
+      "id": "app.ish.iSH",
+      "name": "iSH",
+      "developer": "ish-app",
+      "description": "Linux Shell 环境",
+      "descriptionOriginal": "Linux shell for iOS",
+      "category": "开发工具",
+      "icon": "https://github.com/ish-app.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: ish-app/ish",
+      "sourceURL": "https://github.com/ish-app/ish/releases",
+      "versions": [
+        {
+          "version": "builds/494",
+          "date": "2023-05-20T23:52:42Z",
+          "size": 4232682,
+          "minOS": "",
+          "url": "https://github.com/ish-app/ish/releases/download/builds/494/iSH.ipa",
+          "sha256": "",
+          "versionKind": "release",
+          "linkState": "redirect"
+        }
+      ],
+      "descriptionZh": "Linux Shell 环境",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "",
       "id": "Lolendor.LBox",
       "name": "LBox",
       "developer": "Lolendor",
@@ -1082,6 +1236,7 @@
       "translationState": "machine"
     },
     {
+      "summaryZh": "",
       "id": "com.jevon.pocket8",
       "name": "Pocket8",
       "developer": "jevonlipsey",
@@ -1189,6 +1344,34 @@
       "translationState": "machine"
     },
     {
+      "summaryZh": "",
+      "id": "stream.yattee.app",
+      "name": "Yattee",
+      "developer": "yattee",
+      "description": "视频播放器",
+      "descriptionOriginal": "Privacy oriented video player for iOS, tvOS and macOS",
+      "category": "影音播放",
+      "icon": "https://github.com/yattee.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: yattee/yattee",
+      "sourceURL": "https://github.com/yattee/yattee/releases",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2024-01-28T14:45:07Z",
+          "size": 20792685,
+          "minOS": "",
+          "url": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-iOS.ipa",
+          "sha256": "",
+          "versionKind": "release",
+          "linkState": "redirect"
+        }
+      ],
+      "descriptionZh": "视频播放器",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "",
       "id": "net.inveil.oriel",
       "name": "Oriel",
       "developer": "Ventspew",
@@ -1296,6 +1479,7 @@
       "translationState": "machine"
     },
     {
+      "summaryZh": "下载管理工具",
       "id": "github:linroid/ketch",
       "name": "Ketch",
       "developer": "linroid",
@@ -1354,10 +1538,11 @@
           "versionKind": "release"
         }
       ],
-      "descriptionZh": "一个快速的,开放源码下载管理器 为你拥有的每一个设备。",
-      "translationState": "machine"
+      "descriptionZh": "下载管理工具",
+      "translationState": "summary"
     },
     {
+      "summaryZh": "旧版 iOS Jellyfin 客户端",
       "id": "github:lukelefox/ninefin",
       "name": "NineFin",
       "developer": "LukeLeFox",
@@ -1416,10 +1601,11 @@
           "versionKind": "release"
         }
       ],
-      "descriptionZh": "传统的iOS 9设备-iPhone、iPad、ARMv7、目标C/Theos的本地 Jellyfin客户端",
-      "translationState": "machine"
+      "descriptionZh": "旧版 iOS Jellyfin 客户端",
+      "translationState": "summary"
     },
     {
+      "summaryZh": "",
       "id": "net.kdt.pojavlauncher",
       "name": "PojavLauncher",
       "developer": "PojavLauncherTeam",
@@ -1482,6 +1668,7 @@
       "translationState": "machine"
     },
     {
+      "summaryZh": "Jellyfin 客户端",
       "id": "github:jellyfin/swiftfin",
       "name": "Swiftfin",
       "developer": "jellyfin",
@@ -1504,10 +1691,11 @@
           "linkState": "redirect"
         }
       ],
-      "descriptionZh": "iOS 和 tvOS 的本地 Jellyfin 客户端",
-      "translationState": "machine"
+      "descriptionZh": "Jellyfin 客户端",
+      "translationState": "summary"
     },
     {
+      "summaryZh": "在 iPhone 和 iPad 上阅读和管理漫画。",
       "id": "github:aidoku/aidoku",
       "name": "Aidoku",
       "developer": "Aidoku",
@@ -1615,6 +1803,7 @@
       "translationState": "summary"
     },
     {
+      "summaryZh": "支持整理书架和记录阅读进度的漫画阅读器。",
       "id": "github:paperback-ios/app",
       "name": "Paperback",
       "developer": "Paperback-iOS",
@@ -1720,29 +1909,1494 @@
       ],
       "descriptionZh": "支持整理书架和记录阅读进度的漫画阅读器。",
       "translationState": "summary"
+    },
+    {
+      "summaryZh": "管理电子书、阅读进度、标注和笔记。",
+      "id": "github:anxcye/anx-reader",
+      "name": "Anx 阅读器",
+      "developer": "Anxcye",
+      "description": "管理电子书、阅读进度、标注和笔记。",
+      "descriptionOriginal": "Featuring powerful AI capabilities and supporting various e-book formats, it makes reading smarter and more focused.",
+      "category": "阅读工具",
+      "icon": "https://github.com/Anxcye.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: Anxcye/anx-reader",
+      "sourceURL": "https://github.com/Anxcye/anx-reader/releases",
+      "versions": [
+        {
+          "version": "1.14.0",
+          "date": "2026-03-19T07:40:40Z",
+          "size": 28677588,
+          "minOS": "",
+          "url": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-ios-1.14.0-unsigned.ipa",
+          "sha256": "a79bd247859d6a04dae81490aa7d8d970a830af7201415f4ec6aa370b74ae69b",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "1.12.0",
+          "date": "2026-02-10T04:07:08Z",
+          "size": 28587642,
+          "minOS": "",
+          "url": "https://github.com/Anxcye/anx-reader/releases/download/v1.12.0/Anx-Reader-ios-1.12.0-unsigned.ipa",
+          "sha256": "2a372db63232b6bfc4ffe944b9d14d5a0b57cfc8fe1bb8a06ba4d1c7a8e2a6b1",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.11.0",
+          "date": "2026-01-25T09:28:37Z",
+          "size": 28442220,
+          "minOS": "",
+          "url": "https://github.com/Anxcye/anx-reader/releases/download/v1.11.0/Anx-Reader-ios-1.11.0-unsigned.ipa",
+          "sha256": "4ed2db1db0ae8b0a87207163002973590e39d815f2444b4767a11f5706e8389d",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.10.1",
+          "date": "2025-12-08T07:29:27Z",
+          "size": 28390946,
+          "minOS": "",
+          "url": "https://github.com/Anxcye/anx-reader/releases/download/v1.10.1/Anx-Reader-ios-1.10.1-unsigned.ipa",
+          "sha256": "c1ca220407b7a81d755b15f9a49dcf9b983e648e24b6613bedbb8f728e4b9a25",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.10.0",
+          "date": "2025-11-18T08:48:25Z",
+          "size": 28281550,
+          "minOS": "",
+          "url": "https://github.com/Anxcye/anx-reader/releases/download/v1.10.0/Anx-Reader-ios-1.10.0-unsigned.ipa",
+          "sha256": "2f6a9f26636a697635a429fdeb7a37b357f85450a4447ce665e14ba3fa0b9118",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "管理电子书、阅读进度、标注和笔记。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "按自定义规则整理动画条目，记录追番进度。",
+      "id": "github:predidit/kazumi",
+      "name": "Kazumi",
+      "developer": "Predidit",
+      "description": "按自定义规则整理动画条目，记录追番进度。",
+      "descriptionOriginal": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "category": "影音播放",
+      "icon": "https://github.com/Predidit.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: Predidit/Kazumi",
+      "sourceURL": "https://github.com/Predidit/Kazumi/releases",
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-13T11:51:25Z",
+          "size": 30666036,
+          "minOS": "",
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+          "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "2.4.9",
+          "date": "2026-12-07T13:44:44Z",
+          "size": 30514267,
+          "minOS": "",
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "sha256": "bd45d0354b263db649fb6845db7c3bbc18f2dc513a5f966c6ee5c7a0bb99053a",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.4.8",
+          "date": "2026-12-06T14:02:10Z",
+          "size": 30473508,
+          "minOS": "",
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+          "sha256": "4a095c94fa002e13b182e5a8c8193daa6423355aa40b4a9002fbd7aa0f87441c",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.4.7",
+          "date": "2026-11-26T05:31:42Z",
+          "size": 30376353,
+          "minOS": "",
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
+          "sha256": "148fae14e0a90a853b4a1a60da6a75aaeaf30b729103528d53edd711c5786f36",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.4.6",
+          "date": "2026-11-22T05:42:23Z",
+          "size": 30369553,
+          "minOS": "",
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.6/Kazumi_ios_2.4.6_no_sign.ipa",
+          "sha256": "11f56776543e9c7ce65704c649311f3af77916da8b3de9d3f32cb48971d5b641",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.4.5",
+          "date": "2026-11-21T05:56:21Z",
+          "size": 30370674,
+          "minOS": "",
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_ios_2.4.5_no_sign.ipa",
+          "sha256": "29f63290d92c9cb5a4e854972a16e9a3c9d85e7641b6ebbc030b2efa4fae974f",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.4.4",
+          "date": "2026-11-12T10:27:44Z",
+          "size": 30341213,
+          "minOS": "",
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.4/Kazumi_ios_2.4.4_no_sign.ipa",
+          "sha256": "88d1146bf466a7dbbfd3a0649a8b36fb15a10e6186aca8388080c2e94747bfca",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.4.3",
+          "date": "2026-11-04T12:12:33Z",
+          "size": 30439714,
+          "minOS": "",
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.3/Kazumi_ios_2.4.3_no_sign.ipa",
+          "sha256": "d62822b316d361a8296cb0b7e1ca49b55d9378463b181ea624562e147a2c7516",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.4.2",
+          "date": "2026-10-23T09:43:33Z",
+          "size": 30521004,
+          "minOS": "",
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.2/Kazumi_ios_2.4.2_no_sign.ipa",
+          "sha256": "4fca62ccc6f1a0abb4d1666efe32bac961084f432225f241919743cbc78a9545",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.4.1",
+          "date": "2026-10-22T15:04:45Z",
+          "size": 30514613,
+          "minOS": "",
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.1/Kazumi_ios_2.4.1_no_sign.ipa",
+          "sha256": "e573c13a99c9f9aa2c28450f4a798b69df5cc616e5b09ba5ffdc13e5ce46957b",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "按自定义规则整理动画条目，记录追番进度。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "在 iPhone 和 iPad 上运行 Nintendo DS 游戏，需自备游戏文件。",
+      "id": "github:inds-team/inds",
+      "name": "iNDS",
+      "developer": "iNDS-Team",
+      "description": "在 iPhone 和 iPad 上运行 Nintendo DS 游戏，需自备游戏文件。",
+      "descriptionOriginal": "Revival of the Nintendo DS emulator for iOS",
+      "category": "游戏模拟器",
+      "icon": "https://github.com/iNDS-Team.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: iNDS-Team/iNDS",
+      "sourceURL": "https://github.com/iNDS-Team/iNDS/releases",
+      "versions": [
+        {
+          "version": "1.10.8",
+          "date": "2021-03-01T22:39:20Z",
+          "size": 8553596,
+          "minOS": "",
+          "url": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.8/iNDS.ipa",
+          "sha256": "",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "1.10.7",
+          "date": "2020-02-11T00:20:15Z",
+          "size": 8576690,
+          "minOS": "",
+          "url": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.7/iNDS.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.10.6",
+          "date": "2019-12-25T01:13:23Z",
+          "size": 8575036,
+          "minOS": "",
+          "url": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.6/iNDS.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.10.5",
+          "date": "2019-11-18T06:31:32Z",
+          "size": 8691060,
+          "minOS": "",
+          "url": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.5/iNDS.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.10.4",
+          "date": "2019-11-16T05:37:48Z",
+          "size": 8689827,
+          "minOS": "",
+          "url": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.4/iNDS.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.10.3",
+          "date": "2019-06-15T00:53:09Z",
+          "size": 8197602,
+          "minOS": "",
+          "url": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.3/iNDS.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.10.2",
+          "date": "2018-11-24T08:10:55Z",
+          "size": 15981236,
+          "minOS": "",
+          "url": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.2/iNDS.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.10.1",
+          "date": "2018-10-31T07:05:30Z",
+          "size": 15985602,
+          "minOS": "",
+          "url": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.1/iNDS.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.10.0",
+          "date": "2018-10-10T04:37:25Z",
+          "size": 15935078,
+          "minOS": "",
+          "url": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.0/iNDS.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.9.2",
+          "date": "2018-10-05T22:08:25Z",
+          "size": 16142706,
+          "minOS": "",
+          "url": "https://github.com/iNDS-Team/iNDS/releases/download/v1.9.2/iNDS.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "在 iPhone 和 iPad 上运行 Nintendo DS 游戏，需自备游戏文件。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "管理网络连接配置并查看连接状态。",
+      "id": "github:hiddify/hiddify-app",
+      "name": "Hiddify",
+      "developer": "hiddify",
+      "description": "管理网络连接配置并查看连接状态。",
+      "descriptionOriginal": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
+      "category": "网络工具",
+      "icon": "https://github.com/hiddify.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: hiddify/hiddify-app",
+      "sourceURL": "https://github.com/hiddify/hiddify-app/releases",
+      "versions": [
+        {
+          "version": "5.9.15",
+          "date": "2026-11-19T07:44:59Z",
+          "size": 117699653,
+          "minOS": "",
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-iOS.ipa",
+          "sha256": "4b65dcf42740134ec3b94aeb8546083ede97583012ce2b6be1923fa895287271",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "5.5.5",
+          "date": "2026-11-04T21:06:14Z",
+          "size": 104704837,
+          "minOS": "",
+          "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.5.5/Hiddify-iOS.ipa",
+          "sha256": "55c3712ad89fae1b9ba0421e06b19a6404f896d52ba4a2c9fd16c294216294d0",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "管理网络连接配置并查看连接状态。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "面向 iPhone 和 iPad 的离线音乐播放器。",
+      "id": "github:paidguy/auric",
+      "name": "Auric",
+      "developer": "Paidguy",
+      "description": "面向 iPhone 和 iPad 的离线音乐播放器。",
+      "descriptionOriginal": "offline-first Swift & SwiftUI music player for iPhone and iPad",
+      "category": "音乐播放",
+      "icon": "https://github.com/Paidguy.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: Paidguy/auric",
+      "sourceURL": "https://github.com/Paidguy/auric/releases",
+      "versions": [
+        {
+          "version": "latest",
+          "date": "2026-11-28T11:56:29Z",
+          "size": 3569112,
+          "minOS": "",
+          "url": "https://github.com/Paidguy/auric/releases/download/latest/Auric.ipa",
+          "sha256": "bb5cc3bd3788a387d1a006fd19eaf42c583520df6dabff079a13fbc16f6c6e48",
+          "versionKind": "release",
+          "linkState": "redirect"
+        }
+      ],
+      "descriptionZh": "面向 iPhone 和 iPad 的离线音乐播放器。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "在 iPhone 和 iPad 上管理漫画书架、章节和阅读进度。",
+      "id": "github:nyora-manga/nyora-ios",
+      "name": "Nyora",
+      "developer": "Nyora-Manga",
+      "description": "在 iPhone 和 iPad 上管理漫画书架、章节和阅读进度。",
+      "descriptionOriginal": "Nyora for iOS & iPadOS — free, open-source manga reader; Aidoku-based UI with Nyora cloud sources and sync.",
+      "category": "阅读工具",
+      "icon": "https://github.com/Nyora-Manga.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: Nyora-Manga/nyora-ios",
+      "sourceURL": "https://github.com/Nyora-Manga/nyora-ios/releases",
+      "versions": [
+        {
+          "version": "2.7.3",
+          "date": "2026-08-05T14:11:21Z",
+          "size": 47097388,
+          "minOS": "",
+          "url": "https://github.com/Nyora-Manga/nyora-ios/releases/download/v2.7.3/Nyora-2.7.3.ipa",
+          "sha256": "4eda5609b07a6b89df4f67811a42f0254a65e264f5a13ec32a891024a5e203ce",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "2.1.8",
+          "date": "2026-07-24T03:29:48Z",
+          "size": 54148089,
+          "minOS": "",
+          "url": "https://github.com/Nyora-Manga/nyora-ios/releases/download/v2.1.8/Nyora-2.1.8.ipa",
+          "sha256": "45201cc405b2455d4bec02977d7fbe69631b7631a472147a9ff088339edbeef8",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-07-08T23:29:51Z",
+          "size": 16281762,
+          "minOS": "",
+          "url": "https://github.com/Nyora-Manga/nyora-ios/releases/download/v2.1.0/Nyora-v2.1.ipa",
+          "sha256": "5bf1a763edf4926643f0c7c9ddf88278e8424124129a09a2c37f627f389bb6a9",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-07-01T21:39:06Z",
+          "size": 16130372,
+          "minOS": "",
+          "url": "https://github.com/Nyora-Manga/nyora-ios/releases/download/v2.0.0/Nyora-v2.ipa",
+          "sha256": "820129520d2771c1929b365e8b3bbb114492b8d88e1c3f5ed36eba29aa4b71b2",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0",
+          "date": "2026-06-13T09:10:53Z",
+          "size": 2709087,
+          "minOS": "",
+          "url": "https://github.com/Nyora-Manga/nyora-ios/releases/download/v1.0/Nyora-iOS-1.0.ipa",
+          "sha256": "65b9cde94999c9c5b827bb7b319e320c939cff61f323d673ed62517d1ddb06d2",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "在 iPhone 和 iPad 上管理漫画书架、章节和阅读进度。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "面向 iPhone 和 iPad 的第三方哔哩哔哩客户端。",
+      "id": "github:liuliuya2333/lilite",
+      "name": "轻哩 LiLite",
+      "developer": "liuliuya2333",
+      "description": "面向 iPhone 和 iPad 的第三方哔哩哔哩客户端。",
+      "descriptionOriginal": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS, on TestFlight.",
+      "category": "影音播放",
+      "icon": "https://github.com/liuliuya2333.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: liuliuya2333/LiLite",
+      "sourceURL": "https://github.com/liuliuya2333/LiLite/releases",
+      "versions": [
+        {
+          "version": "1.0.80",
+          "date": "2026-12-16T09:35:29Z",
+          "size": 40195621,
+          "minOS": "",
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
+          "sha256": "0ae28fb5d6458609dd706dce1f5f94cb17aa45be7c43dd407ad3ff0ff92296af",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "1.0.79",
+          "date": "2026-12-15T19:03:14Z",
+          "size": 40071096,
+          "minOS": "",
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
+          "sha256": "3f2b1c18537a574b636ede84e45cba126fe788663f9d480d52e2569992983ed5",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.78",
+          "date": "2026-12-14T16:46:20Z",
+          "size": 39962599,
+          "minOS": "",
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
+          "sha256": "c38b579cee7744d8658c3bcc9c1eb2913f26252dc3109616e5bd3932451b0106",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.77",
+          "date": "2026-12-14T04:53:17Z",
+          "size": 39887499,
+          "minOS": "",
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
+          "sha256": "fa576cf2357b2d49274c125e9aa0dac3d76bcbdd981158ccc1fb8e723a1601a7",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.76",
+          "date": "2026-12-13T19:53:10Z",
+          "size": 39294017,
+          "minOS": "",
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
+          "sha256": "a0966f101256ae209b938403b59ca70c51cc6cf266dd29fc5c97b903606edc66",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.75",
+          "date": "2026-12-13T15:41:18Z",
+          "size": 39107232,
+          "minOS": "",
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.75/LiLite-1.0.75-unsigned.ipa",
+          "sha256": "25a207063d82e39c4e0d3e776815315b4fdd6542ee7e73aabebe99b86361f28b",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.74",
+          "date": "2026-12-12T07:43:58Z",
+          "size": 38807774,
+          "minOS": "",
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+          "sha256": "dc17c18d1a70ce02778c7c4cb4e5241692debdb73f35d1325425d459b710ae45",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.73",
+          "date": "2026-12-11T23:51:31Z",
+          "size": 38424180,
+          "minOS": "",
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
+          "sha256": "be3abc7d49c7d657ffc0754e12a2dbeb60ea97762b9a8d697e6b3eaf6e68d2e8",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.72",
+          "date": "2026-12-11T14:49:54Z",
+          "size": 38264595,
+          "minOS": "",
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
+          "sha256": "3ba0873fff66181e6f18d4709edc71df1e818b103e6b4555cc69a3552ef83617",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.71",
+          "date": "2026-12-11T01:26:00Z",
+          "size": 37794235,
+          "minOS": "",
+          "url": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
+          "sha256": "5cef3eae74d7b9c8a3ac7153581e5a63e87b867562a3174bb2a162b438c113b4",
+          "versionKind": "release"
+        }
+      ],
+      "telegramSources": [
+        "ae86_ok",
+        "iosrxwy"
+      ],
+      "descriptionZh": "面向 iPhone 和 iPad 的第三方哔哩哔哩客户端。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "轻量的第三方哔哩哔哩视频客户端。",
+      "id": "github:kaic5504/bilifast",
+      "name": "BiliFast",
+      "developer": "KaiC5504",
+      "description": "轻量的第三方哔哩哔哩视频客户端。",
+      "descriptionOriginal": "更快的 B 站 iOS 客户端",
+      "category": "影音播放",
+      "icon": "https://github.com/KaiC5504.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: KaiC5504/BiliFast",
+      "sourceURL": "https://github.com/KaiC5504/BiliFast/releases",
+      "versions": [
+        {
+          "version": "1.6.1-1",
+          "date": "2026-12-07T09:18:13Z",
+          "size": 19772825,
+          "minOS": "",
+          "url": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa",
+          "sha256": "8df99d35b25278e0eff5fca5c792d26a1a096684673984b07cef73ae8f2e45fc",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "1.6.0-1",
+          "date": "2026-12-04T20:04:16Z",
+          "size": 19686151,
+          "minOS": "",
+          "url": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.0-1/BiliFast-1.6.0-1.ipa",
+          "sha256": "f6111b3c0dedd3f2e333684daeddca6df895acc2f48b1e090b1affba762db2c2",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.5.0-4",
+          "date": "2026-12-03T07:11:18Z",
+          "size": 19391555,
+          "minOS": "",
+          "url": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-4/BiliFast-1.5.0-4.ipa",
+          "sha256": "5d996d42986fa578e24894f04d57cece58836f2fe0239fd29d2520fcf5ab7e6d",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.5.0-3",
+          "date": "2026-12-02T10:42:06Z",
+          "size": 19380512,
+          "minOS": "",
+          "url": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-3/BiliFast-1.5.0-3.ipa",
+          "sha256": "167f9e238ed3dd87621030dab0748eec158f6ec8c166e7ae6111ccc7cd9e0144",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.5.0-2",
+          "date": "2026-11-20T05:31:08Z",
+          "size": 19266281,
+          "minOS": "",
+          "url": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-2/BiliFast-1.5.0-2.ipa",
+          "sha256": "e0565cd20e0e6dbbb5a7e72445a0987f0a925e8607461e62ae312009d88f6618",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.5.0-1",
+          "date": "2026-11-16T19:44:42Z",
+          "size": 19110669,
+          "minOS": "",
+          "url": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-1/BiliFast-1.5.0-1.ipa",
+          "sha256": "286f183c3adacafb46fb104ac111bd5593a4a48872cfa42156027b080ce41240",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.4.0-2",
+          "date": "2026-11-15T13:10:32Z",
+          "size": 16056384,
+          "minOS": "",
+          "url": "https://github.com/KaiC5504/BiliFast/releases/download/v1.4.0-2/BiliFast-1.4.0-2.ipa",
+          "sha256": "91a13da2089972312c16f8390dd82cd0940363bbc9bfe44d9b289c751e2ba2e8",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.4.0-1",
+          "date": "2026-11-12T19:19:29Z",
+          "size": 19237871,
+          "minOS": "",
+          "url": "https://github.com/KaiC5504/BiliFast/releases/download/v1.4.0-1/BiliFast-1.4.0-1.ipa",
+          "sha256": "ae561e581f38854ff9e9557964aea0e10c5112e7ea083d499e589691dc763871",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.3.0-11",
+          "date": "2026-11-08T19:09:55Z",
+          "size": 19153109,
+          "minOS": "",
+          "url": "https://github.com/KaiC5504/BiliFast/releases/download/v1.3.0-11/BiliFast-1.3.0-11.ipa",
+          "sha256": "eb13d79241f7a8a6fc4b080ba2dd2101aced8ffb4fb5015812f94b1e40183caf",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.3.0-8",
+          "date": "2026-11-04T05:30:53Z",
+          "size": 19067439,
+          "minOS": "",
+          "url": "https://github.com/KaiC5504/BiliFast/releases/download/v1.3.0-8/BiliFast-1.3.0-8.ipa",
+          "sha256": "cda1d1365ff3225b199702ca95b3e4584172642581d91894e8b9cda70e014043",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "轻量的第三方哔哩哔哩视频客户端。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "连接自建 Immich 服务器，在 iPhone 上浏览个人照片。",
+      "id": "github:silentprovider423/homeroll",
+      "name": "HomeRoll",
+      "developer": "silentprovider423",
+      "description": "连接自建 Immich 服务器，在 iPhone 上浏览个人照片。",
+      "descriptionOriginal": "Native iOS photos app for your own Immich server",
+      "category": "照片管理",
+      "icon": "https://github.com/silentprovider423.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: silentprovider423/HomeRoll",
+      "sourceURL": "https://github.com/silentprovider423/HomeRoll/releases",
+      "versions": [
+        {
+          "version": "1.0.36",
+          "date": "2026-12-16T10:05:11Z",
+          "size": 3193670,
+          "minOS": "",
+          "url": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.36/HomeRoll.ipa",
+          "sha256": "1b3f64deef52c0edaac5cbbb6cbb589f0c90c97c9023ef62666846c35c5c8edc",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "1.0.35",
+          "date": "2026-11-30T19:49:20Z",
+          "size": 3214174,
+          "minOS": "",
+          "url": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.35/HomeRoll.ipa",
+          "sha256": "6a3015994e3218eea068cb7bf363947839ea10967a101467fdb589475927ef2c",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.34",
+          "date": "2026-11-26T19:12:47Z",
+          "size": 3210140,
+          "minOS": "",
+          "url": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.34/HomeRoll.ipa",
+          "sha256": "ca730b7ba3c56b593e5b8edd281b1e923e337b3e2ea51dc07c038154afdacafe",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.33",
+          "date": "2026-11-25T23:34:37Z",
+          "size": 3207021,
+          "minOS": "",
+          "url": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.33/HomeRoll.ipa",
+          "sha256": "c99292603a2fee1759d419ce5ebcf9c5afd7c990cab817313a7a7c6cd63f68e0",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.32",
+          "date": "2026-11-25T23:13:27Z",
+          "size": 3215908,
+          "minOS": "",
+          "url": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.32/HomeRoll.ipa",
+          "sha256": "f8c0570ce7c16d69dc60b96e8afad8821438be762535853a0deb427060964273",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.31",
+          "date": "2026-11-24T01:29:49Z",
+          "size": 3200426,
+          "minOS": "",
+          "url": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.31/HomeRoll.ipa",
+          "sha256": "f84d0d43559ed6612ea14c16ae1301ad1946496367cbbdf905f9176d00fdf5b8",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.30",
+          "date": "2026-11-23T22:19:14Z",
+          "size": 3168806,
+          "minOS": "",
+          "url": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.30/HomeRoll.ipa",
+          "sha256": "fb3a63d1a66816a4df4c419ad2f6cc5f4ab1b73a704164e1cb912e01977ba7f8",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.29",
+          "date": "2026-11-20T13:10:31Z",
+          "size": 3167410,
+          "minOS": "",
+          "url": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.29/HomeRoll.ipa",
+          "sha256": "a2051520d297d00066d21fea7d2b2f363a1ee535e371ba9632e0e173bc73b9e1",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.28",
+          "date": "2026-11-20T12:34:08Z",
+          "size": 3171044,
+          "minOS": "",
+          "url": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.28/HomeRoll.ipa",
+          "sha256": "9cf6f803c78bfae252d6fc72aeaa38f910bca2baafe7ba9510932f55df75f5fd",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.27",
+          "date": "2026-11-20T00:18:16Z",
+          "size": 3167855,
+          "minOS": "",
+          "url": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.27/HomeRoll.ipa",
+          "sha256": "c1f95cf1fc5cc0b7b0cfa8d6f6484a1eafe82045a4ed3124e0cf1bb6ff255444",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "连接自建 Immich 服务器，在 iPhone 上浏览个人照片。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "使用复古滚轮界面浏览和播放本地音乐。",
+      "id": "github:adeeteya/classipod",
+      "name": "Classipod",
+      "developer": "adeeteya",
+      "description": "使用复古滚轮界面浏览和播放本地音乐。",
+      "descriptionOriginal": "A local music player app designed to capture the nostalgic essence of the iconic iPod Classic.",
+      "category": "音乐播放",
+      "icon": "https://github.com/adeeteya.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: adeeteya/Classipod",
+      "sourceURL": "https://github.com/adeeteya/Classipod/releases",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-10-01T16:43:42Z",
+          "size": 11273363,
+          "minOS": "",
+          "url": "https://github.com/adeeteya/Classipod/releases/download/2.1.0/Classipod-iOS.ipa",
+          "sha256": "cc5688ad22dfa6114dd158a355870973ee720a63baa4d4df7ceadff3d455f35f",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-09-27T11:24:38Z",
+          "size": 10598839,
+          "minOS": "",
+          "url": "https://github.com/adeeteya/Classipod/releases/download/2.0.0/Classipod-iOS.ipa",
+          "sha256": "c066b37a24544162733533216f082a7e63ee13bdc08e796728b2a7653bc67cf1",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "使用复古滚轮界面浏览和播放本地音乐。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "采用 SwiftUI 的第三方 YouTube Music 客户端。",
+      "id": "github:emoonadev/spool",
+      "name": "Spool",
+      "developer": "emoonadev",
+      "description": "采用 SwiftUI 的第三方 YouTube Music 客户端。",
+      "descriptionOriginal": "Native SwiftUI YouTube Music client for iOS, inspired by Kaset for macOS",
+      "category": "音乐播放",
+      "icon": "https://github.com/emoonadev.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: emoonadev/Spool",
+      "sourceURL": "https://github.com/emoonadev/Spool/releases",
+      "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2026-12-08T14:01:09Z",
+          "size": 3773117,
+          "minOS": "",
+          "url": "https://github.com/emoonadev/Spool/releases/download/v1.8.1/Spool-1.8.1-iOS.ipa",
+          "sha256": "e27049359d049e73f26802a6d485abdc286e16ce8e03448d1cb823bd6eb5b808",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "1.8.0",
+          "date": "2026-12-07T12:52:15Z",
+          "size": 3757797,
+          "minOS": "",
+          "url": "https://github.com/emoonadev/Spool/releases/download/v1.8.0/Spool-1.8.0-iOS.ipa",
+          "sha256": "8c82087294c83af80db19ff1ed09cb1e3092f603c1dc06afb3e5c7d6779f0687",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.7.2",
+          "date": "2026-12-06T11:25:03Z",
+          "size": 3719945,
+          "minOS": "",
+          "url": "https://github.com/emoonadev/Spool/releases/download/v1.7.2/Spool-1.7.2-iOS.ipa",
+          "sha256": "22e11fc621f9a0dd7a0c0e9c0360e3af182583c57d35baf312c11e9d621124ae",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.7.1",
+          "date": "2026-12-05T11:33:33Z",
+          "size": 3715013,
+          "minOS": "",
+          "url": "https://github.com/emoonadev/Spool/releases/download/v1.7.1/Spool-1.7.1-iOS.ipa",
+          "sha256": "57ecf62557e5df50fd16266f5ee675224742ab5d5f0802005d001685295405ee",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-12-04T03:58:43Z",
+          "size": 3715010,
+          "minOS": "",
+          "url": "https://github.com/emoonadev/Spool/releases/download/v1.7.0/Spool-1.7.0-iOS.ipa",
+          "sha256": "f0fd26282a1aaa3cd572e36086edcc621e19a053812f4b2546d039e9548c4476",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-12-03T09:11:12Z",
+          "size": 3679482,
+          "minOS": "",
+          "url": "https://github.com/emoonadev/Spool/releases/download/v1.6.0/Spool-1.6.0-iOS.ipa",
+          "sha256": "574c395894c9cfa2dcd978c124cd7b0adf954e8b928761cc4ac78af75392e21f",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-11-27T11:47:30Z",
+          "size": 2527726,
+          "minOS": "",
+          "url": "https://github.com/emoonadev/Spool/releases/download/v1.5.0/Spool-1.5.0-iOS.ipa",
+          "sha256": "ba1ba206f80d43c098bc1021178ed93b2d44fdd5158c33ffd87d5757d796036c",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-11-26T05:26:20Z",
+          "size": 2338851,
+          "minOS": "",
+          "url": "https://github.com/emoonadev/Spool/releases/download/v1.4.0/Spool-1.4.0-iOS.ipa",
+          "sha256": "d091dfed6d37b8923e5146d5db06d0b14fb7440410a36b4625de29f5ffec05f4",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "采用 SwiftUI 的第三方 YouTube Music 客户端。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "适配 Apple 设备的第三方音乐客户端。",
+      "id": "github:ivorisnoob/ikoda",
+      "name": "iKoda",
+      "developer": "Ivorisnoob",
+      "description": "适配 Apple 设备的第三方音乐客户端。",
+      "descriptionOriginal": "Koda for iOS and MacOS: a SwiftUI music player for YouTube Music with Liquid Glass",
+      "category": "音乐播放",
+      "icon": "https://github.com/Ivorisnoob.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: Ivorisnoob/iKoda",
+      "sourceURL": "https://github.com/Ivorisnoob/iKoda/releases",
+      "versions": [
+        {
+          "version": "0.4",
+          "date": "2026-11-15T13:19:40Z",
+          "size": 11619160,
+          "minOS": "",
+          "url": "https://github.com/Ivorisnoob/iKoda/releases/download/v0.4/Koda.ipa",
+          "sha256": "6469cb7d4ccd66ce95c3eff92e8ec9893b1d028492a569f866a58d963bd5f3d3",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "0.3",
+          "date": "2026-10-30T07:09:28Z",
+          "size": 10763692,
+          "minOS": "",
+          "url": "https://github.com/Ivorisnoob/iKoda/releases/download/v0.3/Koda.ipa",
+          "sha256": "114e2b5b9f8e000fe7933e939072359e487e29f4c7fd16e2b70f5ad56ff9b879",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.2",
+          "date": "2026-10-23T16:32:13Z",
+          "size": 10555154,
+          "minOS": "",
+          "url": "https://github.com/Ivorisnoob/iKoda/releases/download/v0.2/Koda.ipa",
+          "sha256": "b7f57a3ca77242d0ba199ced59f4826b4dc1c6c42e71e6a9565a0d06a49af22d",
+          "versionKind": "release"
+        },
+        {
+          "version": "0.1",
+          "date": "2026-10-15T06:15:20Z",
+          "size": 3211042,
+          "minOS": "",
+          "url": "https://github.com/Ivorisnoob/iKoda/releases/download/v0.1/Koda.ipa",
+          "sha256": "298a35a93799c287eb6e629bde7a179eb7dd49e5ad4d3d121e01fe89c0a363ce",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "适配 Apple 设备的第三方音乐客户端。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "浏览本地音频文件并管理播放列表。",
+      "id": "github:lokal-music/mobile",
+      "name": "Lokal",
+      "developer": "lokal-music",
+      "description": "浏览本地音频文件并管理播放列表。",
+      "descriptionOriginal": "Just a cheeky mobile version",
+      "category": "音乐播放",
+      "icon": "https://github.com/lokal-music.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: lokal-music/mobile",
+      "sourceURL": "https://github.com/lokal-music/mobile/releases",
+      "versions": [
+        {
+          "version": "ios",
+          "date": "2026-11-07T20:07:06Z",
+          "size": 63827487,
+          "minOS": "",
+          "url": "https://github.com/lokal-music/mobile/releases/download/ios/Lokal.ipa",
+          "sha256": "bca0a19f06b041637fcd67a397b32e556aacb16dab18591d2e77a3c9b256f1d7",
+          "versionKind": "release",
+          "linkState": "redirect"
+        }
+      ],
+      "descriptionZh": "浏览本地音频文件并管理播放列表。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "管理文件下载任务，查看下载进度。",
+      "id": "github:gopeedlab/gopeed",
+      "name": "Gopeed",
+      "developer": "GopeedLab",
+      "description": "管理文件下载任务，查看下载进度。",
+      "descriptionOriginal": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "category": "文件管理",
+      "icon": "https://github.com/GopeedLab.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: GopeedLab/gopeed",
+      "sourceURL": "https://github.com/GopeedLab/gopeed/releases",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-11-25T23:38:28Z",
+          "size": 41142054,
+          "minOS": "",
+          "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-ios.ipa",
+          "sha256": "9a9c2de9389ef4ecafd4dcb0c53a700895d8222c9021a7e5cc597f86bab22c00",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "1.9.3",
+          "date": "2026-03-18T12:54:20Z",
+          "size": 27488140,
+          "minOS": "",
+          "url": "https://github.com/GopeedLab/gopeed/releases/download/v1.9.3/Gopeed-v1.9.3-ios.ipa",
+          "sha256": "3f024956a28c27e20bb28bee519c0236b46ba496770a3ce368c20b093b1b20fa",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.9.2",
+          "date": "2026-03-08T13:15:27Z",
+          "size": 27085948,
+          "minOS": "",
+          "url": "https://github.com/GopeedLab/gopeed/releases/download/v1.9.2/Gopeed-v1.9.2-ios.ipa",
+          "sha256": "d95837defbadac99242422ab83589ba29ac6eade8f0181f6663eab6b5c5996f0",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.9.1",
+          "date": "2026-02-08T12:15:38Z",
+          "size": 26853719,
+          "minOS": "",
+          "url": "https://github.com/GopeedLab/gopeed/releases/download/v1.9.1/Gopeed-v1.9.1-ios.ipa",
+          "sha256": "135b9279df88298a1c185308f176ac5d69b843e6bb570d47e8c8047860d29e43",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.9.0",
+          "date": "2026-01-23T15:55:44Z",
+          "size": 27075107,
+          "minOS": "",
+          "url": "https://github.com/GopeedLab/gopeed/releases/download/v1.9.0/Gopeed-v1.9.0-ios.ipa",
+          "sha256": "a10ba1d24756a96c1722080789e5069ec9a091d8e80e6fc554c0fd75384999c2",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.8.3",
+          "date": "2025-11-30T13:57:51Z",
+          "size": 41366501,
+          "minOS": "",
+          "url": "https://github.com/GopeedLab/gopeed/releases/download/v1.8.3/Gopeed-v1.8.3-ios.ipa",
+          "sha256": "1dd5785a552e53b0957fdfdb941cf9d24ec616525702cbd5475d70be0469598d",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.8.2",
+          "date": "2025-10-12T15:40:08Z",
+          "size": 41298609,
+          "minOS": "",
+          "url": "https://github.com/GopeedLab/gopeed/releases/download/v1.8.2/Gopeed-v1.8.2-ios.ipa",
+          "sha256": "b921d55564a151c1afbb8637cf1330227b3d598d218b773c00533a07023d4e82",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.8.1",
+          "date": "2025-09-14T04:57:00Z",
+          "size": 41294258,
+          "minOS": "",
+          "url": "https://github.com/GopeedLab/gopeed/releases/download/v1.8.1/Gopeed-v1.8.1-ios.ipa",
+          "sha256": "87669bddf04ad994e255f16f9b2820ca8f4cdd3622440df2857008106bd36700",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.8.0",
+          "date": "2025-08-28T12:10:58Z",
+          "size": 41297334,
+          "minOS": "",
+          "url": "https://github.com/GopeedLab/gopeed/releases/download/v1.8.0/Gopeed-v1.8.0-ios.ipa",
+          "sha256": "424ca3fcc4642804b85986ed8bbddd97f0ec2122b59546e482410a97aac58fc3",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.7.1",
+          "date": "2025-07-08T04:42:00Z",
+          "size": 38820201,
+          "minOS": "",
+          "url": "https://github.com/GopeedLab/gopeed/releases/download/v1.7.1/Gopeed-v1.7.1-ios.ipa",
+          "sha256": "30d743a807c37bd75854eebd8a3b21145bf1ee9a28a5e65c8686663767fe6abf",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "管理文件下载任务，查看下载进度。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "用手写、绘图和文字记录笔记。",
+      "id": "github:linwooddev/butterfly",
+      "name": "Butterfly",
+      "developer": "LinwoodDev",
+      "description": "用手写、绘图和文字记录笔记。",
+      "descriptionOriginal": "🎨 Powerful, minimalistic, cross-platform, opensource note-taking app",
+      "category": "效率办公",
+      "icon": "https://github.com/LinwoodDev.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: LinwoodDev/Butterfly",
+      "sourceURL": "https://github.com/LinwoodDev/Butterfly/releases",
+      "versions": [
+        {
+          "version": "2.6.4",
+          "date": "2026-12-11T14:14:44Z",
+          "size": 24650324,
+          "minOS": "",
+          "url": "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.4/linwood-butterfly-ios.ipa",
+          "sha256": "899de97aa5cc221f699f152c659f646980950e935d9971dc83fb3f56e43e06f3",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "2.6.3",
+          "date": "2026-11-16T09:57:38Z",
+          "size": 24331647,
+          "minOS": "",
+          "url": "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.3/linwood-butterfly-ios.ipa",
+          "sha256": "ffcaef4d742770a77674652b14d0510328f00fd7322c36281f78fecc3bb00e60",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.6.2",
+          "date": "2026-10-28T09:35:39Z",
+          "size": 23713878,
+          "minOS": "",
+          "url": "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.2/linwood-butterfly-ios.ipa",
+          "sha256": "956f3f4c06555afc940bdaa46c5735c799a57ebf97d048b09c0f2725fca0008c",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.6.1",
+          "date": "2026-10-15T14:34:59Z",
+          "size": 23311190,
+          "minOS": "",
+          "url": "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.1/linwood-butterfly-ios.ipa",
+          "sha256": "1dae39ed917d8acd0f067f52d49de67599b65b1cc96ea258079b5dd118267c43",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-09-28T08:29:29Z",
+          "size": 22927114,
+          "minOS": "",
+          "url": "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.0/linwood-butterfly-ios.ipa",
+          "sha256": "64118a9eb2b05297f4761fc81f51b74c88ab30c00e6146b17bc1c48087ad9f6f",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "用手写、绘图和文字记录笔记。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "管理动画收藏、播放记录与弹幕。",
+      "id": "github:predidit/oneanime",
+      "name": "oneAnime",
+      "developer": "Predidit",
+      "description": "管理动画收藏、播放记录与弹幕。",
+      "descriptionOriginal": "一款简洁清爽无广告的看番软件。 一款带弹幕的 anime1 第三方客户端，界面符合 Material You 规范。",
+      "category": "影音播放",
+      "icon": "https://github.com/Predidit.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: Predidit/oneAnime",
+      "sourceURL": "https://github.com/Predidit/oneAnime/releases",
+      "versions": [
+        {
+          "version": "1.4.7",
+          "date": "2026-08-27T10:29:42Z",
+          "size": 23888609,
+          "minOS": "",
+          "url": "https://github.com/Predidit/oneAnime/releases/download/1.4.7/oneAnime_ios_1.4.7_no_sign.ipa",
+          "sha256": "33988af19761535bd4471f777a699cdb5a80cd2c1e8faf53d2527a5a0312d490",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "1.4.6",
+          "date": "2026-06-30T07:16:40Z",
+          "size": 23803684,
+          "minOS": "",
+          "url": "https://github.com/Predidit/oneAnime/releases/download/1.4.6/oneAnime_ios_1.4.6_no_sign.ipa",
+          "sha256": "8724d541794832a68d462e75f04db9467212daa6ffdc2c950adabc3b8c27865c",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.4.5",
+          "date": "2026-03-07T08:11:23Z",
+          "size": 24831756,
+          "minOS": "",
+          "url": "https://github.com/Predidit/oneAnime/releases/download/1.4.5/oneAnime_ios_1.4.5_no_sign.ipa",
+          "sha256": "f3b998b0d7dbe98950011b0c03cc50a062d868f4bb6958e464e2cb59ddb13b08",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.4.4",
+          "date": "2025-12-01T14:30:12Z",
+          "size": 25048981,
+          "minOS": "",
+          "url": "https://github.com/Predidit/oneAnime/releases/download/1.4.4/oneAnime_ios_1.4.4_no_sign.ipa",
+          "sha256": "75edff81b3c3e771dd9922d85e98c022876e4a6f5f645ed7f7b75252c56b2e28",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.4.3",
+          "date": "2025-10-29T10:23:07Z",
+          "size": 19517192,
+          "minOS": "",
+          "url": "https://github.com/Predidit/oneAnime/releases/download/1.4.3/oneAnime_ios_1.4.3_no_sign.ipa",
+          "sha256": "aae8da1bd76b4459c232fa1a09eb8e86d9f9ddaf711ff68e714fb020ecd71a0f",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.4.2",
+          "date": "2025-10-12T03:20:33Z",
+          "size": 19515882,
+          "minOS": "",
+          "url": "https://github.com/Predidit/oneAnime/releases/download/1.4.2/oneAnime_ios_1.4.2_no_sign.ipa",
+          "sha256": "77c37091590dbfc902afafa1cb8d101cc1f1f46f8b7d10259e16def0688a628a",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2025-06-07T07:26:12Z",
+          "size": 36040941,
+          "minOS": "",
+          "url": "https://github.com/Predidit/oneAnime/releases/download/1.4.1/oneAnime_ios_1.4.1_no_sign.ipa",
+          "sha256": "491263299d9f1bc54bd6f42f1cb8ab817f78bba8301466dc4f7c68d0541ba48a",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2025-04-07T12:46:10Z",
+          "size": 36594926,
+          "minOS": "",
+          "url": "https://github.com/Predidit/oneAnime/releases/download/1.4.0/oneAnime_ios_1.4.0_no_sign.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.3.9",
+          "date": "2025-03-10T03:15:51Z",
+          "size": 36588160,
+          "minOS": "",
+          "url": "https://github.com/Predidit/oneAnime/releases/download/1.3.9/oneAnime_ios_1.3.9_no_sign.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.3.8",
+          "date": "2025-01-26T13:49:39Z",
+          "size": 36586622,
+          "minOS": "",
+          "url": "https://github.com/Predidit/oneAnime/releases/download/1.3.8/oneAnime_ios_1.3.8_no_sign.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "管理动画收藏、播放记录与弹幕。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "使用 Flutter 开发的第三方哔哩哔哩客户端。",
+      "id": "github:guozhigq/pilipala",
+      "name": "PiliPala",
+      "developer": "guozhigq",
+      "description": "使用 Flutter 开发的第三方哔哩哔哩客户端。",
+      "descriptionOriginal": "PiliPala 是使用Flutter开发的BiliBili第三方客户端，感谢使用。",
+      "category": "影音播放",
+      "icon": "https://github.com/guozhigq.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: guozhigq/pilipala",
+      "sourceURL": "https://github.com/guozhigq/pilipala/releases",
+      "versions": [
+        {
+          "version": "1.0.27.0402",
+          "date": "2025-04-02T16:12:15Z",
+          "size": 21543773,
+          "minOS": "",
+          "url": "https://github.com/guozhigq/pilipala/releases/download/v1.0.27.0402/Pili-1.0.27.0402.ipa",
+          "sha256": "",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "1.0.26.1214",
+          "date": "2024-12-14T14:23:30Z",
+          "size": 20536872,
+          "minOS": "",
+          "url": "https://github.com/guozhigq/pilipala/releases/download/v1.0.26.1214/Pili-1.0.26.1214.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.25.1010",
+          "date": "2024-10-10T15:24:57Z",
+          "size": 20150080,
+          "minOS": "",
+          "url": "https://github.com/guozhigq/pilipala/releases/download/v1.0.25.1010/Pili-1.0.25.1010.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.24.0626",
+          "date": "2024-06-26T14:48:37Z",
+          "size": 18855895,
+          "minOS": "",
+          "url": "https://github.com/guozhigq/pilipala/releases/download/v1.0.24.0626/Pili-1.0.24.0626.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.23.0505",
+          "date": "2024-05-05T10:24:38Z",
+          "size": 18529945,
+          "minOS": "",
+          "url": "https://github.com/guozhigq/pilipala/releases/download/v1.0.23.0505/Pili-1.0.23.0505.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.22.0430",
+          "date": "2024-04-30T15:27:14Z",
+          "size": 18489446,
+          "minOS": "",
+          "url": "https://github.com/guozhigq/pilipala/releases/download/v1.0.22.0430/Pili-1.0.22.0430.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.21.0306",
+          "date": "2024-03-06T15:39:01Z",
+          "size": 18328525,
+          "minOS": "",
+          "url": "https://github.com/guozhigq/pilipala/releases/download/v1.0.21.0306/Pili-1.0.21.0306.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.20.0303",
+          "date": "2024-03-03T12:01:28Z",
+          "size": 18327925,
+          "minOS": "",
+          "url": "https://github.com/guozhigq/pilipala/releases/download/v1.0.20.0303/Pili-1.0.20.0303.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.19.0131",
+          "date": "2024-01-31T15:38:20Z",
+          "size": 18306185,
+          "minOS": "",
+          "url": "https://github.com/guozhigq/pilipala/releases/download/v1.0.19.0131/Pili-1.0.19.0131.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        },
+        {
+          "version": "1.0.18.0130",
+          "date": "2024-01-30T15:31:01Z",
+          "size": 18235729,
+          "minOS": "",
+          "url": "https://github.com/guozhigq/pilipala/releases/download/v1.0.18.0130/Pili-1.0.18.0130.ipa",
+          "sha256": "",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "使用 Flutter 开发的第三方哔哩哔哩客户端。",
+      "translationState": "summary"
+    },
+    {
+      "summaryZh": "第三方哔哩哔哩客户端，可浏览视频、动态和收藏。",
+      "id": "github:bggrgjqaubcoe/piliplus",
+      "name": "PiliPlus",
+      "developer": "bggRGjQaUbCoE",
+      "description": "第三方哔哩哔哩客户端，可浏览视频、动态和收藏。",
+      "descriptionOriginal": "PiliPlus",
+      "category": "影音播放",
+      "icon": "https://github.com/bggRGjQaUbCoE.png?size=128",
+      "iconKind": "developer",
+      "source": "GitHub: bggRGjQaUbCoE/PiliPlus",
+      "sourceURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-11-14T08:11:53Z",
+          "size": 25053075,
+          "minOS": "",
+          "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
+          "version": "2.2.0.2",
+          "date": "2026-11-03T07:43:02Z",
+          "size": 24933082,
+          "minOS": "",
+          "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.2/PiliPlus_ios_2.2.0%2B5598.ipa",
+          "sha256": "b60cf81f7189787d912cba8f2a7d3dbadebcc415f16a50feee4fc7f8c9cd1471",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.2.0.1",
+          "date": "2026-11-02T12:28:28Z",
+          "size": 24914746,
+          "minOS": "",
+          "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.1/PiliPlus_ios_2.2.0%2B5590.ipa",
+          "sha256": "becc6671e2557dc2b41176130125729396a9e9363d76ed73fc379ee932f2661e",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-11-01T07:33:43Z",
+          "size": 24921912,
+          "minOS": "",
+          "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0/PiliPlus_ios_2.2.0%2B5580.ipa",
+          "sha256": "0347ddd64da484d342827df1b028ae90b1e6fc356a7514b5c4f268e01b363cb9",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1.6.2",
+          "date": "2026-10-10T13:07:12Z",
+          "size": 24353925,
+          "minOS": "",
+          "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.6.2/PiliPlus_ios_2.1.6%2B5472.ipa",
+          "sha256": "6cccd84c5459fbefeef2683659e7dbe3d65a76243862525d24238303d9a341ee",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1.6.1",
+          "date": "2026-10-10T07:10:30Z",
+          "size": 24353584,
+          "minOS": "",
+          "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.6.1/PiliPlus_ios_2.1.6%2B5471.ipa",
+          "sha256": "f982376c963854332e9ae52d5b06b4fda4d81ad2ed5a3b8fbadd5618a5dbf0bc",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1.6",
+          "date": "2026-10-05T12:36:03Z",
+          "size": 24083344,
+          "minOS": "",
+          "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.6/PiliPlus_ios_2.1.6%2B5453.ipa",
+          "sha256": "06e3b89d8a9696e17537abaa11fe17d1340cfe87c12274b32132c4eab4f81cba",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1.5",
+          "date": "2026-09-25T04:14:09Z",
+          "size": 23999265,
+          "minOS": "",
+          "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.5/PiliPlus_ios_2.1.5%2B5410.ipa",
+          "sha256": "fee319c77d66612ad4c55d75ac18ab5b485d678d6e2acd5000ca45ee40cefaec",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1.4",
+          "date": "2026-09-13T06:15:54Z",
+          "size": 23983183,
+          "minOS": "",
+          "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.4/PiliPlus_ios_2.1.4%2B5348.ipa",
+          "sha256": "b195835b1c7c2faf16452871c8300442ba98f22fd5d0435c4efb452970559ba6",
+          "versionKind": "release"
+        },
+        {
+          "version": "2.1.3.1",
+          "date": "2026-09-05T04:43:21Z",
+          "size": 23970852,
+          "minOS": "",
+          "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.3.1/PiliPlus_ios_2.1.3%2B5315.ipa",
+          "sha256": "ec3f5f07226b8995b8ba9f1d5bf966eb6030999d55bf527c15f8618d9e9de4f5",
+          "versionKind": "release"
+        }
+      ],
+      "descriptionZh": "第三方哔哩哔哩客户端，可浏览视频、动态和收藏。",
+      "translationState": "summary"
     }
   ],
   "rules": {
     "repos": [
+      "adeeteya/classipod",
       "aidoku/aidoku",
+      "anandnet/harmony-music",
+      "anuken/mindustry",
+      "anxcye/anx-reader",
+      "appflowy-io/appflowy",
+      "bggrgjqaubcoe/piliplus",
       "claration/feather",
+      "emoonadev/spool",
       "flyinghead/flycast",
+      "gimgyumin/luma-music",
+      "gopeedlab/gopeed",
+      "guozhigq/pilipala",
+      "hiddify/hiddify-app",
       "hrydgard/ppsspp",
+      "hunixcode/jellify",
+      "immich-app/immich",
+      "inds-team/inds",
       "ish-app/ish",
+      "ivorisnoob/ikoda",
+      "jellyfin/jellyfin-expo",
       "jellyfin/swiftfin",
       "jevonlipsey/pico-ios",
+      "kaic5504/bilifast",
+      "karingx/karing",
+      "krtirtho/spotube",
       "linroid/ketch",
+      "linwooddev/butterfly",
+      "liuliuya2333/lilite",
       "livecontainer/livecontainer",
+      "lokal-music/mobile",
       "lolendor/lbox",
+      "lollipopkit/flutter_server_box",
       "lukelefox/ninefin",
+      "miyiwi/bilipure",
       "moonlight-stream/moonlight-ios",
+      "nyora-manga/nyora-ios",
       "oatmealdome/dolphin-ios",
+      "paidguy/auric",
       "paperback-ios/app",
       "pojavlauncherteam/pojavlauncher_ios",
+      "predidit/kazumi",
+      "predidit/oneanime",
       "provenance-emu/provenance",
       "sidestore/sidestore",
+      "silentprovider423/homeroll",
       "thebaselab/codeapp",
       "ventspew/openoriel",
+      "xiaoyaocz/dart_simple_live",
       "xitrix/itorrent",
       "yattee/yattee"
     ],
@@ -1750,22 +3404,22 @@
   },
   "format": 2,
   "discovery": [
-    "liuliuya2333/LiLite",
     "mengangs/ipadn",
     "Visxoz/Lily-ios",
     "noneedtobesad7-sketch/Livebox",
-    "faroukbmiled/RyukSign"
+    "faroukbmiled/RyukSign",
+    "mirazbakis/AltLoad"
   ],
   "discoveryCached": false,
   "telegram": {
-    "checked": "2026-12-17T08:25:55.749239+00:00",
+    "checked": "2026-12-17T08:36:24.595182+00:00",
     "mode": "official-link-match",
     "channels": [
       {
         "channel": "ae86_ok",
         "state": "ok",
         "messages": 71,
-        "matches": 0,
+        "matches": 1,
         "adsFiltered": 0,
         "rightsFiltered": 1,
         "pages": 5,
@@ -1785,7 +3439,7 @@
         "channel": "iosrxwy",
         "state": "ok",
         "messages": 71,
-        "matches": 0,
+        "matches": 1,
         "adsFiltered": 0,
         "rightsFiltered": 1,
         "pages": 5,
