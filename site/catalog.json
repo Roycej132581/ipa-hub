@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:05:48.757896+00:00",
+  "updated": "2026-12-17T05:53:18.557636+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -810,15 +810,6 @@
           "url": "https://github.com/Provenance-Emu/Provenance/releases/download/3.0.2/Provenance.ipa",
           "sha256": "",
           "versionKind": "release"
-        },
-        {
-          "version": "2.2.0",
-          "date": "2022-12-09T14:33:56Z",
-          "size": 33978209,
-          "minOS": "",
-          "url": "https://github.com/Provenance-Emu/Provenance/releases/download/2.2.0/Provenance.ipa",
-          "sha256": "",
-          "versionKind": "release"
         }
       ],
       "descriptionZh": "iOS & tvOS 多模拟器前端, 支持各种Atari、 Bandai、 NEC、Nintendo、 Sega、 SNK 和 Sony 控制台系统. 启动点 : https://wiki. provenance- emu. com",
@@ -1492,7 +1483,7 @@
     }
   ],
   "telegram": {
-    "checked": "2026-12-17T00:05:53.251936+00:00",
+    "checked": "2026-12-17T05:53:22.268779+00:00",
     "mode": "official-link-match",
     "channels": [
       {
@@ -1501,7 +1492,7 @@
         "messages": 14,
         "matches": 0,
         "adsFiltered": 0,
-        "rightsFiltered": 1
+        "rightsFiltered": 0
       },
       {
         "channel": "ae86_ios",
