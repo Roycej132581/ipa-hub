@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:37:54.627991+00:00",
+  "updated": "2026-12-17T08:44:23.024617+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -3352,8 +3352,730 @@
   ],
   "discoveryCached": false,
   "telegram": {
-    "checked": "2026-12-17T08:38:16.419969+00:00",
-    "mode": "official-link-match",
+    "checked": "2026-12-17T08:44:46.837762+00:00",
+    "mode": "preview-metadata",
+    "records": [
+      {
+        "file": "Reynard-0.25.1 beta巨魔版_秋名山.tipaReynard-0.25.1 beta越狱版_秋名山.ipa",
+        "name": "Reynard",
+        "kind": "attachment",
+        "version": "0.25.1",
+        "size": "106 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-17T04:12:02+00:00",
+        "post": "ae86_ok/6699",
+        "posts": [
+          "ae86_ok/6699"
+        ]
+      },
+      {
+        "file": "LiLite-1.0.80-unsigned.ipa",
+        "name": "LiLite",
+        "kind": "attachment",
+        "version": "1.0.80",
+        "size": "38.3 MB",
+        "category": "影音播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-17T00:45:10+00:00",
+        "post": "ae86_ok/6694",
+        "posts": [
+          "ae86_ok/6694"
+        ]
+      },
+      {
+        "file": "cilicili_2.2.2_秋名山.ipa",
+        "name": "cilicili",
+        "kind": "attachment",
+        "version": "2.2.2",
+        "size": "23.6 MB",
+        "category": "影音播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-17T00:31:01+00:00",
+        "post": "ae86_ok/6693",
+        "posts": [
+          "ae86_ok/6693"
+        ]
+      },
+      {
+        "file": "BiliSail-1.3.3+6-ios-arm64-unsigned.ipa",
+        "name": "BiliSail",
+        "kind": "attachment",
+        "version": "1.3.3",
+        "size": "46.6 MB",
+        "category": "影音播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T23:33:01+00:00",
+        "post": "ae86_ok/6692",
+        "posts": [
+          "ae86_ok/6692"
+        ]
+      },
+      {
+        "file": "YTMusicLiquidGlass-V2.dylibYTMusic_9.50.2_液态v2_秋名山.ipa",
+        "name": "YTMusicLiquidGlass-V2.dylibYTMusic",
+        "kind": "attachment",
+        "version": "9.50.2",
+        "size": "121.1 MB",
+        "category": "音乐播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T16:44:59+00:00",
+        "post": "ae86_ok/6688",
+        "posts": [
+          "ae86_ok/6688"
+        ]
+      },
+      {
+        "file": "LockIPCC27v2.0正式版.ipa",
+        "name": "LockIPCC27v2.0正式版",
+        "kind": "attachment",
+        "version": "",
+        "size": "22.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T13:51:49+00:00",
+        "post": "ae86_ok/6687",
+        "posts": [
+          "ae86_ok/6687"
+        ]
+      },
+      {
+        "file": "抖音_41.6.0_折腾版1216+1_秋名山.ipa抖音_40.4.0_折腾版1216+1_秋名山.ipa",
+        "name": "抖音",
+        "kind": "attachment",
+        "version": "41.6.0",
+        "size": "740.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T13:29:30+00:00",
+        "post": "ae86_ok/6684",
+        "posts": [
+          "ae86_ok/6684"
+        ]
+      },
+      {
+        "file": "LCSign-1.5-7.ipa",
+        "name": "LCSign",
+        "kind": "attachment",
+        "version": "1.5",
+        "size": "20.6 MB",
+        "category": "签名与安装",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T13:13:42+00:00",
+        "post": "ae86_ok/6681",
+        "posts": [
+          "ae86_ok/6681"
+        ]
+      },
+      {
+        "file": "BattLab_0.1.2.ipa",
+        "name": "BattLab",
+        "kind": "attachment",
+        "version": "0.1.2",
+        "size": "262.8 KB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T10:29:52+00:00",
+        "post": "ae86_ok/6676",
+        "posts": [
+          "ae86_ok/6676"
+        ]
+      },
+      {
+        "file": "抖音_41.6.0_折腾版1216_秋名山.ipa抖音_40.4.0_折腾版1216_秋名山.ipa",
+        "name": "抖音",
+        "kind": "attachment",
+        "version": "41.6.0",
+        "size": "740.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T05:30:37+00:00",
+        "post": "ae86_ok/6669",
+        "posts": [
+          "ae86_ok/6669"
+        ]
+      },
+      {
+        "file": "抖音_41.6.0.ipa",
+        "name": "抖音",
+        "kind": "attachment",
+        "version": "41.6.0",
+        "size": "656.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T05:16:11+00:00",
+        "post": "ae86_ok/6668",
+        "posts": [
+          "ae86_ok/6668"
+        ]
+      },
+      {
+        "file": "Surge6.1.0正式版（4063）破解_证书测试.ipa",
+        "name": "Surge6.1.0正式版（4063）破解_证书测试",
+        "kind": "attachment",
+        "version": "",
+        "size": "54.3 MB",
+        "category": "签名与安装",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T05:14:58+00:00",
+        "post": "ae86_ok/6667",
+        "posts": [
+          "ae86_ok/6667"
+        ]
+      },
+      {
+        "file": "Instagram_459_Ryuk200_iOS16.3+_秋名山.ipa",
+        "name": "Instagram_459_Ryuk200_iOS16.3+_秋名山",
+        "kind": "attachment",
+        "version": "",
+        "size": "397.6 MB",
+        "category": "影音播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-16T02:16:58+00:00",
+        "post": "ae86_ok/6661",
+        "posts": [
+          "ae86_ok/6661"
+        ]
+      },
+      {
+        "file": "闲鱼_7.29.60_液态_秋名山.ipa",
+        "name": "闲鱼",
+        "kind": "attachment",
+        "version": "7.29.60",
+        "size": "170 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T23:14:58+00:00",
+        "post": "ae86_ok/6660",
+        "posts": [
+          "ae86_ok/6660"
+        ]
+      },
+      {
+        "file": "X_Twitter_12.52_NFB742_秋名山.ipa",
+        "name": "X_Twitter",
+        "kind": "attachment",
+        "version": "12.52",
+        "size": "277.4 MB",
+        "category": "社交通讯",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T19:21:58+00:00",
+        "post": "ae86_ok/6659",
+        "posts": [
+          "ae86_ok/6659"
+        ]
+      },
+      {
+        "file": "液态玻璃助手-1.0.1.ipa",
+        "name": "液态玻璃助手",
+        "kind": "attachment",
+        "version": "1.0.1",
+        "size": "1.6 MB",
+        "category": "社交通讯",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T18:01:14+00:00",
+        "post": "ae86_ok/6657",
+        "posts": [
+          "ae86_ok/6657"
+        ]
+      },
+      {
+        "file": "TikTok_48.2.0_A+R_秋名山.ipa",
+        "name": "TikTok",
+        "kind": "attachment",
+        "version": "48.2.0",
+        "size": "561.9 MB",
+        "category": "音乐播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T16:13:18+00:00",
+        "post": "ae86_ok/6652",
+        "posts": [
+          "ae86_ok/6652"
+        ]
+      },
+      {
+        "file": "LiveContainer+SideStore_LP1.0.1_秋名山.ipaLiveContainer_LP1.0.1_秋名山.ipa",
+        "name": "LiveContainer+SideStore_LP1.0.1_秋名山.ipaLiveContainer_LP1.0.1_秋名山",
+        "kind": "attachment",
+        "version": "",
+        "size": "3.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T13:25:42+00:00",
+        "post": "ae86_ok/6649",
+        "posts": [
+          "ae86_ok/6649"
+        ]
+      },
+      {
+        "file": "YTMusic_9.50.2_液态_秋名山.ipa",
+        "name": "YTMusic",
+        "kind": "attachment",
+        "version": "9.50.2",
+        "size": "121.1 MB",
+        "category": "音乐播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T11:26:58+00:00",
+        "post": "ae86_ok/6643",
+        "posts": [
+          "ae86_ok/6643"
+        ]
+      },
+      {
+        "file": "ResSet27-0.1.0.ipa",
+        "name": "ResSet27",
+        "kind": "attachment",
+        "version": "0.1.0",
+        "size": "158.1 KB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T10:21:18+00:00",
+        "post": "ae86_ok/6642",
+        "posts": [
+          "ae86_ok/6642"
+        ]
+      },
+      {
+        "file": "CarTV_1.2.0_双引擎.ipa",
+        "name": "CarT",
+        "kind": "attachment",
+        "version": "1.2.0",
+        "size": "16.4 MB",
+        "category": "影音播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T10:21:12+00:00",
+        "post": "ae86_ok/6641",
+        "posts": [
+          "ae86_ok/6641"
+        ]
+      },
+      {
+        "file": "airbeep-v3.0.8-unsigned.ipa",
+        "name": "airbeep",
+        "kind": "attachment",
+        "version": "3.0.8",
+        "size": "249.9 KB",
+        "category": "文件管理",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T04:24:14+00:00",
+        "post": "ae86_ok/6637",
+        "posts": [
+          "ae86_ok/6637"
+        ]
+      },
+      {
+        "file": "BiliSail-1.3.3+4-ios-arm64-unsigned.ipa",
+        "name": "BiliSail",
+        "kind": "attachment",
+        "version": "1.3.3",
+        "size": "46.5 MB",
+        "category": "影音播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T03:04:26+00:00",
+        "post": "ae86_ok/6636",
+        "posts": [
+          "ae86_ok/6636"
+        ]
+      },
+      {
+        "file": "Kumone-iOS-0.4.2.ipa",
+        "name": "Kumone-iOS",
+        "kind": "attachment",
+        "version": "0.4.2",
+        "size": "4.6 MB",
+        "category": "音乐播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T02:54:58+00:00",
+        "post": "ae86_ok/6635",
+        "posts": [
+          "ae86_ok/6635"
+        ]
+      },
+      {
+        "file": "HotCards-1.1.1_秋名山.ipa",
+        "name": "HotCards",
+        "kind": "attachment",
+        "version": "1.1.1",
+        "size": "5 MB",
+        "category": "文件管理",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-15T02:14:58+00:00",
+        "post": "ae86_ok/6634",
+        "posts": [
+          "ae86_ok/6634"
+        ]
+      },
+      {
+        "file": "LockIPCC27 (1).ipa",
+        "name": "LockIPCC27 (1)",
+        "kind": "attachment",
+        "version": "",
+        "size": "3.3 MB",
+        "category": "文件管理",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T18:06:35+00:00",
+        "post": "ae86_ok/6628",
+        "posts": [
+          "ae86_ok/6628"
+        ]
+      },
+      {
+        "file": "哔哩哔哩_9.23.1_纯净下载_秋名山.ipa",
+        "name": "哔哩哔哩",
+        "kind": "attachment",
+        "version": "9.23.1",
+        "size": "381.2 MB",
+        "category": "影音播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T16:58:58+00:00",
+        "post": "ae86_ok/6627",
+        "posts": [
+          "ae86_ok/6627"
+        ]
+      },
+      {
+        "file": "YouTube_21.50.4_YTKACE-1.2.2_iOS17.0+_秋名山.ipaYouTube_21.33.6_YTKACE-1.2.2_iOS16.x_秋名山.ipa",
+        "name": "YouTube",
+        "kind": "attachment",
+        "version": "21.50.4",
+        "size": "143.2 MB",
+        "category": "影音播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T13:23:29+00:00",
+        "post": "ae86_ok/6621",
+        "posts": [
+          "ae86_ok/6621"
+        ]
+      },
+      {
+        "file": "airbeep-v3.0.7-unsigned.ipa",
+        "name": "airbeep",
+        "kind": "attachment",
+        "version": "3.0.7",
+        "size": "251 KB",
+        "category": "文件管理",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T08:53:33+00:00",
+        "post": "ae86_ok/6612",
+        "posts": [
+          "ae86_ok/6612"
+        ]
+      },
+      {
+        "file": "Facet_0.2.1.ipa",
+        "name": "Facet",
+        "kind": "attachment",
+        "version": "0.2.1",
+        "size": "1.5 MB",
+        "category": "文件管理",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T06:02:02+00:00",
+        "post": "ae86_ok/6611",
+        "posts": [
+          "ae86_ok/6611"
+        ]
+      },
+      {
+        "file": "HotBox热盒_0.0.1_秋名山.ipa",
+        "name": "HotBox热盒",
+        "kind": "attachment",
+        "version": "0.0.1",
+        "size": "409.1 KB",
+        "category": "文件管理",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T05:59:02+00:00",
+        "post": "ae86_ok/6610",
+        "posts": [
+          "ae86_ok/6610"
+        ]
+      },
+      {
+        "file": "CarCanvas-v3.0.2-unsigned.ipa",
+        "name": "CarCanvas",
+        "kind": "attachment",
+        "version": "3.0.2",
+        "size": "844.5 KB",
+        "category": "签名与安装",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T04:26:01+00:00",
+        "post": "ae86_ok/6609",
+        "posts": [
+          "ae86_ok/6609"
+        ]
+      },
+      {
+        "file": "ForceDuo-2.1-unsigned.ipa",
+        "name": "ForceDuo",
+        "kind": "attachment",
+        "version": "2.1",
+        "size": "522.2 KB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-14T04:12:01+00:00",
+        "post": "ae86_ok/6605",
+        "posts": [
+          "ae86_ok/6605"
+        ]
+      },
+      {
+        "file": "ForceDuo-2.0-unsigned.ipa",
+        "name": "ForceDuo",
+        "kind": "attachment",
+        "version": "2.0",
+        "size": "519.9 KB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T16:48:18+00:00",
+        "post": "ae86_ok/6600",
+        "posts": [
+          "ae86_ok/6600"
+        ]
+      },
+      {
+        "file": "WQFiles_0.9.63_秋名山.ipa",
+        "name": "WQFiles",
+        "kind": "caption",
+        "version": "0.9.63",
+        "size": "3.7 MB",
+        "category": "文件管理",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T16:47:48+00:00",
+        "post": "ae86_ok/6598",
+        "posts": [
+          "ae86_ok/6598"
+        ]
+      },
+      {
+        "file": "Surge_4059_修复测试1.ipa",
+        "name": "Surge_4059_修复测试1",
+        "kind": "attachment",
+        "version": "",
+        "size": "54.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-13T10:57:28+00:00",
+        "post": "iosrxwy/15219",
+        "posts": [
+          "iosrxwy/15219"
+        ]
+      },
+      {
+        "file": "Facet_0.1.9_unsigned.ipa",
+        "name": "Facet",
+        "kind": "attachment",
+        "version": "0.1.9",
+        "size": "971.9 KB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-12T13:33:39+00:00",
+        "post": "iosrxwy/15208",
+        "posts": [
+          "iosrxwy/15208"
+        ]
+      },
+      {
+        "file": "airbeep-v3.0.4-iOS宝藏.ipa",
+        "name": "airbeep",
+        "kind": "attachment",
+        "version": "3.0.4",
+        "size": "253.8 KB",
+        "category": "文件管理",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-12T13:15:41+00:00",
+        "post": "iosrxwy/15204",
+        "posts": [
+          "iosrxwy/15204"
+        ]
+      },
+      {
+        "file": "X_12.51-NeoFreeBird_7.4.1_巨魔.tipaX_12.51-NeoFreeBird_7.4.1_自签.ipa",
+        "name": "X",
+        "kind": "attachment",
+        "version": "12.51",
+        "size": "256 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-10T15:56:40+00:00",
+        "post": "iosrxwy/15184",
+        "posts": [
+          "iosrxwy/15184"
+        ]
+      },
+      {
+        "file": "One-致敬韩寒.ipa",
+        "name": "One-致敬韩寒",
+        "kind": "attachment",
+        "version": "",
+        "size": "1.6 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-07T16:15:31+00:00",
+        "post": "iosrxwy/15163",
+        "posts": [
+          "iosrxwy/15163"
+        ]
+      },
+      {
+        "file": "WCLab_1.0.2.ipa",
+        "name": "WCLab",
+        "kind": "attachment",
+        "version": "1.0.2",
+        "size": "561.5 KB",
+        "category": "社交通讯",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-06T12:49:08+00:00",
+        "post": "iosrxwy/15145",
+        "posts": [
+          "iosrxwy/15145"
+        ]
+      },
+      {
+        "file": "APP_3.0.0.ipa",
+        "name": "APP",
+        "kind": "attachment",
+        "version": "3.0.0",
+        "size": "69.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-02T17:22:45+00:00",
+        "post": "iosrxwy/15116",
+        "posts": [
+          "iosrxwy/15116"
+        ]
+      },
+      {
+        "file": "LCSign-1.4-9.ipa",
+        "name": "LCSign",
+        "kind": "attachment",
+        "version": "1.4",
+        "size": "21.9 MB",
+        "category": "签名与安装",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-30T15:46:14+00:00",
+        "post": "iosrxwy/15097",
+        "posts": [
+          "iosrxwy/15097"
+        ]
+      },
+      {
+        "file": "LiLite-1.0.47-iOS宝藏.ipa",
+        "name": "LiLite",
+        "kind": "attachment",
+        "version": "1.0.47",
+        "size": "27.5 MB",
+        "category": "影音播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-28T15:32:23+00:00",
+        "post": "iosrxwy/15086",
+        "posts": [
+          "iosrxwy/15086"
+        ]
+      },
+      {
+        "file": "Reloc 1.0.6.ipa",
+        "name": "Reloc",
+        "kind": "attachment",
+        "version": "1.0.6",
+        "size": "4.2 MB",
+        "category": "音乐播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-28T15:21:47+00:00",
+        "post": "iosrxwy/15083",
+        "posts": [
+          "iosrxwy/15083"
+        ]
+      },
+      {
+        "file": "wloc.1.3(27系统).ipawloc.1.2.2(18-26系统).ipa",
+        "name": "wloc.1.3(27系统).ipawloc.1.2.2(18-26系统)",
+        "kind": "attachment",
+        "version": "",
+        "size": "2.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-28T15:18:05+00:00",
+        "post": "iosrxwy/15081",
+        "posts": [
+          "iosrxwy/15081"
+        ]
+      },
+      {
+        "file": "Atlas 2.4_iOS宝藏.ipa",
+        "name": "Atlas",
+        "kind": "attachment",
+        "version": "2.4",
+        "size": "4.2 MB",
+        "category": "照片管理",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-26T15:47:54+00:00",
+        "post": "iosrxwy/15061",
+        "posts": [
+          "iosrxwy/15061"
+        ]
+      },
+      {
+        "file": "Reloc-虚拟定位.ipa",
+        "name": "Reloc-虚拟定位",
+        "kind": "attachment",
+        "version": "",
+        "size": "4.2 MB",
+        "category": "音乐播放",
+        "summary": "",
+        "photo": "",
+        "date": "2026-11-26T15:43:34+00:00",
+        "post": "iosrxwy/15060",
+        "posts": [
+          "iosrxwy/15060"
+        ]
+      }
+    ],
     "channels": [
       {
         "channel": "ae86_ok",
@@ -3362,6 +4084,10 @@
         "matches": 1,
         "adsFiltered": 0,
         "rightsFiltered": 1,
+        "ipaCount": 35,
+        "documents": 58,
+        "hidden": 0,
+        "captions": 71,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -3382,6 +4108,10 @@
         "matches": 1,
         "adsFiltered": 0,
         "rightsFiltered": 1,
+        "ipaCount": 13,
+        "documents": 32,
+        "hidden": 0,
+        "captions": 63,
         "pages": 5,
         "partial": false,
         "candidates": []
