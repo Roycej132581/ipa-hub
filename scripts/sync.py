@@ -124,5 +124,6 @@ def sync():
     temp=OUT.with_suffix('.tmp')
     temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
     temp.replace(OUT)
+    (OUT.parent/"sources.json").write_bytes(hub.CONFIG.read_bytes())
 if __name__=='__main__':sync()
 

@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>来源管理 · IPA HUB</title>
+<style>
+body{background:#edf3fc;color:#18305a;font:16px/1.65 system-ui;margin:0 auto;max-width:700px;padding:26px 16px}section{padding:20px;background:white;border-radius:22px;margin-top:18px}h2{font-size:19px;margin:0 0 12px}h1{margin:8px 0}small,a{color:#2250bc}input,button,select,textarea{font:inherit;border-radius:12px;border:1px solid #c7d6ef;background:white;max-width:100%;box-sizing:border-box;padding:9px;color:inherit}input,select,textarea{display:block;margin-bottom:12px;width:100%}button{color:#1c51af;cursor:pointer}.blue{background:#204fc0;color:white}textarea{height:165px;font:13px monospace}.row{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:10px 0;overflow-wrap:anywhere}.row button{flex:none}p{font-size:14px}</style>
+<main><a href="./">‹ 应用目录</a><h1>同步源管理</h1><small id="info">加载中…</small>
+<section><h2>扩展来源</h2><div id="rows"></div><p>此处只管理扩展来源。内置的开发者订阅和 GitHub 项目保持不变。</p>
+<form id="add"><select id="kind"><option value="repo">GitHub 正式发布</option><option value="url">AltStore 格式订阅源</option></select><input id="name" placeholder="名称" required maxlength="60"><input id="address" placeholder="所有者/仓库名" required><input id="category" placeholder="应用分类（可选）" maxlength="30"><button id="save" disabled>添加到草稿</button></form></section>
+<section><h2>GitHub 待核对项目</h2><div id="discover"></div><p>自动找到的项目尚未审核。请核对发布者与分发许可后再加入。</p></section>
+<section><h2>提交配置</h2><p>草稿只在本页生效。复制配置后进入 GitHub，用它替换文件全部内容并提交到 main。仅仓库维护者能发布，提交后自动同步。请勿填写密钥或私有地址。</p><textarea id="json" readonly></textarea><button id="copy" disabled class="blue">复制配置</button>　<a target="_blank" rel="noopener" href="https://github.com/Roycej132581/ipa-hub/edit/main/scripts/sources.json">去 GitHub 提交 ↗</a><p id="msg" role="status"></p></section></main>
+<script>
+const $=id=>document.getElementById(id);
+let rows=[];
+function list(id,items,label,action){
+ const box=$(id);box.replaceChildren();if(!items.length)box.textContent='暂无记录';
+ items.forEach((text,i)=>{const p=document.createElement('div'),s=document.createElement('span'),b=document.createElement('button');p.className='row';s.textContent=text;b.textContent=label;b.onclick=()=>action(i);p.append(s,b);box.append(p)})
+}
+function render(){list('rows',rows.map(x=>x.name+' · '+(x.repo||x.url)),'从草稿移除',i=>{rows.splice(i,1);render()});$('json').value=JSON.stringify(rows,null,2);$('msg').textContent=''}
+$('kind').onchange=()=>{$('address').placeholder=$('kind').value==='repo'?'所有者/仓库名':'https://example.org/apps.json';$('category').hidden=$('kind').value==='url'};
+$('add').onsubmit=e=>{e.preventDefault();const name=$('name').value.trim(),kind=$('kind').value,a=$('address').value.trim();
+ if(!name||rows.length>=40||rows.some(x=>x.name===name||x[kind]?.toLowerCase()===a.toLowerCase())||!(kind==='repo'?/^[a-zA-Z0-9-]+\/[a-zA-Z0-9_.-]+$/.test(a)&&!/^\.{1,2}$/.test(a.split('/')[1]):/^https:\/\/[a-z0-9.-]+\.[a-z]+(\/[^?#\\]*)?$/.test(a)))return alert('请检查格式、重复来源或数量上限（40 个）');
+ rows.push({name,[kind]:a,category:kind==='repo'?$('category').value.trim():''});render();e.target.reset();$('kind').onchange()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('json').value);$('msg').textContent='已复制，请在 GitHub 中核对后提交。'}catch{$('json').select();$('msg').textContent='已选中配置，请手动复制。'}};
+Promise.all(['sources.json','catalog.json'].map(async u=>{let r=await fetch(u,{cache:'no-store'});if(!r.ok)throw Error();return r.json()})).then(([sources,data])=>{
+ rows=sources;render();$('copy').disabled=$('save').disabled=false;$('info').textContent='线上目录共 '+data.apps.length+' 款 · '+new Date(data.updated).toLocaleString();
+ const found=data.discovery||[];list('discover',found,'填入',i=>{$('kind').value='repo';$('kind').onchange();$('name').value=found[i].split('/')[1];$('address').value=found[i];$('address').focus()})
+}).catch(()=>{$('info').textContent='读取失败，请刷新后重试。'});
+</script></html>

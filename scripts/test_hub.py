@@ -21,7 +21,7 @@ class TestHub(unittest.TestCase):
         projects=[]
         rules=hub.configure(projects,[])
         self.assertIn('aidoku/aidoku',rules['repos'])
-        with patch.object(sync,'get_json',return_value=[dict(tag_name='1',assets=[dict(name='Aidoku.ipa',state='uploaded',browser_download_url='https://github.com/Aidoku/Aidoku/releases/download/1/Aidoku.ipa')])]):
+        with patch.object(sync,'get_json',side_effect=lambda url: {} if '/releases?' not in url else [dict(tag_name='1',assets=[dict(name='Aidoku.ipa',state='uploaded',browser_download_url='https://github.com/Aidoku/Aidoku/releases/download/1/Aidoku.ipa')])]):
             self.assertEqual(sync.release_project(projects[0])['name'],'Aidoku')
     def test_discovery(self):
         def fake(url):
