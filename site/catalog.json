@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:30:47.652143+00:00",
+  "updated": "2026-12-18T06:32:29.751581+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -3949,16 +3949,61 @@
   "format": 2,
   "discovery": [
     "mengangs/ipadn",
-    "noneedtobesad7-sketch/Livebox",
-    "faroukbmiled/RyukSign",
+    "mirazbakis/AltLoad",
     "Visxoz/Lily-ios",
-    "FrizzleM/SideInstaller"
+    "noneedtobesad7-sketch/Livebox",
+    "faroukbmiled/RyukSign"
   ],
   "discoveryCached": false,
   "telegram": {
-    "checked": "2026-12-18T00:31:59.159925+00:00",
+    "checked": "2026-12-18T06:33:40.098185+00:00",
     "mode": "preview-metadata",
     "records": [
+      {
+        "file": "Terminal_Jailed-light.ipa",
+        "name": "Terminal_Jailed-light",
+        "kind": "attachment",
+        "version": "",
+        "size": "1.1 GB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-18T04:21:31+00:00",
+        "post": "trollersteamvn/5436",
+        "posts": [
+          "trollersteamvn/5436"
+        ]
+      },
+      {
+        "file": "Мой NTS v2.3.0 (@appbankRU).ipa",
+        "name": "Мой NTS",
+        "kind": "attachment",
+        "version": "2.3.0",
+        "size": "73 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-18T04:09:21+00:00",
+        "post": "appbankRU/3378",
+        "posts": [
+          "appbankRU/3378"
+        ]
+      },
+      {
+        "file": "TikTok_48.2.0_折腾版_秋名山.ipa",
+        "name": "TikTok",
+        "kind": "attachment",
+        "version": "48.2.0",
+        "size": "566.3 MB",
+        "category": "音乐播放",
+        "summary": "📱 TikTok 开心版",
+        "photo": "",
+        "date": "2026-12-18T02:22:01+00:00",
+        "post": "ae86_ok/6719",
+        "posts": [
+          "ae86_ok/6719"
+        ]
+      },
       {
         "file": "哔哩哔哩_9.24_纯净下载_秋名山.ipa",
         "name": "哔哩哔哩",
@@ -5784,21 +5829,6 @@
         ]
       },
       {
-        "file": "Мой NTS v2.1.0 (@appbankRU).ipa",
-        "name": "Мой NTS",
-        "kind": "attachment",
-        "version": "2.1.0",
-        "size": "59.8 MB",
-        "category": "其他应用",
-        "summary": "",
-        "photo": "",
-        "date": "2026-11-30T16:39:00+00:00",
-        "post": "appbankRU/3220",
-        "posts": [
-          "appbankRU/3220"
-        ]
-      },
-      {
         "file": "LCSign-1.4-9.ipa",
         "name": "LCSign",
         "kind": "attachment",
@@ -5811,21 +5841,6 @@
         "post": "iosrxwy/15097",
         "posts": [
           "iosrxwy/15097"
-        ]
-      },
-      {
-        "file": "MyFlow Endless Music v1.2 (@appbankRU).ipa",
-        "name": "MyFlow Endless Music",
-        "kind": "attachment",
-        "version": "1.2",
-        "size": "15.3 MB",
-        "category": "音乐播放",
-        "summary": "",
-        "photo": "",
-        "date": "2026-11-30T14:18:44+00:00",
-        "post": "appbankRU/3215",
-        "posts": [
-          "appbankRU/3215"
         ]
       },
       {
@@ -6964,7 +6979,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/tFQZi-RfPQPU8na-pLnQl4UTJkUUpMyiHeLZUxZLesaBLM-OwTzwIZN7yscsWYgB-RVigZRtvRAjOg5WIZylb-hfy4_rnWt7xc0kN4Bv9w3m3fgTmnNmc2v-GGi59IBTXZKNRfAytQ1SZOpdtMmPZybBQo8JMd70KiFpqS1yP04RDAcGkmCXDWwHtrmisJghUDEYXgNSzvlLO2Qs7liNHgeHjfsIaWF1c8ykjYqSSBMsu0B0NdsuEnhKg7zQiXkGI1rPGMurc6ldISTmNLttk1AZgawsXMg3Ckyo-9p4mk-ou2NzVrPFaXviU0kflEpS-H9W6oAG0mVRPiWoxUWTvA.jpg",
+        "photo": "https://cdn4.telesco.pe/file/hvJmNpCrUUhehtR4RdqBZXIU0BhJZM03j-_MiS13ZBI9tc34irt7tU62x_h386HpgU4Cx03d-oAyKoHwdr-GmA_6M3tARNMDGPZ0lT45XS25iIb9R4UDCAhbiZr4W7grzMqx0LNt9Hq1_d7nV610Lz8yIZGWAwpNn1x_ZWzE98npUXIw8snt3bMlYYokPyWSZ51zfUq_KBsaGo3DPzfeQh80XlscmWNeR8JdrKZSRjfA2wJAlJ9zjUAbKcwWFrjT7ZPMK-lHR4tWNZAtoACjPAy_5gwLS5KrgIJ3BohmOvuGd6-OFWwdQc379k5e6F0x_6Lr5DaOAUyHRohh2TtfOQ.jpg",
         "date": "2026-05-26T13:52:08+00:00",
         "post": "ipafire/4358",
         "posts": [
@@ -7159,7 +7174,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/S8UW1YckuoHDnK-uWmdsetfPlESAHCzIxCZjlGUon0CD39Ao5UFzFUPO7x97esrEcEu9VsGo1XtMym9ycGBv_PZUzV9IZqpqTanXZDW2b31NMNPedHcaQZIJltYWRVRVWXTr9SHJNGAegXFTgifDkbIT0JkUu4Ha9Re0WHckJwzrfJq01mP_E7CUs1fRgiRrzVlz4kNSAgFq9WDDm_SIeOrHbJO7oJJ_woqoXZjDrpYwr-3W4LV3SHT1fiDrVgnHuFfx-s5pDCE47906KH1bYBcTFzyavJqFJDXy3z_8NoCpJ0pJMtdm_t4eDPwyfkzxyo6aQlBVmVAYsWn3F2IQPA.jpg",
+        "photo": "https://cdn4.telesco.pe/file/MddwTtft2N7hwmNGWJcj6kPNAKjmCvq5LkVWqizyO3l8hXT-ui9yOdujJt_hHXoGEcPo3CmgtqKqoJns-gS0t2elMevgrPMSOnCsLfNwCgGvVjc523QSDFeS4hvF9cuyO6_6Yu7066_12WRch3tztA-fGc6NwijMMDPObjraDrQoohKyvJeRWRUNxpM8c5ioFTyV4fIU70YYI9vgBe31dEvEwhdB8ZBXFV36daHjx1agumr-o78oNhWxCF0p63gHY-z9YR1VIRwt5Ea1UPxc42k2Sbo26EjXGK6KfMLH5g_SFBkpWRSxOWh-sgf8QXdqpjgCCwFgjJZL8mxt-X1Z7w.jpg",
         "date": "2026-03-19T09:19:08+00:00",
         "post": "ipaworldd/5934",
         "posts": [
@@ -7174,7 +7189,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/J9CiFiPfioLFI9eIeAQfha6wyDzFmqlL2DbJUTBVT8eEzZWW0nq8HK9fmlYmQSV_khIhJheVp0vGGTp7jAGaigQSVx3knTsHKENVD6IYeMNjEOZ5_X8nCPAEpGppozr7P-9q3y4lDO4ePvWXzQSoN9_9_7cZPPpjVfbkZFM4ranlL4z39eWA-Ed6bgQsVPBkOsMotcv0S0r4xopUADrySRUZ88xwVD2-s1-QnlshLZmnCYpMULJgma50umjkxkNPJzxBTfeOpe4rjsFyhTJa08MRLOXNkq3_gSsJ-Nx_ki4m62Yjpn02ngOk-ZdpTeyKy2Zii7oyjMcMjloj8p14sQ.jpg",
+        "photo": "https://cdn4.telesco.pe/file/l__jQhg0s1SRB3J6m5bscttsnuZK3cV-l-vOnL_ef4F1PmkwaCCNlHHAT5I0Gpu6Lhb0SA9L88615muXzNhbu-VbgQvAmkm8C8cIOkH1HYaTnp3j1u9LaUQayRUxdoZxHVjrXe7ek-DoPL21vvJZ3MNAJQteHwbK6daT-O77IRv7yXmKdY_RC9zilanB9UckMJu2oz5fPBZGo4cMJ93yh3Gps2_kkb-6cHRoczPDMEk6hP4e3YH6mu0KbfqMXtzd14S3qfYGSgZ-QWpRX-_6NHeqS3R3BUhhQFK8_vnNQ1mItaiyfTPt6JXi83bO5Tr9j2KoeFGInSGGpPYhNYUAGw.jpg",
         "date": "2026-03-19T09:18:57+00:00",
         "post": "ipaworldd/5932",
         "posts": [
@@ -7204,7 +7219,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/lJp-teDKFtQOzmFvnZy0pBgJbhuenl_qiGW0velTPYrsUU5XGNiOYUR-7szaUmZ7m1_v8RORRLljWFRlaglRHti64YsSfAGoFAWTI9XqmHcZ2zdyU2QBDC6wcZ1eFvgcXEzYFJlLz9MwTIhjqXaE0H-39ReIq_qKW1VdeoirAne6hxtfABFLSz0FalFuMPZdMfRr7HxUhdOlTeVuj-yTRIS305L_Q9WP4V_LK5MxaUtEiCOiw5zlbKizFl1UB6eecwyBnuKHwGx9CyBZb5Cr4n8BC7kPlZmU3ArXGPm3j1sKO4AgRPz_ZAm6DAK-lerEN6SPHIODYgucWYwwbjPbvw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/N3gv7mANrArOJwCTG50HQ19wpRPsZqlZjEgBEEa_2-M_6zqfmCHfnL2Y3Gliz0j_r_T_kKkicJyXm4_heFFrTkuyCKkEutTuSCpJR1w90jlsSnls_1rIICkOEhgayPHwX_nnOH2lZ14Gce1S_MsVXX58feaEa-_CavrDWWjbRL6uzf5_rcd9QPQWOV8R6QjnPl0kPiZs-SUkRsTNEcSU4LdrFghsbKgWKUzmVwbujsaVhOrQsMjD-ZhSyLsYnIrvPvfTp4cDlUNco08bVHJbprHhbSYxEfOOk6ZSBLxnejeptIYHZUvqaUrJ9D7wj5SXm0_j_wEYG6vxX36QvdmRuQ.jpg",
         "date": "2026-03-04T10:05:18+00:00",
         "post": "ipaworldd/5926",
         "posts": [
@@ -7220,7 +7235,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/lJp-teDKFtQOzmFvnZy0pBgJbhuenl_qiGW0velTPYrsUU5XGNiOYUR-7szaUmZ7m1_v8RORRLljWFRlaglRHti64YsSfAGoFAWTI9XqmHcZ2zdyU2QBDC6wcZ1eFvgcXEzYFJlLz9MwTIhjqXaE0H-39ReIq_qKW1VdeoirAne6hxtfABFLSz0FalFuMPZdMfRr7HxUhdOlTeVuj-yTRIS305L_Q9WP4V_LK5MxaUtEiCOiw5zlbKizFl1UB6eecwyBnuKHwGx9CyBZb5Cr4n8BC7kPlZmU3ArXGPm3j1sKO4AgRPz_ZAm6DAK-lerEN6SPHIODYgucWYwwbjPbvw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/N3gv7mANrArOJwCTG50HQ19wpRPsZqlZjEgBEEa_2-M_6zqfmCHfnL2Y3Gliz0j_r_T_kKkicJyXm4_heFFrTkuyCKkEutTuSCpJR1w90jlsSnls_1rIICkOEhgayPHwX_nnOH2lZ14Gce1S_MsVXX58feaEa-_CavrDWWjbRL6uzf5_rcd9QPQWOV8R6QjnPl0kPiZs-SUkRsTNEcSU4LdrFghsbKgWKUzmVwbujsaVhOrQsMjD-ZhSyLsYnIrvPvfTp4cDlUNco08bVHJbprHhbSYxEfOOk6ZSBLxnejeptIYHZUvqaUrJ9D7wj5SXm0_j_wEYG6vxX36QvdmRuQ.jpg",
         "date": "2026-03-04T10:05:18+00:00",
         "post": "ipaworldd/5926",
         "posts": [
@@ -7236,7 +7251,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/pNMcz3VR7nX2UCUqeGinCZmh8tIceq8pbx0gyTjkkHFf_RrY-GpJCzxYbJaw-26yPNqDQa6mNphWBMiSprzXcwI0iIPl52i8OOunpvShdwpc4W9xqqE6sKOdKsl7Pljo77gVkpFH8AuWI6AxVyv_-3_q_h_2zd9vHbNbKF9aUampykhj3KLsrANBWguNxSWucFx-jHt3BvjlqyfuEBaQBiyYWe3LGSyFDbFwOWyhhiK38KDcc_waatbuQ06Ieox9T_8J0f-QkVAs_nvV56prJIUmvLNaiifWRkSnKWvqNGCjGP6J2uO-BggO69gmXHNbrFpIvIQdzBpvV8dPQLG7TA.jpg",
+        "photo": "https://cdn4.telesco.pe/file/KHvOb5Cvlp5RrkCb13kfW2m5ucq6x2i2wscSASoFsgSLLZYKFB119wd3plonMib8Nzu0Jv4uqAhU6sjbK_4F2MlMBoLti98Vruw1OmknAdvw0ygNpdinU6UxnwMeAiK9WNszMOVy0Mw4ll2fhD_4TGK-zRMmrF1Nk_Q30x7qngeIBpPSx5RoUUCQnmP4QdWNAkZjwTyWbaa7kS9ft-q4u4Ub_nIXvJc9r8rEKfguWZ9dCBXhT-4NmYMTFfJ7Aj9hixm1RWMaziQI_7b9A-V1i9tCS3M9xt50tALxz1tA6syedp1b7ORRL9iw03fQXvOLDCRnDFTXI9St8kMa2WhvmA.jpg",
         "date": "2026-02-28T15:30:02+00:00",
         "post": "ipaworldd/5922",
         "posts": [
@@ -7251,7 +7266,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/d-Zx90z2b0bgRGBeG3cROmw99vVBGRz9omU5_8WjWurgYgTjVcnlyXX6XBY2W3c9oNScmelKpnydIOC9BKf8Iij1rPminkJwW1Duhveq5nKb59-38TRpxZJgWvMRYol_NJTWo_SKO4X81mt6FaLd-L8i_sPCIWFbIRdIl9F9_-G45p2XklwVKJqYZa_k1dmz6Ei8HWwxx1LchaPNh80ismjjWCpL848ic88IpFYuVeoU2OzRSHefGJ6QA_kJkVlMUVxl6RwaxW5-YJwTsc2PlJpZfnUsleUjBOIx61wYtRH4Lwz2awT96kuFxZAWxAvSO0kJlmS7I4k8UXdPmOBsog.jpg",
+        "photo": "https://cdn4.telesco.pe/file/fEae0C4FE5LWFRDH_lou-IMJjjr-FC4eF6ud3NRENR6fC8oO8qF1UlUqp_PCedyRFROBZDge-genxmSfb9m1f1OWgrQcEPkSxH51ywIZXgilg2wGM6xjAMlla0XWh5ZtejR7Gqs00eKHsjkZkd2uGUHY1MPLvmQKgMPzYy-AJjN3xKutIYnvJfmHcDdNkItv9r7HKNNyCxzSoeptreiqCAHxh_IxYsK4PXIdp0vpmJ1eJMcK53iWI_9OhBasXCkCocLKZxolatzUzMLy5PjoIpSnueE38dL9skb0u1WX7gUR6hjshRzGyGrSVVmjq6OLqgW-R3jEtv9Klvj7sliQ5Q.jpg",
         "date": "2026-02-27T17:02:26+00:00",
         "post": "ipaworldd/5920",
         "posts": [
@@ -7266,7 +7281,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/d-Zx90z2b0bgRGBeG3cROmw99vVBGRz9omU5_8WjWurgYgTjVcnlyXX6XBY2W3c9oNScmelKpnydIOC9BKf8Iij1rPminkJwW1Duhveq5nKb59-38TRpxZJgWvMRYol_NJTWo_SKO4X81mt6FaLd-L8i_sPCIWFbIRdIl9F9_-G45p2XklwVKJqYZa_k1dmz6Ei8HWwxx1LchaPNh80ismjjWCpL848ic88IpFYuVeoU2OzRSHefGJ6QA_kJkVlMUVxl6RwaxW5-YJwTsc2PlJpZfnUsleUjBOIx61wYtRH4Lwz2awT96kuFxZAWxAvSO0kJlmS7I4k8UXdPmOBsog.jpg",
+        "photo": "https://cdn4.telesco.pe/file/fEae0C4FE5LWFRDH_lou-IMJjjr-FC4eF6ud3NRENR6fC8oO8qF1UlUqp_PCedyRFROBZDge-genxmSfb9m1f1OWgrQcEPkSxH51ywIZXgilg2wGM6xjAMlla0XWh5ZtejR7Gqs00eKHsjkZkd2uGUHY1MPLvmQKgMPzYy-AJjN3xKutIYnvJfmHcDdNkItv9r7HKNNyCxzSoeptreiqCAHxh_IxYsK4PXIdp0vpmJ1eJMcK53iWI_9OhBasXCkCocLKZxolatzUzMLy5PjoIpSnueE38dL9skb0u1WX7gUR6hjshRzGyGrSVVmjq6OLqgW-R3jEtv9Klvj7sliQ5Q.jpg",
         "date": "2026-02-27T17:02:26+00:00",
         "post": "ipaworldd/5920",
         "posts": [
@@ -7281,7 +7296,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/EXopZzvDQ3aDiVbzWUNxjMn-Ex0zbKExY7RNVOsA_GlBlE45Ohsv2zujGzN9fSqu_81mlz54WrmCaI8PcTUELTJkVtBEqa0s4E7SNzw5EFXwc2iumIsqDLV3X0ZA_8WFpGLJpZGZJ6Ynhqk9bJ36LE1u5BDh94jd2iV8zI3mBKcAK12FhziN-bLqCWECw0iONgwX8GV5md23N_hoax9_iPEnq1emYy_UawUMapxzIjTrYqaRB2Eb7PXYvzaSqVWTVZLybG3aTOkqmAnBZgPtBE0tmFZ3rjWgiRX48PNhlLIcW2YnlTz7ONiDSTZsU41qE44cYrI77YXYVnVUxwCDig.jpg",
+        "photo": "https://cdn4.telesco.pe/file/sD67Dl3IFu4g-W4bLCYagRa_YNJn2UDCKM9VVE2TzxwPy4Sq4NxQb7V1kRXLigdadCIBM-gOKJwzMMedRg7bKfh726DTJhfXcVV3lLzqNJx1lgtmgXpUZxQOjOQ_kLOV8r2UopdobZy1wY29F_S8E5gZEJQUeMSCShoii4GNUp6L5j8cbLtSQc5ZF5Yjf-RFgwyqRaMq6ELdNDeKFYwl0i4zfGJXzRhzQUuHqI2y096E3x3-bzod7TnAD0fbR85tRtq5mkJXVEypjEmJ-oM8_rqWgULztIffB87hjNWvSNhSqFKKPFfuDbSwlmOnwUvg5OZGAtgKOpOw4SbU2UOMhQ.jpg",
         "date": "2026-02-08T15:43:44+00:00",
         "post": "ipaworldd/5911",
         "posts": [
@@ -8527,15 +8542,15 @@
       {
         "channel": "ae86_ok",
         "state": "ok",
-        "messages": 70,
+        "messages": 71,
         "matches": 5,
         "adsFiltered": 0,
         "rightsFiltered": 3,
         "title": "AE86秋名山iOS软件商店",
-        "ipaCount": 43,
-        "documents": 58,
+        "ipaCount": 44,
+        "documents": 59,
         "hidden": 0,
-        "captions": 70,
+        "captions": 71,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -8595,15 +8610,15 @@
       {
         "channel": "iosjumo",
         "state": "ok",
-        "messages": 63,
+        "messages": 60,
         "matches": 0,
         "adsFiltered": 0,
-        "rightsFiltered": 63,
+        "rightsFiltered": 60,
         "title": "iOS 越狱巨魔玩家",
         "ipaCount": 0,
-        "documents": 62,
+        "documents": 59,
         "hidden": 0,
-        "captions": 63,
+        "captions": 60,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -8643,7 +8658,7 @@
       {
         "channel": "tossichannel",
         "state": "ok",
-        "messages": 94,
+        "messages": 92,
         "matches": 0,
         "adsFiltered": 1,
         "rightsFiltered": 1,
@@ -8651,7 +8666,7 @@
         "ipaCount": 1,
         "documents": 1,
         "hidden": 0,
-        "captions": 93,
+        "captions": 91,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -8683,7 +8698,7 @@
         "ipaCount": 1,
         "documents": 1,
         "hidden": 0,
-        "captions": 79,
+        "captions": 78,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -8827,15 +8842,15 @@
       {
         "channel": "appbankRU",
         "state": "ok",
-        "messages": 96,
+        "messages": 92,
         "matches": 0,
         "adsFiltered": 0,
         "rightsFiltered": 0,
         "title": "",
-        "ipaCount": 19,
-        "documents": 20,
+        "ipaCount": 18,
+        "documents": 19,
         "hidden": 0,
-        "captions": 86,
+        "captions": 82,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -8932,15 +8947,15 @@
       {
         "channel": "trollersteamvn",
         "state": "ok",
-        "messages": 66,
+        "messages": 67,
         "matches": 1,
         "adsFiltered": 0,
         "rightsFiltered": 1,
         "title": "",
-        "ipaCount": 38,
-        "documents": 35,
+        "ipaCount": 39,
+        "documents": 36,
         "hidden": 0,
-        "captions": 64,
+        "captions": 65,
         "pages": 5,
         "partial": false,
         "candidates": []
