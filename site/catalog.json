@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:22:45.214305+00:00",
+  "updated": "2026-12-19T22:04:50.549254+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -3957,17 +3957,47 @@
   },
   "format": 2,
   "discovery": [
+    "mirazbakis/AltLoad",
+    "mengangs/ipadn",
     "noneedtobesad7-sketch/Livebox",
     "Duke486/PixAP",
-    "MiohalationM/BiliArknights-IPA-Patcher",
-    "FrizzleM/SideInstaller",
-    "mengangs/ipadn"
+    "MiohalationM/BiliArknights-IPA-Patcher"
   ],
   "discoveryCached": false,
   "telegram": {
-    "checked": "2026-12-19T18:24:48.337330+00:00",
+    "checked": "2026-12-19T22:05:53.746813+00:00",
     "mode": "preview-metadata",
     "records": [
+      {
+        "file": "AutoRunLite_0.3.0-1.ipa",
+        "name": "AutoRunLite",
+        "kind": "attachment",
+        "version": "0.3.0",
+        "size": "1.8 MB",
+        "category": "文件管理",
+        "summary": "🔅 AutoRunLite 启动项管理",
+        "photo": "",
+        "date": "2026-12-19T19:49:46+00:00",
+        "post": "ae86_ok/6743",
+        "posts": [
+          "ae86_ok/6743"
+        ]
+      },
+      {
+        "file": "X_12.53_原版NFB7.5.0_秋名山.ipa",
+        "name": "X",
+        "kind": "attachment",
+        "version": "12.53",
+        "size": "267.3 MB",
+        "category": "社交通讯",
+        "summary": "📌 原版NFB，没任何修改，推特增强插件，超多自定义功能，插件入口：长按首页顶部X图标。",
+        "photo": "",
+        "date": "2026-12-19T19:23:47+00:00",
+        "post": "ae86_ok/6738",
+        "posts": [
+          "ae86_ok/6738"
+        ]
+      },
       {
         "file": "LCSign-1.6-1.ipa",
         "name": "LCSign",
@@ -5205,14 +5235,13 @@
         "version": "1.2.0",
         "size": "16.4 MB",
         "category": "其他应用",
-        "summary": "⏺ CarPlay 应用",
+        "summary": "",
         "photo": "",
         "date": "2026-12-15T13:27:42+00:00",
         "post": "jtisvn/2626",
         "posts": [
           "jtisvn/2626",
-          "trollersteamvn/5383",
-          "ae86_ok/6641"
+          "trollersteamvn/5383"
         ]
       },
       {
@@ -5276,36 +5305,6 @@
         ]
       },
       {
-        "file": "YTMusic_9.50.2_液态_秋名山.ipa",
-        "name": "YTMusic",
-        "kind": "attachment",
-        "version": "9.50.2",
-        "size": "121.1 MB",
-        "category": "音乐播放",
-        "summary": "⏺ 注入 Ultimate插件 带来不一样的体验，选项在YTM设置里。插件已N久无更，功能（如下载）失效很正常！",
-        "photo": "",
-        "date": "2026-12-15T11:26:58+00:00",
-        "post": "ae86_ok/6643",
-        "posts": [
-          "ae86_ok/6643"
-        ]
-      },
-      {
-        "file": "ResSet27-0.1.0.ipa",
-        "name": "ResSet27",
-        "kind": "attachment",
-        "version": "0.1.0",
-        "size": "158.1 KB",
-        "category": "其他应用",
-        "summary": "⏺ 在 iOS 27 上设置自定义显示分辨率。",
-        "photo": "",
-        "date": "2026-12-15T10:21:18+00:00",
-        "post": "ae86_ok/6642",
-        "posts": [
-          "ae86_ok/6642"
-        ]
-      },
-      {
         "file": "Resident Evil 4 [v1.0.7].ipa",
         "name": "Resident Evil 4",
         "kind": "attachment",
@@ -5351,79 +5350,18 @@
         ]
       },
       {
-        "file": "airbeep-v3.0.8-unsigned.ipa",
-        "name": "airbeep",
-        "kind": "attachment",
-        "version": "3.0.8",
-        "size": "249.9 KB",
-        "category": "文件管理",
-        "summary": "🟡 AirBeep 是一款 iOS 工具，用于静音系统内置的通话录音提示音。首次静音时会自动备份原始提示音，之后随时可从备份中恢复原音。",
-        "photo": "",
-        "date": "2026-12-15T04:24:14+00:00",
-        "post": "ae86_ok/6637",
-        "posts": [
-          "ae86_ok/6637"
-        ]
-      },
-      {
-        "file": "BiliSail-1.3.3+4-ios-arm64-unsigned.ipa",
-        "name": "BiliSail",
-        "kind": "attachment",
-        "version": "1.3.3",
-        "size": "46.5 MB",
-        "category": "影音播放",
-        "summary": "📺 BiliSail（哔帆）",
-        "photo": "",
-        "date": "2026-12-15T03:04:26+00:00",
-        "post": "ae86_ok/6636",
-        "posts": [
-          "ae86_ok/6636"
-        ]
-      },
-      {
-        "file": "Kumone-iOS-0.4.2.ipa",
-        "name": "Kumone-iOS",
-        "kind": "attachment",
-        "version": "0.4.2",
-        "size": "4.6 MB",
-        "category": "音乐播放",
-        "summary": "🎵 雲の音 — 第三方网易云",
-        "photo": "",
-        "date": "2026-12-15T02:54:58+00:00",
-        "post": "ae86_ok/6635",
-        "posts": [
-          "ae86_ok/6635"
-        ]
-      },
-      {
-        "file": "HotCards-1.1.1_秋名山.ipa",
-        "name": "HotCards",
-        "kind": "attachment",
-        "version": "1.1.1",
-        "size": "5 MB",
-        "category": "文件管理",
-        "summary": "⏺ iOS 15.0 至 27.3 (RC) 具体自测",
-        "photo": "",
-        "date": "2026-12-15T02:14:58+00:00",
-        "post": "ae86_ok/6634",
-        "posts": [
-          "ae86_ok/6634"
-        ]
-      },
-      {
         "file": "WQFiles_0.9.72_秋名山.ipa",
         "name": "WQFiles",
         "kind": "attachment",
         "version": "0.9.72",
         "size": "3.8 MB",
         "category": "其他应用",
-        "summary": "WQFiles_0.9.71巨魔版_秋名山.tipa💠 WQFiles 文件管理",
+        "summary": "",
         "photo": "",
         "date": "2026-12-15T01:53:38+00:00",
         "post": "trollersteamvn/5366",
         "posts": [
-          "trollersteamvn/5366",
-          "ae86_ok/6632"
+          "trollersteamvn/5366"
         ]
       },
       {
@@ -7432,7 +7370,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/Z_EBhr_4eJWa2ICs8I5dCG4kRjCtF_uy_3EaKabrCeEecVTze8HS1ZkPywOugYGVesWtDSLNvaVOaid7lUY14dzxEaYPNkamM6h4kfn44ugd2GbeoB7ZJ2KaJ5kTwXM1fP0Y10-uk020mf3DiP8neYVcuRScl-d486qWOoUPwJ4xbIQB_rJClHNN1srPsw_W8BxFeDOojnadtih6MFTciBeq_0uq-pvcsy9OVHyZg6m10eMRsvxSmvScDNZV-g-DZql7UYDYg1kd40IAd5jJTuDFwla2-9xxAxH0OMnT5NCwGpNUs64-Iwa6-Cwtk2OEVn2fkAEpMXxVlePi0NVDuw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/Y8MoMonjR1Vb1tIZZuif9fol6iok4VoGOWnCdwwlnyPlndn6gqiqGwqlhFIPqK2LBFbHBC54RdaFRm7nBSk4jXH_SurAtcUnIKMXBEvdbEk-TtPC4C8C4NoX5GN-_GphlZrARi9gvtaJrVbDxJ0omU4VIGsvZpiID_y9qJ_g-gPkbYQoPvphUBoahIan0_yKuvhkAultjzt63FD6-3vtNuPCqDPsuqoJk8CibrI13-UXFPWJBjaTbdwM_msC29RDAy2_UIbLrN_3wlriFDpm4SHb3yN-DKLxpt72e8uqrvvzZI0C1yYMSp9L_kdhapv_8jkXlRcE1p1SBPG6lsRSbQ.jpg",
         "date": "2026-05-26T13:52:08+00:00",
         "post": "ipafire/4358",
         "posts": [
@@ -7627,7 +7565,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/kL6dfXhMyLKMiIIYaCi3119m-TDBlwpey5djZfLn0rCx2nCCVFWoel3Vp_Gs04Od3WxMZ37znJR8ObYnQFSICZ1Ux-yQG_dgtqqweuomINYoB3VcSm0_qjQTmH5nUWb0j0Tsvruyk7T1uXkdcWa4vAk8tiL5fYHW2wn1cbHD2Mzo0ILO96E_-owE2Ix5XSiabXJTApuaENuV56R48zTorh0VKqVzDA7tr8K1gZlsT383WbtHXL7JVKFE_8_NFrSQTx9WqTq0IOrzH5s1QaA_AFaZO0rNtWADmAzs0LZvf96xM3MJwOt9cTxa6okYp6x6plvV1pf4G804mfG2c-lwwQ.jpg",
+        "photo": "https://cdn4.telesco.pe/file/qwx8b3WDIiAzlG31TmFh-ka6eyIi8RLYFgn6Tt-jZTwBuKe6Cm0IODrPq5_XvnYsEI4kj5X-j7E2KNWNsS179udRRLpMR7O7EjKxN8QPaB3Fo2aqToudurQCZSpKHYP7-CEonn5qgqsA_ihEwwjba5rxLf5KR80tUW4RABgUJFeiEBHda54uTJiWp7lWtzAFRz7Q2s7Aw__BwpavTyFiP1vY7DwZlDwmdx6OsMUdcqDorlrzLTNUeVJjqpIqsn2t-Mf8X_N8paMfUFKG9UtmpmmoOBU9afCZgDbVeZAxdNL8QjI-Hb6t7YWaxsFV479eT-NGUX27ZWdH5NyRdsrdAw.jpg",
         "date": "2026-03-19T09:19:08+00:00",
         "post": "ipaworldd/5934",
         "posts": [
@@ -7642,7 +7580,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/rZkU3VGbz5cojmHmW-3suJ9yfNnAjxDEj-Ws1h_0eQ9ZTrM-sNt-gpF3Y0Z-aaNYZ-FuA5GdcCmlmWsqxp0zAuFBxJUm-fC26hCkSq67DfIgf1EVoG_Zv1Ku3XGrELR5XGpcZwRdBtCrjiuPvJwQ4-guz2sGatGn8fD26rioj2Zj-mVDj1DsTRaCB6-B3wwEHuS5RTb24VihGIGQ8t9HD29ycm7PXtNsfl4yL6pdWRKBeLXuMqBLYW2BE4vnYTxP_sQSfosRb-IDAOSISxk7p2xdCEV6A0JKNN0PphIG4P0L47OBp2WmIukB4vjl2j17XIMOSnzWasciDht8OnCm7A.jpg",
+        "photo": "https://cdn4.telesco.pe/file/JgbgZOL0BzhuI7gTdbuWnK9dljBQGGyYHnhHQe5ajAGefkanjGLYREj0LNM4PoPCBo6vteFFuWINzeqYCx08PRY7F2Cz3QUvRnrj6UUHTfOUWNbFXfuViUnrwq0i-e1bpo9gOYiMKPXzwYFb2UEOlsyOgK9DZFEjs1ViW6xFm0P0kf1_XSWJl-nTL6ZSWNpXcp9iva6DuSWCRbMDnZfoBACIpiIaj6qs5GGhW2wLtK2rjuciNXIV4gi-gMyPuG9L6MD6xOGctOOX4U0dG8LwGA0Bp68SPDK6C_pyq76FqJtCu4X-nd1KFfgW8uS-Moz_zMKo6p2IrJVXw2JChLlgnw.jpg",
         "date": "2026-03-19T09:18:57+00:00",
         "post": "ipaworldd/5932",
         "posts": [
@@ -7672,7 +7610,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/LM7tk_Z653YPxLiwHMoqJNFfNaIlDp7vhKI-fPiIhUpkhxgMqT54BCDrlFJw4yvVP-Qo9lOWKgvImxWhB0fzs4CshcvItHXFlZ5hMGBcc_bFwfeijwq-rKiIOp8pE9o53-CmFfExwOGm5garimnt4cmJ4-pkgquQZBwxbSP5ist5qud7Hpq_-LEQ5TQI9RCLNGXu9vcOd-3_26MvLIzXeuuWALylCGuCm3vA_ItFcBhD5CTv-N4is13aBE34k3Dlj3CQBssmfGWpMi5YsWlMUNkOxNQv05QBgOaxq2Y9fe4HddNimLQmQjU8Wb_f8u8J8QjTNC9YzhU8yr1xDLKdFA.jpg",
+        "photo": "https://cdn4.telesco.pe/file/UtG2Nj72EJPdW0RiV0MVwivEIUmjX4TspbymBn8U6TJXBNrzDGfxtxtR7hatQT7UoEQrsdAOndVq_j4KmnTzYLBfypM1zs0kJID0N2OOdIsaTEpuKMp8HTp3BP-veb7xqgp5tt7UE3sqsGyd4P9z5lY1p9yKEe2ZOSTk6_TQDkoW3iF4QNkNt84WUrdQ7GDQtI025h3b7pIk3a8Ncg8FTr6YqYflIvCs-zj5jTySm8SCCy_A04Sj0b0QGbl0wSnQgf8y438sVa1Y_zE45Unm0UcjoSdNWuTvIhEWUbeUW4V_YDLDUfhRajuyLIum-CM01O2RE2tfUWE7tXfPZ32_NA.jpg",
         "date": "2026-03-04T10:05:18+00:00",
         "post": "ipaworldd/5926",
         "posts": [
@@ -7688,7 +7626,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/LM7tk_Z653YPxLiwHMoqJNFfNaIlDp7vhKI-fPiIhUpkhxgMqT54BCDrlFJw4yvVP-Qo9lOWKgvImxWhB0fzs4CshcvItHXFlZ5hMGBcc_bFwfeijwq-rKiIOp8pE9o53-CmFfExwOGm5garimnt4cmJ4-pkgquQZBwxbSP5ist5qud7Hpq_-LEQ5TQI9RCLNGXu9vcOd-3_26MvLIzXeuuWALylCGuCm3vA_ItFcBhD5CTv-N4is13aBE34k3Dlj3CQBssmfGWpMi5YsWlMUNkOxNQv05QBgOaxq2Y9fe4HddNimLQmQjU8Wb_f8u8J8QjTNC9YzhU8yr1xDLKdFA.jpg",
+        "photo": "https://cdn4.telesco.pe/file/UtG2Nj72EJPdW0RiV0MVwivEIUmjX4TspbymBn8U6TJXBNrzDGfxtxtR7hatQT7UoEQrsdAOndVq_j4KmnTzYLBfypM1zs0kJID0N2OOdIsaTEpuKMp8HTp3BP-veb7xqgp5tt7UE3sqsGyd4P9z5lY1p9yKEe2ZOSTk6_TQDkoW3iF4QNkNt84WUrdQ7GDQtI025h3b7pIk3a8Ncg8FTr6YqYflIvCs-zj5jTySm8SCCy_A04Sj0b0QGbl0wSnQgf8y438sVa1Y_zE45Unm0UcjoSdNWuTvIhEWUbeUW4V_YDLDUfhRajuyLIum-CM01O2RE2tfUWE7tXfPZ32_NA.jpg",
         "date": "2026-03-04T10:05:18+00:00",
         "post": "ipaworldd/5926",
         "posts": [
@@ -7704,7 +7642,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/IQTT57yfOu0uMLKoMp99xU-BpZIPIDpVgRoznOsIUwL777cGv4ZWYDOeuyqksc7efP1IvdGyiJ-yszX8bHluw_lZciA99i8QxLbbgdXLP0gtBnKgBR-jIkqIteDymdgFuod1QvfbtN5UeRnKgdfFvG7NIwhUSF-DOrOQvw4nkV0ju9qUbCSFyuNnyU1IQvWHH4OPzEeyLk9MillcdOmJ5O8csBz0oasvriKRf1qPqYw7pZjK6Hp5R-WhqKGVltQ-DlzrGDP9k1YkV8NCM32TVPqLAd9CdXw_0JYIihOnqOOyZB0TuuXZzYhTddzvCoP7HZZ_PL18OY-7XJ-us457Kw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/MZEhH2l03XnwSCw2t3gNtrDWkf-GW2bLT_J7uT9yWz6ypmsaHuAMU2pI6xOwVHO3GUHS4DB76F6DXJffEQXGIS32R5z5sACNkK91C2fi4xErC7B3iiHaVPScXbqBWcewsJvb8iKXoQnsdSoczYVzwVWxjxtfp_pGmScROxGYOtZQ4UErrjQ93vDwtI9QJKr1D3Ics1SI8vMDZtLVDeXv89rShlFIemgGYTYc3nyemxZot53P8eTTFOluzs5ExsLm0PSyPh8aCf633a-FODmzEg2cfzXeQnJW2zunPuBhBd7_d49Li8gECgU8ht9H1p4Wz8oUmvrxdRNG7jiuJ0Os6Q.jpg",
         "date": "2026-02-28T15:30:02+00:00",
         "post": "ipaworldd/5922",
         "posts": [
@@ -7719,7 +7657,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/W0Itru6qGhrsW3YidRMCVrFgopkxqFoUX-xkF2XVGHb1IaEOjeF-N5KrVCddN0oaxWfcLwT0PvE7ifPTA_wKL_lZFznu7ZKfhAiJEtXrvvP_X9seQJe0BiIhhBVQioKVdkk_HSWMuyFxpTPczCJ9QAeFUPOIDL0TH6_h8uTafkLqrI3uFBpqCqQhhPkvOlXuEky-fUmynSN7Jy71bEBw5dyjREVJW6j_G8eWkKBV5bLQrJWfDtfKnivE6WQmDtLlcdBDQUjVsC6ceDKV7jymMx4GGjN6wxRmb_QMaltgpmVjcmD5kPpt7xel0QlBy4cOXBMPovdKunVTu1xotPWKqw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/Zt-VJUpKh9P3Uzd7fmoBazoBi_xPQHQG4lb6MGOQn8ts2LMnRVSnmRAGglPLKE7FpM2Npwbm7pAyXud256uDzn8MlRx-w8GK9knGOTZ6Ug2U26ZFlQ179iT_m_59JJCkFSqBhBOj6Mx0cGloLXY57T1PPH0iEkZpIvLQ7CWJuiWQgyitIgZSmsoxF61_H7N-14ko1upcvumNLvBbDMv5gGyheKMoriUpnJQYup9ofNH-3uPhFeebGkGrgtbtPSty4v7DdufYAnPpLg7vpnwccnlkpRcU3WonKUWySbbmUQOm1gCPOQDk_k1pI2kPwlxEMsOmc8ntZKxmwytnpekhdw.jpg",
         "date": "2026-02-27T17:02:26+00:00",
         "post": "ipaworldd/5920",
         "posts": [
@@ -7734,7 +7672,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/W0Itru6qGhrsW3YidRMCVrFgopkxqFoUX-xkF2XVGHb1IaEOjeF-N5KrVCddN0oaxWfcLwT0PvE7ifPTA_wKL_lZFznu7ZKfhAiJEtXrvvP_X9seQJe0BiIhhBVQioKVdkk_HSWMuyFxpTPczCJ9QAeFUPOIDL0TH6_h8uTafkLqrI3uFBpqCqQhhPkvOlXuEky-fUmynSN7Jy71bEBw5dyjREVJW6j_G8eWkKBV5bLQrJWfDtfKnivE6WQmDtLlcdBDQUjVsC6ceDKV7jymMx4GGjN6wxRmb_QMaltgpmVjcmD5kPpt7xel0QlBy4cOXBMPovdKunVTu1xotPWKqw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/Zt-VJUpKh9P3Uzd7fmoBazoBi_xPQHQG4lb6MGOQn8ts2LMnRVSnmRAGglPLKE7FpM2Npwbm7pAyXud256uDzn8MlRx-w8GK9knGOTZ6Ug2U26ZFlQ179iT_m_59JJCkFSqBhBOj6Mx0cGloLXY57T1PPH0iEkZpIvLQ7CWJuiWQgyitIgZSmsoxF61_H7N-14ko1upcvumNLvBbDMv5gGyheKMoriUpnJQYup9ofNH-3uPhFeebGkGrgtbtPSty4v7DdufYAnPpLg7vpnwccnlkpRcU3WonKUWySbbmUQOm1gCPOQDk_k1pI2kPwlxEMsOmc8ntZKxmwytnpekhdw.jpg",
         "date": "2026-02-27T17:02:26+00:00",
         "post": "ipaworldd/5920",
         "posts": [
@@ -7749,7 +7687,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/E_r_bNK64eZ8OtCc5wII2UA0wZCwblKf58HycHoGVB_0HgIkwWbDBOcN46lF_Myqi9GdUQDk3PV5thzuMrS7ZeRmtoTWsuj77bGWfc8yQfii0R3miA4XafX0LmK88mkwJR-dSIViCmvAgxcBKrYZkCTH-e89nKcgkALI8xU1oOm70GK8fpT4VwpVb0xM96iY7NJwebZnIsluNX0OMxypsHyJrdBJ0Z1Vr412HG4pfegiasrS_LoZdnX5ZqBOBX-77I6pfHQsm85n9cee-bh6iOkWlD3ZV8oEgvrkrejOgiBIp3i8mw2JB9LN_RK26B1wLkS2KVmlwdms5wd1VsZ-JQ.jpg",
+        "photo": "https://cdn4.telesco.pe/file/hfwcsb2fvr5t71eT8J_HhpWNbL9jDCB1hsd7aTy8on3cLVfhSYeCMh497-DT2e_v0TBHgupDu0gGzvXzqCyKBQv9aLTlpf2mOfNEq0K01c2a8GQtmslOf9cOXAhRIhwOC8LRlQ-q3IG_OSC9-wBDD0iq4eczBZjFBzVyHvb_MEH7Yc3Fn2_tFYyMxeTQxw7DroItcPz5FR4kBKjbmumev06_5xG8V53cyWGmr4kivOsD1vvX-8tMXMf3G99-4C8BFFwKECMZzLAjhkkERjyKJImAArT1pvsxy5FbRHKBAwkiWAZhp9r9twoWfl8qTnO9EZ2_QTdoHqKR8i-ge0rmIA.jpg",
         "date": "2026-02-08T15:43:44+00:00",
         "post": "ipaworldd/5911",
         "posts": [
@@ -8995,15 +8933,15 @@
       {
         "channel": "ae86_ok",
         "state": "ok",
-        "messages": 75,
+        "messages": 67,
         "matches": 5,
         "adsFiltered": 0,
         "rightsFiltered": 3,
         "title": "AE86秋名山iOS软件商店",
-        "ipaCount": 47,
-        "documents": 64,
+        "ipaCount": 41,
+        "documents": 59,
         "hidden": 0,
-        "captions": 75,
+        "captions": 67,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -9095,7 +9033,7 @@
       {
         "channel": "ibilibili",
         "state": "ok",
-        "messages": 92,
+        "messages": 91,
         "matches": 0,
         "adsFiltered": 0,
         "rightsFiltered": 1,
@@ -9103,7 +9041,7 @@
         "ipaCount": 0,
         "documents": 1,
         "hidden": 0,
-        "captions": 90,
+        "captions": 89,
         "pages": 5,
         "partial": false,
         "candidates": []
