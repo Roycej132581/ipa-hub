@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:50:23.288996+00:00",
+  "updated": "2026-12-23T01:21:09.979857+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -3377,6 +3377,27 @@
       "sourceURL": "https://github.com/minh-ton/reynard-browser/releases",
       "versions": [
         {
+          "version": "0.26.0",
+          "date": "2026-12-23T00:21:01Z",
+          "size": 111340787,
+          "minOS": "",
+          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa",
+          "versionKind": "release",
+          "beta": true,
+          "variant": "普通版",
+          "linkState": "redirect"
+        },
+        {
+          "version": "0.26.0",
+          "date": "2026-12-23T00:21:01Z",
+          "size": 111399222,
+          "minOS": "",
+          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard-Jailbroken.ipa",
+          "versionKind": "release",
+          "beta": true,
+          "variant": "越狱版"
+        },
+        {
           "version": "0.25.1",
           "date": "2026-12-15T15:21:21Z",
           "size": 111138226,
@@ -3384,8 +3405,7 @@
           "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
           "versionKind": "release",
           "beta": true,
-          "variant": "普通版",
-          "linkState": "redirect"
+          "variant": "普通版"
         },
         {
           "version": "0.25.1",
@@ -3453,26 +3473,6 @@
           "size": 115489985,
           "minOS": "",
           "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard-Jailbroken.ipa",
-          "versionKind": "release",
-          "beta": true,
-          "variant": "越狱版"
-        },
-        {
-          "version": "0.23.3",
-          "date": "2026-11-29T13:40:49Z",
-          "size": 115468532,
-          "minOS": "",
-          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
-          "versionKind": "release",
-          "beta": true,
-          "variant": "普通版"
-        },
-        {
-          "version": "0.23.3",
-          "date": "2026-11-29T13:40:49Z",
-          "size": 115523706,
-          "minOS": "",
-          "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard-Jailbroken.ipa",
           "versionKind": "release",
           "beta": true,
           "variant": "越狱版"
@@ -3980,17 +3980,32 @@
   },
   "format": 2,
   "discovery": [
+    "mengangs/ipadn",
     "Visxoz/Lily-ios",
     "werpon2k16/swiss-knife",
-    "mengangs/ipadn",
     "Duke486/PixAP",
     "mirazbakis/AltLoad"
   ],
   "discoveryCached": false,
   "telegram": {
-    "checked": "2026-12-22T20:51:26.492624+00:00",
+    "checked": "2026-12-23T01:22:08.301810+00:00",
     "mode": "preview-metadata",
     "records": [
+      {
+        "file": "闲鱼_7.29.70_液态_秋名山.ipa",
+        "name": "闲鱼",
+        "kind": "attachment",
+        "version": "7.29.70",
+        "size": "170 MB",
+        "category": "其他应用",
+        "summary": "😀 咸鱼也疯狂，咸鱼也要液态！",
+        "photo": "",
+        "date": "2026-12-22T23:44:58+00:00",
+        "post": "ae86_ok/6831",
+        "posts": [
+          "ae86_ok/6831"
+        ]
+      },
       {
         "file": "GestaltX_1.2.4.ipa",
         "name": "GestaltX",
@@ -7437,7 +7452,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/kjfQL_9LdKBXqmjkjZ8F8m64e-yFyxwkJAyUhC4QdJkB3Ldt7zY5dNsoonfOAKoEsn7_X9JMmLNmUJdmUAdf7RppEj2dLkfYsGhKqkDgDH44-GH2eu3vMQrwp-I_xSkSUwxJ7n3WoXTeaFg0xLr18HGdd-usMY9m8PVXH7xBSTQga8yABNDiYGHIHADAMuqTUQUNuAAZ5--6tCsl20YuOB5gFDcs6UfM4Iw5heGY-ldMnNtmw6kB0ZbBYJo9dVNH5IBu7UJzw3VTI3T8cdH2-eXi9pz6kM1kiX92hKRJBRXGBlhoPmKDO05SBarR1UooEi4NZnxl2FiilR7Ib0t-sw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/BBlQvaZN8FGg18ppf3kIPSUisE0r3LIuisnCu4UHOXwFwgoNME_ZzY3ShxgUsTsWeJfDJ3RmBTCrXN42s6wcQ6-Nz0KBG4wfyANz-Y-fledGMXcoMqGyFYnTtrvibbN3StaoQLwutyKbUAHouzTAas3vICtRouSkGyX2jfH69xDZ2SPnQ68K9oF1lLko8Q1zNuNQTrUL1KspHjMVRtdbvWVpBvcbW0g7KN3SpIr-9yOw-GtDgJPwMqLgvvrQ0AKNV5UcXZEgfRFZLYh3nTepXE-lkEJgZUj0-OIi0SyQLxx00AcHXqbsswM1_7bqJ0smwtVvU6Fzazj0zDa7EcjVDg.jpg",
         "date": "2026-05-26T13:52:08+00:00",
         "post": "ipafire/4358",
         "posts": [
@@ -7632,7 +7647,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/uWP2e9gijjsfd2WO8rU3ApMAJUCbz04j20y5CrcwOM0xL90wnjUzozMjCzPowLy340VaCXbKrWzhpMNc5vf4dTVkPz5Nby3g6jIBjrrLr_v3JG07LL42oahz6-CRJzcgPep0OxSpow9z35jFSacury1pUcPf8E8mxMfZ41s4PpuHvJ6v7qm4xDkfFrIAivtIRktt-JhjqFHUgeIWJ9tTasOciRFHnEvSCrZD0ZszHymqYFxvzl9B6s2VqV6zeQJiIJQZjZxwmvsEQfub4yXm-qSWsZyaBbW6SvaOn5HZrzTVs1jsPNxxaf452nCkr21fdnFKHLb-nKNsb3-HWJd4Vw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/LJT7kdahJ2NOmesydenIrNc9KjXx8cNAHlJuVpOzR4A7WLrqya0tBLYCMaxIdDgvDhJtk0L3x42NRY-Qjrffs5fEbRMS5beS-JTI7cR2bUFwUygWpsKqIxi42DNUuD_J1gCtjY0oZ541HIDDfnkV0tu2Vs31BBINsqH7wrCg11eHzqTOZ_4-GhRSCTgIEdykCs8AfOPFFCdsfac4rJzoYsiKW6mDEgspX-rk8zDxZ4rpXCJNNLJALQLDnPCUwFiXZAZQJztM9RB3aIiOMi1M0nMU8yd6YzTSitIPxJr6grJeds-WZJFl0XogDlqCEwfbbuBom98A56F1y6egJXSxkA.jpg",
         "date": "2026-03-19T09:19:08+00:00",
         "post": "ipaworldd/5934",
         "posts": [
@@ -7647,7 +7662,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/raAYDFdKTaifQuhYqRgrDjUNpvga-wl8bGh32Vn-rXTIuRpIZtLo7tkWoIDXNMQ0_w8n01jcq09uJ_dusd10AvqhC3djYHVG3eKfMjHz5TsDQdyorTUZWY47Bjx3S5B3ILVkLNDFCJClghyGJGnd_W-Woyue0cw4m9Jk72x91zerk--x4_F3ygvRnH0bmg4nECjb6pZU8SXsAYgJ53PLGY3v7kiRJ1ykc49XTFpzTsIchb2XTrEQhb4ufSgDfbfZrzV0Z3eViS0Susxkuu4h05bpTvR5f87Upbisz9OmT2ohyze_LehD5IffSZIqB_OPdkDmsk8BoomTQjll3PZCKA.jpg",
+        "photo": "https://cdn4.telesco.pe/file/eIiyu5aSfTz-E93LkpT-H5FG3S1hVUDtN5BJsCo6i6GUbnsJ-dgzwO09d7ZYrpjX7C2QJhadJ1z9a3hLrc7xDjlCcMJF1gQ_FMlLyYz7DpbiMWOim9oXUqROLUbBdiELTLKy-35z9kRcj6MC4_a1BoDAWjKB3E6Stnub6n_T9O6K8ZsaDv0N_ZmEkJY7GgSasy5AGYgNKbicSYG-ciAIpakCzw5HWYFAUbgeLzz7X5c_5f1XJ0m-TLJjJCbaPSzHFB9Vf4WMI-4cdMJPHreyS-XoesIXRTil4dz35xYTBtWaB04E6NwaUBiCpkMpnCG6LvXzjz9QKtn8UURLM_G7pQ.jpg",
         "date": "2026-03-19T09:18:57+00:00",
         "post": "ipaworldd/5932",
         "posts": [
@@ -7677,7 +7692,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/ln9k2TEAjMf__OgaypP4xvlKq6VURMgO95R1EKHCcirDCLpQJ1DhMTBkNZ3kUxZZTSmsqGy_4dSOhqDLRwD85zlCEbti8TiroXc3ntadm_peng_y4w2HhBQ5H7y0A4FXDNsX43FX9yzm34_ID3iZPlpgUznuRs7sjzc0sf0vytM51-A57tNF-4iMIDLu-KePz0RTXekmoao8iocCOz5kkGFogXPcDOjtz3A7fYTC_qyt-GFawL8TTiliJ-Z21U500st5h73QeTRBlLoF-6ilnd161UUCKU-oU098XQ_wOWeBCkBGyPATv6gtVld2H1uXsnajSQ3BXUQ9_h8zGxzo5A.jpg",
+        "photo": "https://cdn4.telesco.pe/file/Xe2bInbYtkduuVL8COUof0zZOP79WRTtavCPL_RQ7XF43bY7StqEKQWltUthiy9pqjyLtMl0oaHOxqvCUnZjkvMze_NUIikvMBdB9UZ4ZNBQyHR4bDM8LMplFBab2Thf5oIrCW37DcPkZu1lw9_JaM4lfP8hgrPpSjLwBwQjvl9t41bP6KbQnc--g4xwZ_qYb2_5QgCUcIj4M6PGJK1QvSVckN9h9cPPhHSrAmqPcTlG-AmS_VFL4m2KlZ5zs2W7tWuPfVBuyg3n-XZfbnZzY9C7z1bJBXbElcj7if7_hRrQO8_bUTOezpYPV1_REUSZ827URl9KsNLsO66mVXI8vA.jpg",
         "date": "2026-03-04T10:05:18+00:00",
         "post": "ipaworldd/5926",
         "posts": [
@@ -7693,7 +7708,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/ln9k2TEAjMf__OgaypP4xvlKq6VURMgO95R1EKHCcirDCLpQJ1DhMTBkNZ3kUxZZTSmsqGy_4dSOhqDLRwD85zlCEbti8TiroXc3ntadm_peng_y4w2HhBQ5H7y0A4FXDNsX43FX9yzm34_ID3iZPlpgUznuRs7sjzc0sf0vytM51-A57tNF-4iMIDLu-KePz0RTXekmoao8iocCOz5kkGFogXPcDOjtz3A7fYTC_qyt-GFawL8TTiliJ-Z21U500st5h73QeTRBlLoF-6ilnd161UUCKU-oU098XQ_wOWeBCkBGyPATv6gtVld2H1uXsnajSQ3BXUQ9_h8zGxzo5A.jpg",
+        "photo": "https://cdn4.telesco.pe/file/Xe2bInbYtkduuVL8COUof0zZOP79WRTtavCPL_RQ7XF43bY7StqEKQWltUthiy9pqjyLtMl0oaHOxqvCUnZjkvMze_NUIikvMBdB9UZ4ZNBQyHR4bDM8LMplFBab2Thf5oIrCW37DcPkZu1lw9_JaM4lfP8hgrPpSjLwBwQjvl9t41bP6KbQnc--g4xwZ_qYb2_5QgCUcIj4M6PGJK1QvSVckN9h9cPPhHSrAmqPcTlG-AmS_VFL4m2KlZ5zs2W7tWuPfVBuyg3n-XZfbnZzY9C7z1bJBXbElcj7if7_hRrQO8_bUTOezpYPV1_REUSZ827URl9KsNLsO66mVXI8vA.jpg",
         "date": "2026-03-04T10:05:18+00:00",
         "post": "ipaworldd/5926",
         "posts": [
@@ -7709,7 +7724,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/cMdmPjVdvq8UtRgfkuiupFtheY0i6PAW2uveIMxgJezZpneB1lE75waO2AIhojoIyDPxJ3h8iOe7C05wrlK0WatG8JNUdaUoCJwq41Qf9Jo3rHsCPQahS9HI3X67oe2w5x4igu5DLIO0fmlAI8Xd0DqLOFhLZisUiGiR2G5LgHmMijvIsHtY9y2iukmQJdvSprzdXuctK9vkRD-717ZpUu1Y7dgztvlfHhOTSJaCMx4vherg28ohPNPfXsl6FnALFlm3P-HVqPI8h7VIcBg4QS1CUfD73Kb4mIYnhdLB80SpgJptHf_n9ZOovB0Qlb96cFIXI-FpZjzW2Xky0SkUMw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/nWp_MQz6xE0y4BAZNkGQt6mBZZAjvCEKPmc6K8ZmAc18B54O-lfeBipfZEo_MURtQSlAz3dIlgtwW22Bo2LnC5ka3ztGyeSYkGQ7X5hG4_z5CarpsxBeU5ONzdbeu2ukbFN-mxyHjjI7slcAHCIBMVSqPRJf3uWCMScaFhushN-qAszHDIvjWSncZuBRiWR54BKtvdWVE-Jy0Kl9OlAbJoogNhK8DtlYMnsgvIZ85G--xx8GYk3ee3KZhAFowtOVQZZYMp2se4g1iCi_660DTs97hxRQ78uA68gFDMWfWctWIHnc316nlz746cztXA9rTLLux3yrvHXf-f9XPIkxkQ.jpg",
         "date": "2026-02-28T15:30:02+00:00",
         "post": "ipaworldd/5922",
         "posts": [
@@ -7724,7 +7739,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/b6ardFnlH_SdUIMEpgwtldys82w94eAnJ_xRuwWAG5YcYKHfBtMgTZBHhfzOYGoyVXVgwntn4OVi7h2yzxurCtMpipyCtNsUHiI-rklCBMgsF9Tk0gc61GVoZXMkz_KfP4etWcPv6tshgMaror4kLSXcphcrVLqZ5c1zsfMC9CuaUtilg1icnTOGKXhEntKese3kCL-mPi9sSwlZEreSCbKxsiOHmuDoPjJ9wTUDy7brwVWSI_D_mt6jl8WX3xGW9GX51_YQhElCRCe-QBNTeooXmunZVJkixGtGrdbloD86x0mDCBbpjpcZfGDV35vx2DD7hq0T4xsfs8_YrozPEw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/o8CMmSqaYkgya8KNXgDAZP3zO9LJ5YdMopb2ERjfWrb3QqEvhwH2_0wYALSjg6QrNLnQqr0oD81vkSPZ1AvhGUQhuZJZ0aRak5fJjfSb1n5hlldD7RVGh2Uli8t9OLZm_hkOzMAwjMCXbnH0CPYaftlrapbLQQmbsrme4i2DGptbyt_lnbTuf1G3vYoQkNV0XL7CDXObR7Lry0OQlZTRLrP2IF0CdBjn9qDXSsHhrAYK8Sgng7erjAQjvo7R0cHB2Ckf18vNIqW9wFoK1S5lGR9EYE80zYAyqQpdv5d7Qsy0aIE9_3RoKH3vkx_ZoBJ755_oKcJEPBwOgW2YALHdxg.jpg",
         "date": "2026-02-27T17:02:26+00:00",
         "post": "ipaworldd/5920",
         "posts": [
@@ -7739,7 +7754,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/b6ardFnlH_SdUIMEpgwtldys82w94eAnJ_xRuwWAG5YcYKHfBtMgTZBHhfzOYGoyVXVgwntn4OVi7h2yzxurCtMpipyCtNsUHiI-rklCBMgsF9Tk0gc61GVoZXMkz_KfP4etWcPv6tshgMaror4kLSXcphcrVLqZ5c1zsfMC9CuaUtilg1icnTOGKXhEntKese3kCL-mPi9sSwlZEreSCbKxsiOHmuDoPjJ9wTUDy7brwVWSI_D_mt6jl8WX3xGW9GX51_YQhElCRCe-QBNTeooXmunZVJkixGtGrdbloD86x0mDCBbpjpcZfGDV35vx2DD7hq0T4xsfs8_YrozPEw.jpg",
+        "photo": "https://cdn4.telesco.pe/file/o8CMmSqaYkgya8KNXgDAZP3zO9LJ5YdMopb2ERjfWrb3QqEvhwH2_0wYALSjg6QrNLnQqr0oD81vkSPZ1AvhGUQhuZJZ0aRak5fJjfSb1n5hlldD7RVGh2Uli8t9OLZm_hkOzMAwjMCXbnH0CPYaftlrapbLQQmbsrme4i2DGptbyt_lnbTuf1G3vYoQkNV0XL7CDXObR7Lry0OQlZTRLrP2IF0CdBjn9qDXSsHhrAYK8Sgng7erjAQjvo7R0cHB2Ckf18vNIqW9wFoK1S5lGR9EYE80zYAyqQpdv5d7Qsy0aIE9_3RoKH3vkx_ZoBJ755_oKcJEPBwOgW2YALHdxg.jpg",
         "date": "2026-02-27T17:02:26+00:00",
         "post": "ipaworldd/5920",
         "posts": [
@@ -7754,7 +7769,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/hG1-QH1Cq-EQA0b4n91k7u8GD6hSebXy0tkG0LC3p8AZjfoWoZiyCPfHybsm5nuSJJJ3lHnX5RwsxRhn7tSrWBs5yWcGJLThDwuHKcVXZsbcjZkXK8kB9Mq9vi-c_WQUxer9QZq1-fda7sHurfs7V1G53I_9NpuHUjLr4K0XXN_blUkb_Zmgfkjl76yqFX7FIdrp6jxt0K4M8XPGvnVg5SbvGxpLeExQsLkcUb7j267ZUy4ZbKmoZ-RL2DLspa-tZBGCKT4rhSuh8yGHdNoGhFM02Pu_7ioEmn5j0mHt9QNqZWDObRIQ1z1YY06PQIh76Wj-a-EWyx_Gl38q9gxz_w.jpg",
+        "photo": "https://cdn4.telesco.pe/file/KRbjtbLCF8lGGqlFrPm_fUgjXqo9m_3FmY2Qbma2jyI4RgzD6HNZDeGqW0Ffru1o4pdD69p35HZZC9UEizNhEnWKY9XUhCioaAN8CZRxqBf9VtADQR1kUpGRgE-LfGL4xVHsSJOqNjF_f7yGAGkDbOo3a-90Se3z2HzZJrc1CV19I3OASCeX_OU714TGkt92vMJEI_iz7_4dlwm1fzbj_m417v3rW9aqGLN8hlPlsSPZBZn2WyTKYrbNtgN6JG27tvIDGzC6g7TWIQSHfW8W3xqkDYcIpLE3q4ERA_P7DLoQIOxfhpf569UQosSR2_uLlCUAXUtvwptW3nKI4XPHGQ.jpg",
         "date": "2026-02-08T15:43:44+00:00",
         "post": "ipaworldd/5911",
         "posts": [
@@ -9000,15 +9015,15 @@
       {
         "channel": "ae86_ok",
         "state": "ok",
-        "messages": 62,
+        "messages": 63,
         "matches": 3,
         "adsFiltered": 0,
         "rightsFiltered": 1,
         "title": "AE86秋名山iOS软件商店",
-        "ipaCount": 44,
-        "documents": 56,
+        "ipaCount": 45,
+        "documents": 57,
         "hidden": 0,
-        "captions": 62,
+        "captions": 63,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -9068,15 +9083,15 @@
       {
         "channel": "iosjumo",
         "state": "ok",
-        "messages": 57,
+        "messages": 56,
         "matches": 0,
         "adsFiltered": 0,
-        "rightsFiltered": 53,
+        "rightsFiltered": 52,
         "title": "iOS 越狱巨魔玩家",
         "ipaCount": 0,
-        "documents": 53,
+        "documents": 52,
         "hidden": 0,
-        "captions": 53,
+        "captions": 52,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -9148,7 +9163,7 @@
       {
         "channel": "iokhk",
         "state": "ok",
-        "messages": 97,
+        "messages": 95,
         "matches": 0,
         "adsFiltered": 0,
         "rightsFiltered": 0,
