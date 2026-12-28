@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:16:30.080108+00:00",
+  "updated": "2026-12-28T16:45:21.960753+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -1979,14 +1979,23 @@
       "sourceURL": "https://github.com/Predidit/Kazumi/releases",
       "versions": [
         {
+          "version": "2.5.2",
+          "date": "2026-12-28T12:51:57Z",
+          "size": 31508308,
+          "minOS": "",
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+          "sha256": "9ea62906e23bfdacae093a67bb3b28b6faf5245a04c5df97fb56a834e9c9d9b6",
+          "versionKind": "release",
+          "linkState": "redirect"
+        },
+        {
           "version": "2.5.1",
           "date": "2026-12-21T12:39:03Z",
           "size": 31561544,
           "minOS": "",
           "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
           "sha256": "560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479",
-          "versionKind": "release",
-          "linkState": "redirect"
+          "versionKind": "release"
         },
         {
           "version": "2.5.0",
@@ -2058,15 +2067,6 @@
           "minOS": "",
           "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.3/Kazumi_ios_2.4.3_no_sign.ipa",
           "sha256": "d62822b316d361a8296cb0b7e1ca49b55d9378463b181ea624562e147a2c7516",
-          "versionKind": "release"
-        },
-        {
-          "version": "2.4.2",
-          "date": "2026-10-23T09:43:33Z",
-          "size": 30521004,
-          "minOS": "",
-          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.2/Kazumi_ios_2.4.2_no_sign.ipa",
-          "sha256": "4fca62ccc6f1a0abb4d1666efe32bac961084f432225f241919743cbc78a9545",
           "versionKind": "release"
         }
       ],
@@ -3979,17 +3979,276 @@
   },
   "format": 2,
   "discovery": [
-    "mengangs/ipadn",
-    "werpon2k16/swiss-knife",
-    "8yy/BatSign",
     "mirazbakis/AltLoad",
-    "Duke486/PixAP"
+    "8yy/BatSign",
+    "FrizzleM/SideInstaller",
+    "mengangs/ipadn",
+    "Sami-Wali/ryP0"
   ],
   "discoveryCached": false,
   "telegram": {
-    "checked": "2026-12-28T06:17:26.762077+00:00",
+    "checked": "2026-12-28T16:46:23.909111+00:00",
     "mode": "preview-metadata",
     "records": [
+      {
+        "file": "Tiktok_41.7.0_unsigned.ipa",
+        "name": "Tiktok",
+        "kind": "attachment",
+        "version": "41.7.0",
+        "size": "698.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-28T16:45:53+00:00",
+        "post": "trollersteamvn/5665",
+        "posts": [
+          "trollersteamvn/5665"
+        ]
+      },
+      {
+        "file": "抖音_41.7.0_折腾版1228_秋名山.ipa",
+        "name": "抖音",
+        "kind": "attachment",
+        "version": "41.7.0",
+        "size": "698.8 MB",
+        "category": "影音播放",
+        "summary": "⭐️ 注入相关插件，具体插件看说明：",
+        "photo": "",
+        "date": "2026-12-28T16:29:00+00:00",
+        "post": "ae86_ok/6939",
+        "posts": [
+          "ae86_ok/6939"
+        ]
+      },
+      {
+        "file": "Dopamine_4.0.ipa",
+        "name": "Dopamine",
+        "kind": "attachment",
+        "version": "4.0",
+        "size": "54.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-28T15:12:48+00:00",
+        "post": "trollersteamvn/5662",
+        "posts": [
+          "trollersteamvn/5662",
+          "jtisvn/2764"
+        ]
+      },
+      {
+        "file": "Stash_5.2.0_1393.ipa",
+        "name": "Stash",
+        "kind": "attachment",
+        "version": "5.2.0",
+        "size": "66.1 MB",
+        "category": "其他应用",
+        "summary": "—— pxx917144686 投稿分享",
+        "photo": "",
+        "date": "2026-12-28T15:04:26+00:00",
+        "post": "iosrxwy/15357",
+        "posts": [
+          "iosrxwy/15357"
+        ]
+      },
+      {
+        "file": "Loon_3.5.5_1037.TF.ipa",
+        "name": "Loon",
+        "kind": "attachment",
+        "version": "3.5.5",
+        "size": "38.4 MB",
+        "category": "其他应用",
+        "summary": "—— pxx917144686 投稿分享",
+        "photo": "",
+        "date": "2026-12-28T15:04:26+00:00",
+        "post": "iosrxwy/15357",
+        "posts": [
+          "iosrxwy/15357"
+        ]
+      },
+      {
+        "file": "3uFPSync-iOS-1.0.8-iOS宝藏.ipa",
+        "name": "3uFPSync-iOS",
+        "kind": "attachment",
+        "version": "1.0.8",
+        "size": "10 MB",
+        "category": "文件管理",
+        "summary": "🔐 𝟯𝘂𝗙𝗣𝗦𝘆𝗻𝗰-𝗶𝗢𝗦：手机端无线配对与永久安装𝗜𝗣𝗔",
+        "photo": "",
+        "date": "2026-12-28T15:00:01+00:00",
+        "post": "iosrxwy/15355",
+        "posts": [
+          "iosrxwy/15355"
+        ]
+      },
+      {
+        "file": "AirBridge-0.4.11-iOS宝藏.ipa",
+        "name": "AirBridge",
+        "kind": "attachment",
+        "version": "0.4.11",
+        "size": "3.6 MB",
+        "category": "文件管理",
+        "summary": "📡 𝗔𝗶𝗿𝗕𝗿𝗶𝗱𝗴𝗲：安卓备用机短信转发到 𝗶𝗣𝗵𝗼𝗻𝗲",
+        "photo": "",
+        "date": "2026-12-28T14:57:27+00:00",
+        "post": "iosrxwy/15353",
+        "posts": [
+          "iosrxwy/15353"
+        ]
+      },
+      {
+        "file": "Demo.ipa",
+        "name": "Demo",
+        "kind": "attachment",
+        "version": "3.8",
+        "size": "1.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-28T14:15:17+00:00",
+        "post": "trollersteamvn/5659",
+        "posts": [
+          "trollersteamvn/5659"
+        ]
+      },
+      {
+        "file": "Terminus 2.ipa",
+        "name": "Terminus 2",
+        "kind": "attachment",
+        "version": "3.8",
+        "size": "2.5 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-28T14:15:17+00:00",
+        "post": "trollersteamvn/5659",
+        "posts": [
+          "trollersteamvn/5659"
+        ]
+      },
+      {
+        "file": "FilzaJailed27 2.ipa",
+        "name": "FilzaJailed27 2",
+        "kind": "attachment",
+        "version": "3.8",
+        "size": "20.3 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-28T14:15:17+00:00",
+        "post": "trollersteamvn/5659",
+        "posts": [
+          "trollersteamvn/5659"
+        ]
+      },
+      {
+        "file": "VidHub_3.1.5.ipa",
+        "name": "VidHub",
+        "kind": "attachment",
+        "version": "3.1.5",
+        "size": "77.7 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-28T14:02:35+00:00",
+        "post": "trollersteamvn/5656",
+        "posts": [
+          "trollersteamvn/5656"
+        ]
+      },
+      {
+        "file": "Awe_1.1.1.ipa",
+        "name": "Awe",
+        "kind": "attachment",
+        "version": "1.1.1",
+        "size": "7.9 MB",
+        "category": "影音播放",
+        "summary": "• 第三方抖音客户端，适配 iPhone Duo 与普通 iPhone",
+        "photo": "",
+        "date": "2026-12-28T13:37:00+00:00",
+        "post": "ae86_ok/6934",
+        "posts": [
+          "ae86_ok/6934",
+          "trollersteamvn/5646"
+        ]
+      },
+      {
+        "file": "3uFPSync-iOS-1.0.8-unsigned.ipa",
+        "name": "3uFPSync-iOS",
+        "kind": "attachment",
+        "version": "1.0.8",
+        "size": "10 MB",
+        "category": "其他应用",
+        "summary": "😀 支持 iOS 17+ 的手机端 IPA 安装工具，无需电脑和重新自签，即可安装 App Store 下架应用，支持 3u 加密 IPA ",
+        "photo": "",
+        "date": "2026-12-28T13:25:00+00:00",
+        "post": "ae86_ok/6932",
+        "posts": [
+          "ae86_ok/6932",
+          "trollersteamvn/5651"
+        ]
+      },
+      {
+        "file": "IPCCWatch-5.4.0.ipa",
+        "name": "IPCCWatch",
+        "kind": "attachment",
+        "version": "5.4.0",
+        "size": "5.4 MB",
+        "category": "文件管理",
+        "summary": "😀 卡贴机专用工具，软件完全免费！",
+        "photo": "",
+        "date": "2026-12-28T13:10:09+00:00",
+        "post": "ae86_ok/6928",
+        "posts": [
+          "ae86_ok/6928"
+        ]
+      },
+      {
+        "file": "DouDuo-3.3.0-unsigned.ipa",
+        "name": "DouDuo",
+        "kind": "attachment",
+        "version": "3.3.0",
+        "size": "24.2 MB",
+        "category": "影音播放",
+        "summary": "📱 DouDuo 第三方抖音",
+        "photo": "",
+        "date": "2026-12-28T13:09:59+00:00",
+        "post": "ae86_ok/6927",
+        "posts": [
+          "ae86_ok/6927"
+        ]
+      },
+      {
+        "file": "GuoDuo-2.3-unsigned.ipa",
+        "name": "GuoDuo",
+        "kind": "attachment",
+        "version": "2.3",
+        "size": "15.9 MB",
+        "category": "其他应用",
+        "summary": "📱 GuoDuo 第三方红果",
+        "photo": "",
+        "date": "2026-12-28T13:09:53+00:00",
+        "post": "ae86_ok/6926",
+        "posts": [
+          "ae86_ok/6926"
+        ]
+      },
+      {
+        "file": "iQLocation.ipa",
+        "name": "iQLocation",
+        "kind": "attachment",
+        "version": "",
+        "size": "9.1 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-28T13:07:31+00:00",
+        "post": "trollersteamvn/5650",
+        "posts": [
+          "trollersteamvn/5650",
+          "jtisvn/2766"
+        ]
+      },
       {
         "file": "TikTok-48.3.0-NXTikTok-1.5.6-beta.ipa",
         "name": "TikTok",
@@ -3999,10 +4258,73 @@
         "category": "其他应用",
         "summary": "",
         "photo": "",
-        "date": "2026-12-28T06:15:34+00:00",
-        "post": "trollersteamvn/5644",
+        "date": "2026-12-28T12:59:46+00:00",
+        "post": "jtisvn/2765",
         "posts": [
+          "jtisvn/2765",
           "trollersteamvn/5644"
+        ]
+      },
+      {
+        "file": "Samae_3.0.2_VH.ipa",
+        "name": "Samae",
+        "kind": "attachment",
+        "version": "3.0.2",
+        "size": "18.4 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-28T12:59:05+00:00",
+        "post": "jtisvn/2763",
+        "posts": [
+          "jtisvn/2763"
+        ]
+      },
+      {
+        "file": "Cyanide-2.0.2-beta3.ipa",
+        "name": "Cyanide",
+        "kind": "attachment",
+        "version": "2.0.2",
+        "size": "7.4 MB",
+        "category": "其他应用",
+        "summary": "✔️ 支持iOS17.0-18.7.1、26.0-26.0.1；27.0 – 27.2.1(Terminus)。",
+        "photo": "",
+        "date": "2026-12-28T12:58:15+00:00",
+        "post": "jtisvn/2762",
+        "posts": [
+          "jtisvn/2762",
+          "ae86_ok/6923"
+        ]
+      },
+      {
+        "file": "FilzaJailed27_3.6_秋名山.ipa",
+        "name": "FilzaJailed27",
+        "kind": "attachment",
+        "version": "3.6",
+        "size": "20.3 MB",
+        "category": "其他应用",
+        "summary": "💠 支持 iOS 17.0-26.0.1（18.7.2-18.7.7 及 A12-A18 Pro 除外）和 iOS 27.0-27.2.1（",
+        "photo": "",
+        "date": "2026-12-28T12:56:59+00:00",
+        "post": "jtisvn/2761",
+        "posts": [
+          "jtisvn/2761",
+          "ae86_ok/6918"
+        ]
+      },
+      {
+        "file": "lara-f2-1.1.0a.ipa",
+        "name": "lara-f2",
+        "kind": "attachment",
+        "version": "1.1.0",
+        "size": "11.9 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-28T09:32:24+00:00",
+        "post": "trollersteamvn/5648",
+        "posts": [
+          "trollersteamvn/5648"
         ]
       },
       {
@@ -4011,13 +4333,44 @@
         "kind": "attachment",
         "version": "1.1.0",
         "size": "7.8 MB",
-        "category": "影音播放",
+        "category": "其他应用",
         "summary": "• 第三方抖音客户端，适配 iPhone Duo 与普通 iPhone",
         "photo": "",
-        "date": "2026-12-28T05:58:01+00:00",
-        "post": "ae86_ok/6925",
+        "date": "2026-12-28T09:30:07+00:00",
+        "post": "trollersteamvn/5645",
         "posts": [
+          "trollersteamvn/5645",
           "ae86_ok/6925"
+        ]
+      },
+      {
+        "file": "Prilla v2.0 (@appbankRU).ipa",
+        "name": "Prilla",
+        "kind": "attachment",
+        "version": "2.0",
+        "size": "52.2 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-28T08:28:45+00:00",
+        "post": "appbankRU/3417",
+        "posts": [
+          "appbankRU/3417"
+        ]
+      },
+      {
+        "file": "Domovoy Hub v2.1.0 (@appbankRU).ipa",
+        "name": "Domovoy Hub",
+        "kind": "attachment",
+        "version": "2.1.0",
+        "size": "75 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-28T07:30:53+00:00",
+        "post": "appbankRU/3415",
+        "posts": [
+          "appbankRU/3415"
         ]
       },
       {
@@ -4033,21 +4386,6 @@
         "post": "ae86_ok/6924",
         "posts": [
           "ae86_ok/6924"
-        ]
-      },
-      {
-        "file": "Cyanide-2.0.2-beta3.ipa",
-        "name": "Cyanide",
-        "kind": "attachment",
-        "version": "2.0.2",
-        "size": "7.4 MB",
-        "category": "其他应用",
-        "summary": "✔️ 支持iOS17.0-18.7.1、26.0-26.0.1；27.0 – 27.2.1(Terminus)。",
-        "photo": "",
-        "date": "2026-12-28T03:59:15+00:00",
-        "post": "ae86_ok/6923",
-        "posts": [
-          "ae86_ok/6923"
         ]
       },
       {
@@ -4139,21 +4477,6 @@
         "post": "jtisvn/2748",
         "posts": [
           "jtisvn/2748"
-        ]
-      },
-      {
-        "file": "FilzaJailed27_3.6_秋名山.ipa",
-        "name": "FilzaJailed27",
-        "kind": "attachment",
-        "version": "3.6",
-        "size": "20.3 MB",
-        "category": "文件管理",
-        "summary": "💠 支持 iOS 17.0-26.0.1（18.7.2-18.7.7 及 A12-A18 Pro 除外）和 iOS 27.0-27.2.1（",
-        "photo": "",
-        "date": "2026-12-27T17:51:09+00:00",
-        "post": "ae86_ok/6918",
-        "posts": [
-          "ae86_ok/6918"
         ]
       },
       {
@@ -5262,8 +5585,7 @@
         "posts": [
           "iosrxwy/15305",
           "jtisvn/2702",
-          "ae86_ok/6834",
-          "trollersteamvn/5553"
+          "ae86_ok/6834"
         ]
       },
       {
@@ -5293,8 +5615,7 @@
         "date": "2026-12-23T12:44:58+00:00",
         "post": "ae86_ok/6842",
         "posts": [
-          "ae86_ok/6842",
-          "trollersteamvn/5557"
+          "ae86_ok/6842"
         ]
       },
       {
@@ -5324,8 +5645,7 @@
         "date": "2026-12-23T12:35:41+00:00",
         "post": "jtisvn/2707",
         "posts": [
-          "jtisvn/2707",
-          "trollersteamvn/5558"
+          "jtisvn/2707"
         ]
       },
       {
@@ -5404,23 +5724,6 @@
         ]
       },
       {
-        "file": "GestaltX_1.2.4.ipa",
-        "name": "GestaltX",
-        "kind": "attachment",
-        "version": "1.2.4",
-        "size": "6.8 MB",
-        "category": "其他应用",
-        "summary": "👍 GestaltX 是一款开源的 iOS / iPadOS MobileGestalt 编辑工具，huamidev 出品；可通过修改设备底",
-        "photo": "",
-        "date": "2026-12-23T06:08:17+00:00",
-        "post": "trollersteamvn/5554",
-        "posts": [
-          "trollersteamvn/5554",
-          "jtisvn/2701",
-          "ae86_ok/6829"
-        ]
-      },
-      {
         "file": "Reloc_1.0.6_VH.ipa",
         "name": "Reloc",
         "kind": "attachment",
@@ -5447,8 +5750,22 @@
         "date": "2026-12-23T04:15:24+00:00",
         "post": "jtisvn/2703",
         "posts": [
-          "jtisvn/2703",
-          "trollersteamvn/5552"
+          "jtisvn/2703"
+        ]
+      },
+      {
+        "file": "GestaltX_1.2.4.ipa",
+        "name": "GestaltX",
+        "kind": "attachment",
+        "version": "1.2.4",
+        "size": "6.8 MB",
+        "category": "其他应用",
+        "summary": "",
+        "photo": "",
+        "date": "2026-12-23T04:14:56+00:00",
+        "post": "jtisvn/2701",
+        "posts": [
+          "jtisvn/2701"
         ]
       },
       {
@@ -5464,96 +5781,6 @@
         "post": "ae86_ok/6833",
         "posts": [
           "ae86_ok/6833"
-        ]
-      },
-      {
-        "file": "YTMusic_9.51.1_液态v2_秋名山.ipa",
-        "name": "YTMusic",
-        "kind": "attachment",
-        "version": "9.51.1",
-        "size": "122.4 MB",
-        "category": "音乐播放",
-        "summary": "⏺ 注入 Ultimate插件 带来不一样的体验，选项在YTM设置里。插件已N久无更，功能（如下载）失效很正常！",
-        "photo": "",
-        "date": "2026-12-23T02:19:58+00:00",
-        "post": "ae86_ok/6832",
-        "posts": [
-          "ae86_ok/6832"
-        ]
-      },
-      {
-        "file": "SideKite_2.3.0.ipa",
-        "name": "SideKite",
-        "kind": "attachment",
-        "version": "2.3.0",
-        "size": "61.2 MB",
-        "category": "其他应用",
-        "summary": "",
-        "photo": "",
-        "date": "2026-12-23T01:47:17+00:00",
-        "post": "trollersteamvn/5547",
-        "posts": [
-          "trollersteamvn/5547"
-        ]
-      },
-      {
-        "file": "闲鱼_7.29.70_液态_秋名山.ipa",
-        "name": "闲鱼",
-        "kind": "attachment",
-        "version": "7.29.70",
-        "size": "170 MB",
-        "category": "其他应用",
-        "summary": "😀 咸鱼也疯狂，咸鱼也要液态！",
-        "photo": "",
-        "date": "2026-12-22T23:44:58+00:00",
-        "post": "ae86_ok/6831",
-        "posts": [
-          "ae86_ok/6831"
-        ]
-      },
-      {
-        "file": "抖音_41.7.0_折腾版1223_秋名山.ipa",
-        "name": "抖音",
-        "kind": "attachment",
-        "version": "41.7.0",
-        "size": "668.6 MB",
-        "category": "影音播放",
-        "summary": "⭐️ 注入相关插件，具体插件看说明：",
-        "photo": "",
-        "date": "2026-12-22T16:34:58+00:00",
-        "post": "ae86_ok/6828",
-        "posts": [
-          "ae86_ok/6828"
-        ]
-      },
-      {
-        "file": "抖音_41.7.0.ipa",
-        "name": "抖音",
-        "kind": "attachment",
-        "version": "41.7.0",
-        "size": "657.8 MB",
-        "category": "其他应用",
-        "summary": "包名：com.ss.iphone.ugc.Aweme",
-        "photo": "",
-        "date": "2026-12-22T16:32:58+00:00",
-        "post": "ae86_ok/6827",
-        "posts": [
-          "ae86_ok/6827"
-        ]
-      },
-      {
-        "file": "GestaltX_1.2.1.ipa",
-        "name": "GestaltX",
-        "kind": "attachment",
-        "version": "1.2.1",
-        "size": "6.8 MB",
-        "category": "其他应用",
-        "summary": "",
-        "photo": "",
-        "date": "2026-12-22T15:51:35+00:00",
-        "post": "trollersteamvn/5546",
-        "posts": [
-          "trollersteamvn/5546"
         ]
       },
       {
@@ -5583,9 +5810,7 @@
         "date": "2026-12-22T15:28:19+00:00",
         "post": "iosrxwy/15298",
         "posts": [
-          "iosrxwy/15298",
-          "ae86_ok/6826",
-          "trollersteamvn/5545"
+          "iosrxwy/15298"
         ]
       },
       {
@@ -5601,66 +5826,6 @@
         "post": "iosrxwy/15296",
         "posts": [
           "iosrxwy/15296"
-        ]
-      },
-      {
-        "file": "YouTube_21.51.1_YTKACE-1.3.0_iOS17.0+_秋名山.ipa",
-        "name": "YouTube",
-        "kind": "attachment",
-        "version": "21.51.1",
-        "size": "154.8 MB",
-        "category": "影音播放",
-        "summary": "📱 YouTube YTKACE开心版",
-        "photo": "",
-        "date": "2026-12-22T15:01:07+00:00",
-        "post": "ae86_ok/6825",
-        "posts": [
-          "ae86_ok/6825"
-        ]
-      },
-      {
-        "file": "YouTube_21.51.1_YTLPlus601_iOS17.0+_秋名山.ipa",
-        "name": "YouTube",
-        "kind": "attachment",
-        "version": "21.51.1",
-        "size": "169.4 MB",
-        "category": "影音播放",
-        "summary": "📱 YouTube YTPlus开心版",
-        "photo": "",
-        "date": "2026-12-22T15:01:00+00:00",
-        "post": "ae86_ok/6824",
-        "posts": [
-          "ae86_ok/6824"
-        ]
-      },
-      {
-        "file": "Facebook-Plus-v591.0.0-rootless.ipa",
-        "name": "Facebook-Plus",
-        "kind": "attachment",
-        "version": "591.0.0",
-        "size": "240 MB",
-        "category": "其他应用",
-        "summary": "",
-        "photo": "",
-        "date": "2026-12-22T12:24:18+00:00",
-        "post": "trollersteamvn/5536",
-        "posts": [
-          "trollersteamvn/5536"
-        ]
-      },
-      {
-        "file": "iap2loc-ios-bundled_0.2.4_秋名山.ipa",
-        "name": "iap2loc-ios-bundled",
-        "kind": "attachment",
-        "version": "0.2.4",
-        "size": "4.3 MB",
-        "category": "签名与安装",
-        "summary": "📍 iap2loc 是一款支持 iOS 本机修改与跨平台连接的虚拟定位工具。 可以让位置停留在指定坐标，也可以沿路线模拟移动，用于定位应用开",
-        "photo": "",
-        "date": "2026-12-22T12:06:01+00:00",
-        "post": "ae86_ok/6820",
-        "posts": [
-          "ae86_ok/6820"
         ]
       },
       {
@@ -5871,21 +6036,6 @@
         "post": "jtisvn/2660",
         "posts": [
           "jtisvn/2660"
-        ]
-      },
-      {
-        "file": "Flake_1.2.4_VH.ipa",
-        "name": "Flake",
-        "kind": "attachment",
-        "version": "1.2.4",
-        "size": "2.7 MB",
-        "category": "其他应用",
-        "summary": "",
-        "photo": "",
-        "date": "2026-12-19T11:01:03+00:00",
-        "post": "jtisvn/2659",
-        "posts": [
-          "jtisvn/2659"
         ]
       },
       {
@@ -6445,36 +6595,6 @@
         ]
       },
       {
-        "file": "One-致敬韩寒.ipa",
-        "name": "One-致敬韩寒",
-        "kind": "attachment",
-        "version": "",
-        "size": "1.6 MB",
-        "category": "其他应用",
-        "summary": "",
-        "photo": "",
-        "date": "2026-12-07T16:15:31+00:00",
-        "post": "iosrxwy/15163",
-        "posts": [
-          "iosrxwy/15163"
-        ]
-      },
-      {
-        "file": "WCLab_1.0.4.ipa",
-        "name": "WCLab",
-        "kind": "attachment",
-        "version": "1.0.4",
-        "size": "970.1 KB",
-        "category": "照片管理",
-        "summary": "🛰️ WCLab 1.0.4 支持iOS27.3以下版本",
-        "photo": "",
-        "date": "2026-12-07T16:13:52+00:00",
-        "post": "iosrxwy/15161",
-        "posts": [
-          "iosrxwy/15161"
-        ]
-      },
-      {
         "file": "Вслед v1.1 (@appbankRU).ipa",
         "name": "Вслед",
         "kind": "attachment",
@@ -6517,21 +6637,6 @@
         "post": "appbankRU/3262",
         "posts": [
           "appbankRU/3262"
-        ]
-      },
-      {
-        "file": "Горизонт познания v4.6.0 (@appbankRU).ipa",
-        "name": "Горизонт познания",
-        "kind": "attachment",
-        "version": "4.6.0",
-        "size": "118.3 MB",
-        "category": "其他应用",
-        "summary": "",
-        "photo": "",
-        "date": "2026-12-02T11:36:35+00:00",
-        "post": "appbankRU/3239",
-        "posts": [
-          "appbankRU/3239"
         ]
       },
       {
@@ -7535,7 +7640,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/C-Q4I76ZBubdaXIanLnEQbqpGDM-O95a-7bahRc9mqZVC5nx4qWsZ8pS8YV5LfWgA_lYHxUsFbbsqa56BanqOGM52fFUEDlbB8HXU3ZtgZE8oZUSwp2dgRsbjlWqf8cw8UWfI_FSnWG_eczkr77SoRkjjrEijasm9WHCUSghwLE_u3Y8zWkgfTuk6zt7Bw44a6wEoOJ5vh-BFZHJtq9A1KtB2UlW6oINZ3n9if-J4oHS0tbH0xdQ1v9qJnXRoNt1VZEIwU9D6f812mOiuLPNopcgRAuEX2GOY5bXn9S_-Hbau_ohV6_MskCFuazZ9QgNMo7fi23rO5Ut3SMSZ8WOQQ.jpg",
+        "photo": "https://cdn4.telesco.pe/file/q8PpBKpXaIWtFz7v86o2FJ3OtH6vJWMWgwmQ7DDBzmE4xrCXp4z3Xug4UXUej3BWuOKBbYNnYqV1dQcKIC_nKkmxnucjE9oyFN5h802_VsNVWruSttjFhkY1FKbiR62hai8Wp0Ekx1JDQ4PDV-U8U6n9XeAN8h1m9QfJQzGhs7ORmzAc6EzKqgf1TCYr_f7_k5Ip4bvyZo9YVxFNKWEMnoPbiOeN6APna4Nnitabaov4O1lwbSRFvf5Y0KC_1UM136oNMshySU6DczLacCdOPPaexIB5RrN3BBWMEhpEkCEwqIsfj7REA_iJa0IQ0pLVnTNIGpKM8yyg7J5nw3JSrQ.jpg",
         "date": "2026-05-26T13:52:08+00:00",
         "post": "ipafire/4358",
         "posts": [
@@ -7730,7 +7835,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/PsE_6OhL7q-C_0urm3hu4MLFNQ_MKPVwORAQENP0ubrRMVRHOeTAdto7kmvpuUKoGmVN1OWKYxS880wkfTznCszmIDfHzOGYu4CRgfok82GwBBgNrxeNekQ7VwtpsgSx3NfLWwRcl9DoXmEPuPyoPLleqwmw4x4gDGIOMOtNO2qRQyzJ5jqwelZoOP6MWqIVYzW8XHpq5Kpbk_JzIpqXH2skzz73ThmrvHxpJA19Sni0cjZTxtTJ6XsS0oqJrahz48oFxv3yaIS8-A62NTC3s7L-zLGGG0wdcHTVK8t8rXeuDl7rPqqqref2TfUgvihul9tfDpCEcgn0YVLcC54R5A.jpg",
+        "photo": "https://cdn4.telesco.pe/file/v2OtjXgbdrKvDAoDTqPIf3fa_8AoRKSPSM_4MjkKwh4TL7tq5x2SNJxYz32tWJn47vLKn0qsFi1LfjtuE6G6kCZGWNIFb3LKSlYgH4aMAdQ6MEIeL2oGNB0Tp8yQvtZwP36ztQuwyrhvxcNWZK3uxrAqwL1BTLrOlk_DsnpZ4mW-Z1CIC1ncbCBR3Khdx_L9_jAE3vVLqcefRL4M4KX5i3BGgX4afnVYjL9uZWWxYDgxVkrFs7u3EbiKwgSaP2OCb0AX_MHAzPiJ2dZ2mwXQwVoRkZrOi-40io9SimkzfiTaxZi2LQJcYA-NHlONy2LHq8jwMxP8w4v-a5yLxxfEzQ.jpg",
         "date": "2026-03-19T09:19:08+00:00",
         "post": "ipaworldd/5934",
         "posts": [
@@ -7745,7 +7850,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/J-_1EBqUQS_u4Kc6l6t6Bnhk4ynbUktvnthyPb9lFqd-bR3nL7_umvqjfrahoa2pHPAFoxVjMQ9O8-kg4QXdfAnaJifspyWlNG9-9W8NZ_mBgTz6e9jm2riV6XprzmKrVIJAsIBdncEPXQ6qaBCJd_7t6_c9nSo3vHHQxM5IZ69KT9vQJztCAlsrRxzQezFRkBQDOVuunS-uaUfDGU2mcC5_PN14B1k5X4jC4avT9LOMp3CIMm5b22g2-FXK7NS94YkdJBZKbJLsZqa3nNdYSh_TkdwIvFFyaGqb7OYdfpWZvJ1rHOTj4wQrQrc3Hwj4uL4BV2ceLbDwLZDsW5AGUg.jpg",
+        "photo": "https://cdn4.telesco.pe/file/ax4dNiV3gCHXgIQ2GM6G_RMZZmztPqHfZdXCTm3FnWkEBu-EsCfkIK5JaUiNTBJwCrNWcM-n6yff5b4S85e0tR9ozVy9HVXwwArvMCphQP6oBdqSMxHs_diw2Zb7PNvlA5Ke2TqDpNxJyzgGXYHpUG1UQHfbkrXZKvWkVxqExriWViyHhunjoXMdAc5sSxk5RQuhYncDj-DKNvKFnSToQ9YkFNF8fkU0eg8XuNfh8eMO3HlcrHqft7oJhZxEVYjBxi3MDMGlgZ4F3djAWyeU8huWjHN0ZHFCBHrbcq2JwN_KERSjYo2J1RceWIX1Ssj4ThGraZxPubWEzxHvy6GhtA.jpg",
         "date": "2026-03-19T09:18:57+00:00",
         "post": "ipaworldd/5932",
         "posts": [
@@ -7775,7 +7880,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/RtJdU3own-wnC4eUNVaSDiMqu0UzBI7aCMz5BaVG0RpXKV8w56dP06xOjH7hOYZ42-vfQJjQShCD1NkH2IAgzG5lQXYB5Sae7fFIBmaUF_Pi2-pBI_Zzsp2u2EpiEYIAc8FTuiSeLmTV0cjtTLmgr6vwts7elFU5d-l2tqiso1p1cf1IwydhOMaa-62q2a8vqHxpq8PbMoJNEe8cy2zpETML3bpUwujtjIZZx0zPhQ8DAGWIMMcd-xUOG0CCVB9WIKsXYPh-QI_Vgz8dI5VQww9j1N_aweuF1dPDJDmXm7r6S_0aBDUQzlPTsgifngaWYOv-A9bl0mJy8e-yA2WoeQ.jpg",
+        "photo": "https://cdn4.telesco.pe/file/n3BhU76obHvV2mqJP70P9948aK8pJULF2GrHrvpxF2fzi8pMN2kqiDXwh3NHTdM-Lr73FTcaCMlyXHoNv43xH_oXsREXhl7BTClD5Ou0SY7j7egGikN49oN-1mcURs1f_7JVG8Ql3VK8nFM5oH2vHBelFFZ75kHkwmGnL9lLI2f8MSB4S4qat9c7TyF1ab75doYIj3E_fmvanuyGyY7QLEeGITk9tDlYihrDL__nFZqRztt-59-8g-0TU24gKS9Vsy5-ruUp6UTk5mOpF4d67et-XsmZeLW88ZvgkWEhy6rIao5OZ-X89gUVCWHF0kH-qT6XAOBdfLY-t0n9nzu9OQ.jpg",
         "date": "2026-03-04T10:05:18+00:00",
         "post": "ipaworldd/5926",
         "posts": [
@@ -7791,7 +7896,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/RtJdU3own-wnC4eUNVaSDiMqu0UzBI7aCMz5BaVG0RpXKV8w56dP06xOjH7hOYZ42-vfQJjQShCD1NkH2IAgzG5lQXYB5Sae7fFIBmaUF_Pi2-pBI_Zzsp2u2EpiEYIAc8FTuiSeLmTV0cjtTLmgr6vwts7elFU5d-l2tqiso1p1cf1IwydhOMaa-62q2a8vqHxpq8PbMoJNEe8cy2zpETML3bpUwujtjIZZx0zPhQ8DAGWIMMcd-xUOG0CCVB9WIKsXYPh-QI_Vgz8dI5VQww9j1N_aweuF1dPDJDmXm7r6S_0aBDUQzlPTsgifngaWYOv-A9bl0mJy8e-yA2WoeQ.jpg",
+        "photo": "https://cdn4.telesco.pe/file/n3BhU76obHvV2mqJP70P9948aK8pJULF2GrHrvpxF2fzi8pMN2kqiDXwh3NHTdM-Lr73FTcaCMlyXHoNv43xH_oXsREXhl7BTClD5Ou0SY7j7egGikN49oN-1mcURs1f_7JVG8Ql3VK8nFM5oH2vHBelFFZ75kHkwmGnL9lLI2f8MSB4S4qat9c7TyF1ab75doYIj3E_fmvanuyGyY7QLEeGITk9tDlYihrDL__nFZqRztt-59-8g-0TU24gKS9Vsy5-ruUp6UTk5mOpF4d67et-XsmZeLW88ZvgkWEhy6rIao5OZ-X89gUVCWHF0kH-qT6XAOBdfLY-t0n9nzu9OQ.jpg",
         "date": "2026-03-04T10:05:18+00:00",
         "post": "ipaworldd/5926",
         "posts": [
@@ -7807,7 +7912,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/q4prRDW54KUKUsEK2cwFNcvz5odBB4unQr4_-7i1SOqhEmTX7kVW8oIA0zrAJrJOHrhQY_bWbOAxK9UfBl_XOZ_BilMYDwQt0Z0drPda-N5p5mx4l3oWkyyaFwR-oh77RdTgk3v_fa7DO2cLCL48P95vC7uNVz5s-rWIJM0MPxT3DYZJU7SWEy7yJdE33qJGx39SdNMA23r8daHkEE6ynedPxVDlYbInPjTFArCkqSHNo8pshbbeR6XuovpVvCrb6D3WZfjvVHg5-jYxZZQIa969kur4S2uwUcNP9TJgQAyV-XuGgSJA0Hi9IPJOPbU2lsmg7VXgeZD_kAC9HCIYsA.jpg",
+        "photo": "https://cdn4.telesco.pe/file/oohpz-NR2J43QtiQ2O_clHw2B8HJwHJhW_07wu8q290N54Gx6QEkCPAmvPMBOhT4WdLTOlxhXaw_BrJte5kJ9BmvP74FMQIGFh38PaMJVO9S6KlXVb83hJIavzug-yGwoa4X5Q7_lFsYW3bChC0wi3fj7u0os1TJCAovEDpgNapXBSl7gatXTV7efIFWT97tHbfa8rCHVowtzcEVfz1EJ8Ub7P2xv0-x0U15msBW6AnT7VZ612XYcDcv8ieXuYBBTypXXWeNJEm0YN_corRtsOGDMtSmDzJIX8LAL3313jk8tMxM64pg5JrU635LMNAsvAxOXJN9rHq8WUk9T82fsg.jpg",
         "date": "2026-02-28T15:30:02+00:00",
         "post": "ipaworldd/5922",
         "posts": [
@@ -7822,7 +7927,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/roY1jpTxi7WHNj2AxZSzka_tZ3G6-QTvyQRRTd7wxBtQlyWPWevpC9ZZmKkbdKtmnWN9aEd-Uqs-uykIMzs03sfUm-uR0VYbde5qa_r0GvRkYwTrgoqXo5oyba8GyI1l9NaNfMGB-c3VSz4jJTvg8umKGeZmbmv1ewYY2kjiihiKaB1tn42hX8IHLx_E296dQf_B6yQfGOZCa4jkEvFARu7FVDdICM7oPvoFwnWIm-TVc0K8ZHmDk-qpOQciRagXZZ6JrCOg6OfscMFk-pabdynr61dPifYEk8ie2JsKQMwS97RWXY7vYBDYMaX5XQMEMd2k4TJJuo9IXOLsWlnaMA.jpg",
+        "photo": "https://cdn4.telesco.pe/file/GGpxh9SoTgPicJSHdICR2DEESSaZcALWd7_yrLKmiPTMluCNbQ_zs11l3csVHW1m7o6bMMWS2A-oltinBe3aNw33n4XKRrF9eHc9FY872CRtZRdmaTlCZA7zUmb1LRmPj_p7kQnyMe-UoRDE4JMUnPByVGOa9DdalVXKJJyN2tSo_o18Rbht_6mTfufhEmzJDheqOV5MiFM_VZYK9gfSggYTNIkb6Uf6UpO0YKO8moaqx5z62JpUp2ImBQiTxM8u2G6dRfmkg86bNEjZYXsFqEYNRcIzyKBro_eDqttwtTIvSrcn7Q_Su1EUQNJ3nUIvV08RhZbGcyH0XrO8fSTkHw.jpg",
         "date": "2026-02-27T17:02:26+00:00",
         "post": "ipaworldd/5920",
         "posts": [
@@ -7837,7 +7942,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/roY1jpTxi7WHNj2AxZSzka_tZ3G6-QTvyQRRTd7wxBtQlyWPWevpC9ZZmKkbdKtmnWN9aEd-Uqs-uykIMzs03sfUm-uR0VYbde5qa_r0GvRkYwTrgoqXo5oyba8GyI1l9NaNfMGB-c3VSz4jJTvg8umKGeZmbmv1ewYY2kjiihiKaB1tn42hX8IHLx_E296dQf_B6yQfGOZCa4jkEvFARu7FVDdICM7oPvoFwnWIm-TVc0K8ZHmDk-qpOQciRagXZZ6JrCOg6OfscMFk-pabdynr61dPifYEk8ie2JsKQMwS97RWXY7vYBDYMaX5XQMEMd2k4TJJuo9IXOLsWlnaMA.jpg",
+        "photo": "https://cdn4.telesco.pe/file/GGpxh9SoTgPicJSHdICR2DEESSaZcALWd7_yrLKmiPTMluCNbQ_zs11l3csVHW1m7o6bMMWS2A-oltinBe3aNw33n4XKRrF9eHc9FY872CRtZRdmaTlCZA7zUmb1LRmPj_p7kQnyMe-UoRDE4JMUnPByVGOa9DdalVXKJJyN2tSo_o18Rbht_6mTfufhEmzJDheqOV5MiFM_VZYK9gfSggYTNIkb6Uf6UpO0YKO8moaqx5z62JpUp2ImBQiTxM8u2G6dRfmkg86bNEjZYXsFqEYNRcIzyKBro_eDqttwtTIvSrcn7Q_Su1EUQNJ3nUIvV08RhZbGcyH0XrO8fSTkHw.jpg",
         "date": "2026-02-27T17:02:26+00:00",
         "post": "ipaworldd/5920",
         "posts": [
@@ -7852,7 +7957,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/QG1xCr0thTe0LKlUn9rY8CL6U3_qCpg9whVATOZptSppjq0Hc-WrREOWga4h-bFHZZPIXVMIzErOMHFf3wR1ndjaoUlNHOPWnjG9-A3eWVpQfgpGbcFLq24znRjzNSq92MNOqSt6uJioSxuYl5wui9-Lyidy_vl3Ube1ptwgYsfR4XXScH-pIjUaco3DVklX4FJogG80l5anBT7lNoPvvysEpPR3z1Nj9fi-QEvkRgtF7RuXRqFNNM_diq5_Bd1pNBHWYyHWzOf8t2AJlf08uHieffeUhKWs4qAzrKdCjKk3WlJ_2codADhYpuTvGx9jyEI3UTi_8K9AYOoEQRcBPg.jpg",
+        "photo": "https://cdn4.telesco.pe/file/dOKjePV9q3u7EhiRXdKR_jjCKY6GTKMe1JBr1W_ElYrzDOLaSULEtNHQM_PV0v9qd9LEth4eCkmpQOjJz4A4TvdZeJFFeUxsRqyl9Y51qEeJxERnHBK1aVj25nXrzm-sEAmyQenI-uLZm7IKC04Y2sO3ANHpK9Es_irhwNpe7PkD5XPMM1Q16zBkIPyyT7ZOMaqHrFOpkhORmdpjRhHSwNxcH04V02iNB8T2bGbHeugJWa6-C2QxKU1jQgRkir-f0kxyVK5d90BrcS3nL2Zf5TjIxZFzBlmfH6tQfbWzS2uKHZ7fCkQXVrDSxS-AzpaNTrolHukdyV_3acEQt8pbBg.jpg",
         "date": "2026-02-08T15:43:44+00:00",
         "post": "ipaworldd/5911",
         "posts": [
@@ -9103,8 +9208,8 @@
         "adsFiltered": 0,
         "rightsFiltered": 1,
         "title": "AE86秋名山iOS软件商店",
-        "ipaCount": 59,
-        "documents": 69,
+        "ipaCount": 56,
+        "documents": 67,
         "hidden": 0,
         "captions": 79,
         "pages": 5,
@@ -9126,10 +9231,10 @@
         "messages": 67,
         "matches": 1,
         "adsFiltered": 0,
-        "rightsFiltered": 5,
+        "rightsFiltered": 6,
         "title": "iOS宝藏",
-        "ipaCount": 22,
-        "documents": 34,
+        "ipaCount": 24,
+        "documents": 35,
         "hidden": 0,
         "captions": 61,
         "pages": 5,
@@ -9214,15 +9319,15 @@
       {
         "channel": "tossichannel",
         "state": "ok",
-        "messages": 95,
+        "messages": 94,
         "matches": 0,
-        "adsFiltered": 1,
+        "adsFiltered": 0,
         "rightsFiltered": 1,
         "title": "折腾搞机频道",
         "ipaCount": 0,
         "documents": 0,
         "hidden": 0,
-        "captions": 94,
+        "captions": 93,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -9399,15 +9504,15 @@
       {
         "channel": "appbankRU",
         "state": "ok",
-        "messages": 92,
+        "messages": 95,
         "matches": 0,
         "adsFiltered": 0,
         "rightsFiltered": 0,
         "title": "",
-        "ipaCount": 19,
-        "documents": 20,
+        "ipaCount": 20,
+        "documents": 21,
         "hidden": 0,
-        "captions": 85,
+        "captions": 87,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -9495,15 +9600,15 @@
       {
         "channel": "jtisvn",
         "state": "ok",
-        "messages": 58,
+        "messages": 65,
         "matches": 1,
         "adsFiltered": 0,
         "rightsFiltered": 7,
         "title": "",
-        "ipaCount": 38,
-        "documents": 49,
+        "ipaCount": 43,
+        "documents": 55,
         "hidden": 0,
-        "captions": 58,
+        "captions": 64,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -9511,18 +9616,21 @@
       {
         "channel": "trollersteamvn",
         "state": "ok",
-        "messages": 68,
+        "messages": 71,
         "matches": 2,
         "adsFiltered": 0,
         "rightsFiltered": 1,
         "title": "",
-        "ipaCount": 33,
-        "documents": 33,
+        "ipaCount": 35,
+        "documents": 35,
         "hidden": 0,
-        "captions": 67,
+        "captions": 69,
         "pages": 5,
         "partial": false,
-        "candidates": []
+        "candidates": [
+          "34306/filzajailed27",
+          "revealer-team/terminus"
+        ]
       },
       {
         "channel": "ipastore_ir",
@@ -9591,7 +9699,7 @@
       {
         "channel": "appleAppsir",
         "state": "ok",
-        "messages": 75,
+        "messages": 76,
         "matches": 0,
         "adsFiltered": 0,
         "rightsFiltered": 0,
@@ -9599,7 +9707,7 @@
         "ipaCount": 0,
         "documents": 1,
         "hidden": 0,
-        "captions": 74,
+        "captions": 75,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -9623,7 +9731,7 @@
       {
         "channel": "Helper_iOS",
         "state": "ok",
-        "messages": 89,
+        "messages": 90,
         "matches": 4,
         "adsFiltered": 0,
         "rightsFiltered": 5,
@@ -9631,7 +9739,7 @@
         "ipaCount": 0,
         "documents": 0,
         "hidden": 0,
-        "captions": 85,
+        "captions": 87,
         "pages": 5,
         "partial": false,
         "candidates": [
