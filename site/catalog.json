@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:27:20.545004+00:00",
+  "updated": "2026-12-31T01:00:38.734433+00:00",
   "status": [
     {
       "name": "AltStore",
@@ -3976,17 +3976,32 @@
   },
   "format": 2,
   "discovery": [
+    "mengangs/ipadn",
     "faroukbmiled/RyukSign",
     "werpon2k16/swiss-knife",
-    "mengangs/ipadn",
     "Duke486/PixAP",
     "8yy/BatSign"
   ],
   "discoveryCached": false,
   "telegram": {
-    "checked": "2026-12-30T23:28:10.098511+00:00",
+    "checked": "2026-12-31T01:01:34.956962+00:00",
     "mode": "preview-metadata",
     "records": [
+      {
+        "file": "小红书_9.61.2_红薯液态1.9_秋名山.ipa",
+        "name": "小红书",
+        "kind": "attachment",
+        "version": "9.61.2",
+        "size": "212.1 MB",
+        "category": "其他应用",
+        "summary": "⏺ 图层小红薯 —> 烤着吃更香；入口：红薯设置—>右上角“小红薯”",
+        "photo": "",
+        "date": "2026-12-30T23:37:01+00:00",
+        "post": "ae86_ok/7016",
+        "posts": [
+          "ae86_ok/7016"
+        ]
+      },
       {
         "file": "闲鱼_7.29.80_液态_秋名山.ipa",
         "name": "闲鱼",
@@ -8064,7 +8079,7 @@
         "size": "",
         "category": "其他应用",
         "summary": "",
-        "photo": "https://cdn4.telesco.pe/file/n-7qOW4HIStGe9liW8n_QBx5oAesoPE7lUAkat5Srwm5yFXr2rH9V-8s3bi-jKKBj83DW4PIlk7ublOpDMWy8gIgOq93rSMSxM6J-THbAjgm8MxgUpADL4pL1T0jTOls0qPbA7CgH5axgf704GA3YJJK9q3jLdGqfowKyj7W-fq-0hcNh9-XIq6zRXsmUfcPI5H9Hv9exVawfcSZIQECh7e00kkn5KGkgwUrr3OBO4KVBkaPZK5t7O_ljsvCCplUra_2nmhfb_LR1OZ-KHyV87urdFAl_v1JRAyn7379e6jm06cQWh-wkhZ2sLgfpVA2MbRAujLgWyP1lrufYJKOsQ.jpg",
+        "photo": "https://cdn4.telesco.pe/file/YlwTAqZBLkiudrducf3wUSvu31QGtr3mbY5HXfw7DmRy2fhK3UaQD9LriqDjKI0sz5q0I8sH45fPFtllxAe6XU_Wgjk_qRznHhb1Gn_6QgBmOw63CyOJkChN8HTKcoWm8uvhUaciZoANoVI5SAh-4CuRTBew1tAl_TnwEcPLTj90AqfvPM3shZjBLI6rqN2Hpzxg4ZFBJgUQN4jDcvXpSM862uT0AADS34w-SJRR21vviHwJWLzvZfX0cWckRBzfsLB5CuGFBdINjsGwfkc0-pcvBuD5ylAJZbhVDjdv9qvawJemIOnHghTfdnnYrn1ryu5rb9CEcBaqaJWZl7bvTA.jpg",
         "date": "2026-02-08T15:43:44+00:00",
         "post": "ipaworldd/5911",
         "posts": [
@@ -9292,15 +9307,15 @@
       {
         "channel": "ae86_ok",
         "state": "ok",
-        "messages": 82,
+        "messages": 83,
         "matches": 3,
         "adsFiltered": 0,
         "rightsFiltered": 0,
         "title": "AE86秋名山iOS软件商店",
-        "ipaCount": 57,
-        "documents": 68,
+        "ipaCount": 58,
+        "documents": 69,
         "hidden": 0,
-        "captions": 81,
+        "captions": 82,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -9392,7 +9407,7 @@
       {
         "channel": "ibilibili",
         "state": "ok",
-        "messages": 90,
+        "messages": 91,
         "matches": 0,
         "adsFiltered": 0,
         "rightsFiltered": 1,
@@ -9400,7 +9415,7 @@
         "ipaCount": 0,
         "documents": 1,
         "hidden": 0,
-        "captions": 88,
+        "captions": 89,
         "pages": 5,
         "partial": false,
         "candidates": []
@@ -9440,7 +9455,7 @@
       {
         "channel": "iokhk",
         "state": "ok",
-        "messages": 92,
+        "messages": 93,
         "matches": 0,
         "adsFiltered": 0,
         "rightsFiltered": 0,
@@ -9448,7 +9463,7 @@
         "ipaCount": 0,
         "documents": 0,
         "hidden": 0,
-        "captions": 78,
+        "captions": 79,
         "pages": 5,
         "partial": false,
         "candidates": []
